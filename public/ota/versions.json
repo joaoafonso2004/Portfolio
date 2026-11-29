@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-29T14:51:44.587Z",
+  "generatedAt": "2026-11-29T19:30:38.863Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.4.0",
-        "tag": "ios-v7.4.0",
-        "notes": "Share your Customise looks with friends, a preview that matches the app, and smoother lists.\n\nDuotone for iPhone 7.4.0\n\nNew\n- Customise: send a saved look to a friend from its menu. They see it live and can use it or save it.\n- Customise: the preview is now drawn at the real proportions of the app, including Liquid Glass, and you can scroll the page from anywhere.\n- Selectors (Sign in, the search tabs, sort orders, the stats period and the themes) use the drawer's text style with the light line, instead of pills.\n- The tab bar says Songs. The page is still Liked Songs.\n\nImproved\n- Smoother: a new song no longer redraws your lists, pages and the player, long-press menus open at 120 Hz, and the Glass sliders follow your finger.\n- When songs can't play (no connection, for example), the player stops on the second one with a message and Try again, instead of skipping the whole queue and closing.\n- Liquid Glass: the music capsule appears and leaves through the glass itself, the tab bar buttons are evenly spaced, and a Glass blur slider. Jumping more than one tab no longer slides through the pages in between.\n- Liked Songs: Play and Shuffle look like the ones on playlists and albums.\n- Albums: a top bar with the name when you scroll, and no more \"Album - \" before the name.\n- Settings: space between sections, and each note says which setting it's about.\n- Jump back in shows playlists with their own covers.\n- Artist search no longer lists fan channels, and says fans and monthly listeners.\n- A profile without a cover no longer leaves an empty space at the top.\n- Larger text sizes: the Daily mix card and page titles fit.\n- Sign in: the field says Email or username, and the keyboard's return key moves on and signs in. VoiceOver reaches the fields.\n\nFixed\n- Search results no longer scroll over the header.\n- Signing in with another account on the same iPhone no longer keeps the previous account's drawer and preferences.\n- Scrolling Customise over a slider no longer changes it.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.3.4...ios-v7.4.0",
-        "publishedAt": "2026-11-29T02:39:41Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.4.0",
+        "version": "7.4.1",
+        "tag": "ios-v7.4.1",
+        "notes": "A smoother Now Playing, pages that open straight away, and solid top bars.\n\nDuotone for iPhone 7.4.1\n\nImproved\n- Now Playing: opening the player and the Eclipse cover change run more smoothly. Skipping no longer nudges the cover back, and the sides of the 3D cover darken with the disc.\n- Artists and playlists opened from a cover show their page right away instead of a black screen.\n- Playlists and artists: the top bar turns solid when you scroll, in the artist's colour, instead of a blur.\n- Customise: Float moves in the preview, and the lyrics options turn the preview to the lyrics at the size you pick.\n- Smoother: the song title scroll, the 3D cover assembling, More in Settings, and Background follows the song.\n- Long-press menus: the blurred background no longer flickers as they open and close.\n- Liquid Glass: the tab bar stays clear when you switch tabs.\n- Home: the refresh button is gone. Pull down to refresh.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.0...ios-v7.4.1",
+        "publishedAt": "2026-11-29T19:30:19Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.4.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 20550665,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.0/Duotone.ipa",
-          "downloads": 40
+          "size": 20558167,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.1/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.1/Duotone.ipa"
       },
       "windows": {
         "version": "7.4.0",
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 7823882,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.0/Duotone-Setup.exe",
-          "downloads": 24
+          "downloads": 28
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.0/Duotone-Setup.exe"
       },
