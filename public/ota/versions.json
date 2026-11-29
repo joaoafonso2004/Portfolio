@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-29T02:34:21.552Z",
+  "generatedAt": "2026-11-29T02:39:56.890Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.3.4",
-        "tag": "ios-v7.3.4",
-        "notes": "Liquid Glass you can see through, and pages that open without the one behind showing.\n\nDuotone for iPhone 7.3.4\n\nImproved\n- Liquid Glass: the glass now blurs what's behind it while staying see-through. At 0% Glass opacity it's clear glass with a soft blur; higher values darken it.\n- Liquid Glass: swiping the mini player away to close it takes its glass with it.\n\nFixed\n- Opening an artist or a playlist no longer shows the previous page through the new one while it opens.\n- Starting to swipe back on a playlist or artist and letting go no longer makes the screen flicker.\n\nMinimum version: 7.3.3\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.3.3...ios-v7.3.4",
-        "publishedAt": "2026-11-28T16:48:56Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.3.4",
+        "version": "7.4.0",
+        "tag": "ios-v7.4.0",
+        "notes": "Share your Customise looks with friends, a preview that matches the app, and smoother lists.\n\nDuotone for iPhone 7.4.0\n\nNew\n- Customise: send a saved look to a friend from its menu. They see it live and can use it or save it.\n- Customise: the preview is now drawn at the real proportions of the app, including Liquid Glass, and you can scroll the page from anywhere.\n- Selectors (Sign in, the search tabs, sort orders, the stats period and the themes) use the drawer's text style with the light line, instead of pills.\n- The tab bar says Songs. The page is still Liked Songs.\n\nImproved\n- Smoother: a new song no longer redraws your lists, pages and the player, long-press menus open at 120 Hz, and the Glass sliders follow your finger.\n- When songs can't play (no connection, for example), the player stops on the second one with a message and Try again, instead of skipping the whole queue and closing.\n- Liquid Glass: the music capsule appears and leaves through the glass itself, the tab bar buttons are evenly spaced, and a Glass blur slider. Jumping more than one tab no longer slides through the pages in between.\n- Liked Songs: Play and Shuffle look like the ones on playlists and albums.\n- Albums: a top bar with the name when you scroll, and no more \"Album - \" before the name.\n- Settings: space between sections, and each note says which setting it's about.\n- Jump back in shows playlists with their own covers.\n- Artist search no longer lists fan channels, and says fans and monthly listeners.\n- A profile without a cover no longer leaves an empty space at the top.\n- Larger text sizes: the Daily mix card and page titles fit.\n- Sign in: the field says Email or username, and the keyboard's return key moves on and signs in. VoiceOver reaches the fields.\n\nFixed\n- Search results no longer scroll over the header.\n- Signing in with another account on the same iPhone no longer keeps the previous account's drawer and preferences.\n- Scrolling Customise over a slider no longer changes it.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.3.4...ios-v7.4.0",
+        "publishedAt": "2026-11-29T02:39:41Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.4.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 20524289,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.3.4/Duotone.ipa",
-          "downloads": 24
+          "size": 20550665,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.3.4/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.0/Duotone.ipa"
       },
       "windows": {
         "version": "7.4.0",
