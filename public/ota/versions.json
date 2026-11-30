@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:42:05.023Z",
+  "generatedAt": "2026-11-30T22:04:40.567Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 20570481,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa",
-          "downloads": 0
+          "downloads": 2
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa"
       },
       "windows": {
-        "version": "7.4.4",
-        "tag": "win-v7.4.4",
-        "notes": "Artists no longer repeat songs.\n\nDuotone for Windows 7.4.4\n\nFixed\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.4.0...win-v7.4.4",
-        "publishedAt": "2026-11-30T04:38:01Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.4.4",
+        "version": "7.5.1",
+        "tag": "win-v7.5.1",
+        "notes": "Clean mode in a window, a link for every artist, OG badges on profiles, and no more black flashes when resizing.\n\nDuotone for Windows 7.5.1\n\nNew\n- Clean mode (F11) can now run in a window. Switch between Window and Full screen in the corner, or press F. F11 remembers your choice.\n- Profiles: some profiles now show an OG badge on their photo.\n\nImproved\n- Artists: a song by several artists shows each of them, and each name opens that artist's page. The song also counts on each of their pages.\n\nFixed\n- Now Playing: the cover no longer flashes black while you resize the window.\n- Artists: the same song no longer shows twice when one copy has producer credits or a video tag in its title.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.4.4...win-v7.5.1",
+        "publishedAt": "2026-11-30T22:04:21Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.5.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 7827289,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.4/Duotone-Setup.exe",
-          "downloads": 27
+          "size": 7828152,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.5.1/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.4/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.5.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
