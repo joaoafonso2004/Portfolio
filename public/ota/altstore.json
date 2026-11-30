@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.4.2",
+          "date": "2026-11-30T00:54:16Z",
+          "localizedDescription": "The player opens again when you tap a song, and playlists keep their colour as they open.\n\nDuotone for iPhone 7.4.2\n\nFixed\n- Now Playing: tapping a song opens the player again. In 7.4.1 it could take a moment, or stop opening until the app was restarted.\n- Playlists and artists opened from a cover keep the page background while they open, instead of turning black.\n- Artists: photos have a thin outline, so a photo that is dark at the top no longer looks cut off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.1...ios-v7.4.2",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
+          "size": 20559090,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.4.1",
           "date": "2026-11-29T19:30:19Z",
           "localizedDescription": "A smoother Now Playing, pages that open straight away, and solid top bars.\n\nDuotone for iPhone 7.4.1\n\nImproved\n- Now Playing: opening the player and the Eclipse cover change run more smoothly. Skipping no longer nudges the cover back, and the sides of the 3D cover darken with the disc.\n- Artists and playlists opened from a cover show their page right away instead of a black screen.\n- Playlists and artists: the top bar turns solid when you scroll, in the artist's colour, instead of a blur.\n- Customise: Float moves in the preview, and the lyrics options turn the preview to the lyrics at the size you pick.\n- Smoother: the song title scroll, the 3D cover assembling, More in Settings, and Background follows the song.\n- Long-press menus: the blurred background no longer flickers as they open and close.\n- Liquid Glass: the tab bar stays clear when you switch tabs.\n- Home: the refresh button is gone. Pull down to refresh.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.0...ios-v7.4.1",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.2.7/Duotone.ipa",
           "size": 20464507,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.2.6",
-          "date": "2026-11-27T02:36:51Z",
-          "localizedDescription": "The 3D cover's sides now change with the Eclipse, and your friends see what you're playing without the delay.\n\nDuotone for iPhone 7.2.6\n\nFixed\n- On the 3D cover, the sides now change when the Eclipse covers the front, instead of showing the next song's cover first.\n- What you're playing reaches your friends right away again after a dropped connection. Before, it could stay on an old song for minutes.\n\nMinimum version: 7.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.2.5...ios-v7.2.6",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.2.6/Duotone.ipa",
-          "size": 20462582,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.4.1",
-      "versionDate": "2026-11-29T19:30:19Z",
-      "versionDescription": "A smoother Now Playing, pages that open straight away, and solid top bars.\n\nDuotone for iPhone 7.4.1\n\nImproved\n- Now Playing: opening the player and the Eclipse cover change run more smoothly. Skipping no longer nudges the cover back, and the sides of the 3D cover darken with the disc.\n- Artists and playlists opened from a cover show their page right away instead of a black screen.\n- Playlists and artists: the top bar turns solid when you scroll, in the artist's colour, instead of a blur.\n- Customise: Float moves in the preview, and the lyrics options turn the preview to the lyrics at the size you pick.\n- Smoother: the song title scroll, the 3D cover assembling, More in Settings, and Background follows the song.\n- Long-press menus: the blurred background no longer flickers as they open and close.\n- Liquid Glass: the tab bar stays clear when you switch tabs.\n- Home: the refresh button is gone. Pull down to refresh.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.0...ios-v7.4.1",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.1/Duotone.ipa",
-      "size": 20558167
+      "version": "7.4.2",
+      "versionDate": "2026-11-30T00:54:16Z",
+      "versionDescription": "The player opens again when you tap a song, and playlists keep their colour as they open.\n\nDuotone for iPhone 7.4.2\n\nFixed\n- Now Playing: tapping a song opens the player again. In 7.4.1 it could take a moment, or stop opening until the app was restarted.\n- Playlists and artists opened from a cover keep the page background while they open, instead of turning black.\n- Artists: photos have a thin outline, so a photo that is dark at the top no longer looks cut off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.1...ios-v7.4.2",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
+      "size": 20559090
     }
   ],
   "news": []

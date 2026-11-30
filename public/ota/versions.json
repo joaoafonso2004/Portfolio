@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-29T19:30:38.863Z",
+  "generatedAt": "2026-11-30T00:54:35.700Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.4.1",
-        "tag": "ios-v7.4.1",
-        "notes": "A smoother Now Playing, pages that open straight away, and solid top bars.\n\nDuotone for iPhone 7.4.1\n\nImproved\n- Now Playing: opening the player and the Eclipse cover change run more smoothly. Skipping no longer nudges the cover back, and the sides of the 3D cover darken with the disc.\n- Artists and playlists opened from a cover show their page right away instead of a black screen.\n- Playlists and artists: the top bar turns solid when you scroll, in the artist's colour, instead of a blur.\n- Customise: Float moves in the preview, and the lyrics options turn the preview to the lyrics at the size you pick.\n- Smoother: the song title scroll, the 3D cover assembling, More in Settings, and Background follows the song.\n- Long-press menus: the blurred background no longer flickers as they open and close.\n- Liquid Glass: the tab bar stays clear when you switch tabs.\n- Home: the refresh button is gone. Pull down to refresh.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.0...ios-v7.4.1",
-        "publishedAt": "2026-11-29T19:30:19Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.4.1",
+        "version": "7.4.2",
+        "tag": "ios-v7.4.2",
+        "notes": "The player opens again when you tap a song, and playlists keep their colour as they open.\n\nDuotone for iPhone 7.4.2\n\nFixed\n- Now Playing: tapping a song opens the player again. In 7.4.1 it could take a moment, or stop opening until the app was restarted.\n- Playlists and artists opened from a cover keep the page background while they open, instead of turning black.\n- Artists: photos have a thin outline, so a photo that is dark at the top no longer looks cut off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.1...ios-v7.4.2",
+        "publishedAt": "2026-11-30T00:54:16Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.4.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 20558167,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.1/Duotone.ipa",
+          "size": 20559090,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.1/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa"
       },
       "windows": {
         "version": "7.4.0",
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 7823882,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.0/Duotone-Setup.exe",
-          "downloads": 28
+          "downloads": 39
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.0/Duotone-Setup.exe"
       },
