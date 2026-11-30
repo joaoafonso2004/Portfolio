@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.4.4",
+          "date": "2026-11-30T04:46:58Z",
+          "localizedDescription": "The player opens smoothly on the first song, and artists no longer repeat songs.\n\nDuotone for iPhone 7.4.4\n\nFixed\n- Now Playing: tapping a song when nothing was playing no longer freezes the player halfway through opening. It now opens smoothly from start to finish.\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.2...ios-v7.4.4",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.4/Duotone.ipa",
+          "size": 20560436,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.4.2",
           "date": "2026-11-30T00:54:16Z",
           "localizedDescription": "The player opens again when you tap a song, and playlists keep their colour as they open.\n\nDuotone for iPhone 7.4.2\n\nFixed\n- Now Playing: tapping a song opens the player again. In 7.4.1 it could take a moment, or stop opening until the app was restarted.\n- Playlists and artists opened from a cover keep the page background while they open, instead of turning black.\n- Artists: photos have a thin outline, so a photo that is dark at the top no longer looks cut off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.1...ios-v7.4.2",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.2.8/Duotone.ipa",
           "size": 20496910,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.2.7",
-          "date": "2026-11-27T05:05:34Z",
-          "localizedDescription": "Playlists and artists now open without the page changing under you, and going back no longer blows up the cover.\n\nDuotone for iPhone 7.2.7\n\nImproved\n- Opening a playlist shows its cover, name and buttons right away. Only the songs wait, in their place.\n- Opening an artist shows the songs once, already complete and in the right order. Before, the list changed several times while it loaded.\n- Coming back to an artist's page no longer reloads it.\n\nFixed\n- Swiping back from a playlist or an artist: the cover shrinks from where it is on the page to its card, instead of growing to the size of the screen.\n\nMinimum version: 7.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.2.6...ios-v7.2.7",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.2.7/Duotone.ipa",
-          "size": 20464507,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.4.2",
-      "versionDate": "2026-11-30T00:54:16Z",
-      "versionDescription": "The player opens again when you tap a song, and playlists keep their colour as they open.\n\nDuotone for iPhone 7.4.2\n\nFixed\n- Now Playing: tapping a song opens the player again. In 7.4.1 it could take a moment, or stop opening until the app was restarted.\n- Playlists and artists opened from a cover keep the page background while they open, instead of turning black.\n- Artists: photos have a thin outline, so a photo that is dark at the top no longer looks cut off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.1...ios-v7.4.2",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
-      "size": 20559090
+      "version": "7.4.4",
+      "versionDate": "2026-11-30T04:46:58Z",
+      "versionDescription": "The player opens smoothly on the first song, and artists no longer repeat songs.\n\nDuotone for iPhone 7.4.4\n\nFixed\n- Now Playing: tapping a song when nothing was playing no longer freezes the player halfway through opening. It now opens smoothly from start to finish.\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.2...ios-v7.4.4",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.4/Duotone.ipa",
+      "size": 20560436
     }
   ],
   "news": []

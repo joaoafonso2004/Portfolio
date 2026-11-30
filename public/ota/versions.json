@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-11-30T04:38:13.345Z",
+  "generatedAt": "2026-11-30T04:47:17.505Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.4.2",
-        "tag": "ios-v7.4.2",
-        "notes": "The player opens again when you tap a song, and playlists keep their colour as they open.\n\nDuotone for iPhone 7.4.2\n\nFixed\n- Now Playing: tapping a song opens the player again. In 7.4.1 it could take a moment, or stop opening until the app was restarted.\n- Playlists and artists opened from a cover keep the page background while they open, instead of turning black.\n- Artists: photos have a thin outline, so a photo that is dark at the top no longer looks cut off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.1...ios-v7.4.2",
-        "publishedAt": "2026-11-30T00:54:16Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.4.2",
+        "version": "7.4.4",
+        "tag": "ios-v7.4.4",
+        "notes": "The player opens smoothly on the first song, and artists no longer repeat songs.\n\nDuotone for iPhone 7.4.4\n\nFixed\n- Now Playing: tapping a song when nothing was playing no longer freezes the player halfway through opening. It now opens smoothly from start to finish.\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.2...ios-v7.4.4",
+        "publishedAt": "2026-11-30T04:46:58Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.4.4",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 20559090,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
-          "downloads": 13
+          "size": 20560436,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.4/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.4/Duotone.ipa"
       },
       "windows": {
         "version": "7.4.4",
