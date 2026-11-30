@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.5.1",
+          "date": "2026-11-30T21:41:47Z",
+          "localizedDescription": "The player opens the moment you tap a song, songs with several artists link to each of them, and OG badges on profiles.\n\nDuotone for iPhone 7.5.1\n\nNew\n- Profiles: some profiles now show an OG badge on their photo.\n\nImproved\n- Now Playing: tapping a song opens the player right away, with that song on screen, instead of waiting for it to load first.\n- Artists: a song by several artists (like \"DaBoii, OHGEESY, Fenix Flexin\") now belongs to each of them. Tap the artist name in the player to choose whose page to open.\n\nFixed\n- Artists: the same song no longer shows twice when one copy has producer credits or a video tag in its title.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.4...ios-v7.5.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa",
+          "size": 20570481,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.4.4",
           "date": "2026-11-30T04:46:58Z",
           "localizedDescription": "The player opens smoothly on the first song, and artists no longer repeat songs.\n\nDuotone for iPhone 7.4.4\n\nFixed\n- Now Playing: tapping a song when nothing was playing no longer freezes the player halfway through opening. It now opens smoothly from start to finish.\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.2...ios-v7.4.4",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.3.0/Duotone.ipa",
           "size": 20500083,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.2.8",
-          "date": "2026-11-27T18:40:07Z",
-          "localizedDescription": "See your look change as you customise, try Liquid Glass, and find any setting in seconds.\n\nDuotone for iPhone 7.2.8\n\nNew\n- Customise shows the app live: Now Playing next to Home or a playlist, changing as you adjust. \"Next song\" previews the colours of what's coming up.\n- Liquid Glass: on iOS 26, turn it on in Customise for the tab bar, the mini player and the player's buttons in glass. Off by default.\n- Background follows the song: the artwork's colour washes the top of every page and changes with the music. Off by default, in Customise.\n- Search in Settings: type a name or what it does, and it opens the right section and lights up the setting.\n\nImproved\n- Settings show the one or two options you use most in each section. \"More\" opens the rest right there.\n- Shuffle goes through the whole list before repeating, even when you shuffle again or reopen the app.\n\nFixed\n- Opening a playlist: the cover lands in its place, without jumping up when the songs arrive.\n\nMinimum version: 7.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.2.7...ios-v7.2.8",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.2.8/Duotone.ipa",
-          "size": 20496910,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.4.4",
-      "versionDate": "2026-11-30T04:46:58Z",
-      "versionDescription": "The player opens smoothly on the first song, and artists no longer repeat songs.\n\nDuotone for iPhone 7.4.4\n\nFixed\n- Now Playing: tapping a song when nothing was playing no longer freezes the player halfway through opening. It now opens smoothly from start to finish.\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.2...ios-v7.4.4",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.4/Duotone.ipa",
-      "size": 20560436
+      "version": "7.5.1",
+      "versionDate": "2026-11-30T21:41:47Z",
+      "versionDescription": "The player opens the moment you tap a song, songs with several artists link to each of them, and OG badges on profiles.\n\nDuotone for iPhone 7.5.1\n\nNew\n- Profiles: some profiles now show an OG badge on their photo.\n\nImproved\n- Now Playing: tapping a song opens the player right away, with that song on screen, instead of waiting for it to load first.\n- Artists: a song by several artists (like \"DaBoii, OHGEESY, Fenix Flexin\") now belongs to each of them. Tap the artist name in the player to choose whose page to open.\n\nFixed\n- Artists: the same song no longer shows twice when one copy has producer credits or a video tag in its title.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.4...ios-v7.5.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa",
+      "size": 20570481
     }
   ],
   "news": []
