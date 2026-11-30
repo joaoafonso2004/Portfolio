@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:54:35.700Z",
+  "generatedAt": "2026-11-30T04:38:13.345Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 20559090,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
-          "downloads": 0
+          "downloads": 13
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa"
       },
       "windows": {
-        "version": "7.4.0",
-        "tag": "win-v7.4.0",
-        "notes": "Clearer words across the app, cleaner artist search, and Jump back in with your playlists' covers.\n\nDuotone for Windows 7.4.0\n\nNew\n- A look shared from Duotone for iPhone shows as a card in the conversation.\n\nImproved\n- Jump back in shows playlists with their own covers.\n- Artist search no longer lists fan channels, and says fans and monthly listeners.\n- Songs everywhere: playlists, profiles, shared cards and the Most songs order.\n- Share with friends or groups… in every menu.\n- A profile without a cover no longer leaves an empty space at the top.\n- On repeat on a profile says how many plays.\n- Sign in: the field says Email or username.\n\nFixed\n- Signing in with another account on the same PC no longer keeps the previous account's Pinned items and preferences.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.3.4...win-v7.4.0",
-        "publishedAt": "2026-11-29T02:33:59Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.4.0",
+        "version": "7.4.4",
+        "tag": "win-v7.4.4",
+        "notes": "Artists no longer repeat songs.\n\nDuotone for Windows 7.4.4\n\nFixed\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.4.0...win-v7.4.4",
+        "publishedAt": "2026-11-30T04:38:01Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.4.4",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 7823882,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.0/Duotone-Setup.exe",
-          "downloads": 39
+          "size": 7827289,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.4/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.4.4/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
