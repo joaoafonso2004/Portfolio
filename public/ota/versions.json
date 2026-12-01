@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:59:40.601Z",
+  "generatedAt": "2026-12-01T21:47:24.440Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21281392,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.6.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 49
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.6.0/Duotone.ipa"
       },
       "windows": {
-        "version": "7.6.0",
-        "tag": "win-v7.6.0",
-        "notes": "Albums open as a full page, a clearer equaliser, and cleaner artists.\n\nDuotone for Windows 7.6.0\n\nNew\n- Albums open as a full page, like playlists, with each song's duration. Add the whole album to your Liked Songs from its menu, and pin albums to the sidebar.\n- Equaliser: the bands now show their frequencies, in order from low to high, with ◣ and ◢ marking the two that lift everything below or above them. Hover a band to see what it does.\n\nImproved\n- Artists: when a song's title lists several singers, the artist and the song name no longer get swapped, and each artist is a separate click.\n- Artists: the same song from your Liked Songs and from one of your playlists now shows once.\n- Albums: songs with no artist take the album's artist, and they keep their duration.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.5.1...win-v7.6.0",
-        "publishedAt": "2026-12-01T04:58:46Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.6.0",
+        "version": "7.7.0",
+        "tag": "win-v7.7.0",
+        "notes": "Glass for the window, choose where a song starts and ends, and the channels behind your search results.\n\nDuotone for Windows 7.7.0\n\nNew\n- Window effect: Acrylic glass behind the app, or Mica on Windows 11, with a strength setting. Off by default. It replaces the old \"Window\" option.\n- Start and end: pick where any song starts and ends from its menu (\"Start and end…\"). It syncs to your other devices.\n- Settings: \"Allow explicit content\", on by default. Turn it off for clean versions where they exist, and to keep explicit songs out of Radio, autoplay, artist mixes and the Daily mix.\n- Search: when a song was posted by a channel that isn't the artist, the row says \"via\" and the channel. Click it, or use \"Go to channel\" in the menu, to see that channel's music.\n\nImproved\n- Artists: your songs (liked or in your playlists) come first on an artist's page, and the ones only in a playlist have a list mark.\n- Artists: collaborations written as \"A and B\" split into both artists when you already have each of them.\n- The equaliser in Settings applies right away to the song that's playing, unless that song has its own.\n- With Windows animations turned off, Reactive stays still, and its setting says so.\n\nFixed\n- Album, playlist and pinned covers that showed for a second and then disappeared.\n- Edit profile: \"Show my stats to everyone\" now waits for Save, and Cancel undoes it.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.6.0...win-v7.7.0",
+        "publishedAt": "2026-12-01T21:47:08Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8340649,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.6.0/Duotone-Setup.exe",
+          "size": 8342164,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.0/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.6.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
