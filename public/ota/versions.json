@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:04:40.567Z",
+  "generatedAt": "2026-12-01T04:59:02.668Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 20570481,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa",
-          "downloads": 2
+          "downloads": 20
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa"
       },
       "windows": {
-        "version": "7.5.1",
-        "tag": "win-v7.5.1",
-        "notes": "Clean mode in a window, a link for every artist, OG badges on profiles, and no more black flashes when resizing.\n\nDuotone for Windows 7.5.1\n\nNew\n- Clean mode (F11) can now run in a window. Switch between Window and Full screen in the corner, or press F. F11 remembers your choice.\n- Profiles: some profiles now show an OG badge on their photo.\n\nImproved\n- Artists: a song by several artists shows each of them, and each name opens that artist's page. The song also counts on each of their pages.\n\nFixed\n- Now Playing: the cover no longer flashes black while you resize the window.\n- Artists: the same song no longer shows twice when one copy has producer credits or a video tag in its title.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.4.4...win-v7.5.1",
-        "publishedAt": "2026-11-30T22:04:21Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.5.1",
+        "version": "7.6.0",
+        "tag": "win-v7.6.0",
+        "notes": "Albums open as a full page, a clearer equaliser, and cleaner artists.\n\nDuotone for Windows 7.6.0\n\nNew\n- Albums open as a full page, like playlists, with each song's duration. Add the whole album to your Liked Songs from its menu, and pin albums to the sidebar.\n- Equaliser: the bands now show their frequencies, in order from low to high, with ◣ and ◢ marking the two that lift everything below or above them. Hover a band to see what it does.\n\nImproved\n- Artists: when a song's title lists several singers, the artist and the song name no longer get swapped, and each artist is a separate click.\n- Artists: the same song from your Liked Songs and from one of your playlists now shows once.\n- Albums: songs with no artist take the album's artist, and they keep their duration.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.5.1...win-v7.6.0",
+        "publishedAt": "2026-12-01T04:58:46Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.6.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 7828152,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.5.1/Duotone-Setup.exe",
+          "size": 8340649,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.6.0/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.5.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.6.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
