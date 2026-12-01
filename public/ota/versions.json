@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-01T21:47:24.440Z",
+  "generatedAt": "2026-12-01T21:57:14.413Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.6.0",
-        "tag": "ios-v7.6.0",
-        "notes": "A clearer equaliser, Liquid Glass on by default, and the player opening on your first tap.\n\nDuotone for iPhone 7.6.0\n\nNew\n- Equaliser: the bands now show their frequencies, in order from low to high, with ◣ and ◢ marking the two that lift everything below or above them. Touch a band to see what it does.\n- Liquid Glass is now on by default on iOS 26, at 15% opacity and 5% blur. If you already use it, your settings stay as they are. You can turn it off in Settings › Customise.\n\nImproved\n- Now Playing: after you close the player with ✕, the next song you tap opens it straight away. Tapping a song while the player is still settling into the mini player opens it too.\n- Artists: when a song's title lists several singers, the artist and the song name no longer get swapped, and each artist is a separate tap.\n- Artists: the same song from your Liked Songs and from one of your playlists now shows once.\n- Albums: songs with no artist take the album's artist, and they keep their duration.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.5.1...ios-v7.6.0",
-        "publishedAt": "2026-12-01T04:59:26Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.6.0",
+        "version": "7.7.0",
+        "tag": "ios-v7.7.0",
+        "notes": "Choose where a song starts and ends, a setting for explicit content, and a smoother player opening.\n\nDuotone for iPhone 7.7.0\n\nNew\n- Start and end: pick where any song starts and ends from its menu (\"Start and end…\"). It syncs to your other devices.\n- Settings: \"Allow explicit content\", on by default. Turn it off for clean versions where they exist, and to keep explicit songs out of Radio, autoplay, artist mixes and the Daily mix.\n- \"Go to channel\" in a song's menu, when the song was posted by a channel that isn't the artist. It opens the channel's music.\n\nImproved\n- Now Playing opens smoothly when you tap a song, without stalling halfway.\n- Artists: your songs (liked or in your playlists) come first on an artist's page.\n- Artists: collaborations written as \"A and B\" split into both artists when you already have each of them.\n- The equaliser in Settings applies right away to the song that's playing, unless that song has its own.\n\nFixed\n- Edit profile: \"Show my stats to everyone\" now waits for Save, and Cancel undoes it.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.6.0...ios-v7.7.0",
+        "publishedAt": "2026-12-01T21:56:55Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.7.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21281392,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.6.0/Duotone.ipa",
-          "downloads": 49
+          "size": 21303418,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.6.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.0/Duotone.ipa"
       },
       "windows": {
         "version": "7.7.0",
