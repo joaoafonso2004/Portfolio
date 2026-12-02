@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:45:17.058Z",
+  "generatedAt": "2026-12-02T15:25:13.997Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21305818,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa",
-          "downloads": 0
+          "downloads": 38
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa"
       },
       "windows": {
-        "version": "7.7.1",
-        "tag": "win-v7.7.1",
-        "notes": "An Auto pre-amp for the equaliser.\n\nDuotone for Windows 7.7.1\n\nNew\n- Settings › Sound: \"Auto pre-amp\", off by default. Turn it on and the whole song lowers by your equaliser's biggest boost, so boosts stay clean instead of compressed. Songs sound quieter, so turn the volume up.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.0...win-v7.7.1",
-        "publishedAt": "2026-12-02T03:33:11Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.1",
+        "version": "7.7.2",
+        "tag": "win-v7.7.2",
+        "notes": "Equaliser boosts no longer distort.\n\nDuotone for Windows 7.7.2\n\nFixed\n- Equaliser: raising a band no longer distorts the sound. Boosted peaks used to go past the speakers' limit and get clipped; a real limiter now holds them, so bass boosts stay clean.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.1...win-v7.7.2",
+        "publishedAt": "2026-12-02T15:24:54Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8338096,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.1/Duotone-Setup.exe",
-          "downloads": 7
+          "size": 8340365,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.2/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.2/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
