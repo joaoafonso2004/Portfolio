@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:51:43.109Z",
+  "generatedAt": "2026-12-02T03:33:23.604Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21303418,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.0/Duotone.ipa",
-          "downloads": 10
+          "downloads": 18
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.0/Duotone.ipa"
       },
       "windows": {
-        "version": "7.7.0",
-        "tag": "win-v7.7.0",
-        "notes": "Glass for the window, choose where a song starts and ends, and the channels behind your search results.\n\nDuotone for Windows 7.7.0\n\nNew\n- Window effect: Acrylic glass behind the app, or Mica on Windows 11, with a strength setting. Off by default. It replaces the old \"Window\" option.\n- Start and end: pick where any song starts and ends from its menu (\"Start and end…\"). It syncs to your other devices.\n- Settings: \"Allow explicit content\", on by default. Turn it off for clean versions where they exist, and to keep explicit songs out of Radio, autoplay, artist mixes and the Daily mix.\n- Search: when a song was posted by a channel that isn't the artist, the row says \"via\" and the channel. Click it, or use \"Go to channel\" in the menu, to see that channel's music.\n\nImproved\n- Artists: your songs (liked or in your playlists) come first on an artist's page, and the ones only in a playlist have a list mark.\n- Artists: collaborations written as \"A and B\" split into both artists when you already have each of them.\n- The equaliser in Settings applies right away to the song that's playing, unless that song has its own.\n- With Windows animations turned off, Reactive stays still, and its setting says so.\n\nFixed\n- Album, playlist and pinned covers that showed for a second and then disappeared.\n- Edit profile: \"Show my stats to everyone\" now waits for Save, and Cancel undoes it.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.6.0...win-v7.7.0",
-        "publishedAt": "2026-12-01T21:47:08Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.0",
+        "version": "7.7.1",
+        "tag": "win-v7.7.1",
+        "notes": "An Auto pre-amp for the equaliser.\n\nDuotone for Windows 7.7.1\n\nNew\n- Settings › Sound: \"Auto pre-amp\", off by default. Turn it on and the whole song lowers by your equaliser's biggest boost, so boosts stay clean instead of compressed. Songs sound quieter, so turn the volume up.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.0...win-v7.7.1",
+        "publishedAt": "2026-12-02T03:33:11Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8342164,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.0/Duotone-Setup.exe",
-          "downloads": 21
+          "size": 8338096,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.1/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
