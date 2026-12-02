@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:12:17.208Z",
+  "generatedAt": "2026-12-02T16:20:30.698Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21305818,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa",
-          "downloads": 39
+          "downloads": 40
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa"
       },
       "windows": {
-        "version": "7.7.2",
-        "tag": "win-v7.7.2",
-        "notes": "Equaliser boosts no longer distort.\n\nDuotone for Windows 7.7.2\n\nFixed\n- Equaliser: raising a band no longer distorts the sound. Boosted peaks used to go past the speakers' limit and get clipped; a real limiter now holds them, so bass boosts stay clean.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.1...win-v7.7.2",
-        "publishedAt": "2026-12-02T15:24:54Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.2",
+        "version": "7.7.3",
+        "tag": "win-v7.7.3",
+        "notes": "Animations no longer depend on Windows settings.\n\nDuotone for Windows 7.7.3\n\nImproved\n- Animations and smooth scrolling now play even with Windows' \"Animation effects\" turned off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.2...win-v7.7.3",
+        "publishedAt": "2026-12-02T16:08:41Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.3",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8340365,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.2/Duotone-Setup.exe",
-          "downloads": 14
+          "size": 8341703,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.3/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.2/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.3/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
