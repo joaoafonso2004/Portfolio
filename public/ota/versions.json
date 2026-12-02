@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T16:20:30.698Z",
+  "generatedAt": "2026-12-02T18:29:39.369Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.7.1",
-        "tag": "ios-v7.7.1",
-        "notes": "Songs start sooner when you tap them, and an Auto pre-amp for the equaliser.\n\nDuotone for iPhone 7.7.1\n\nNew\n- Settings › Sound: \"Auto pre-amp\", off by default. Turn it on and the whole song lowers by your equaliser's biggest boost, so boosts stay clean instead of compressed. Songs sound quieter, so turn the volume up.\n\nImproved\n- Tapping a song: the music starts sooner, and the player still opens smoothly.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.0...ios-v7.7.1",
-        "publishedAt": "2026-12-02T03:45:00Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.7.1",
+        "version": "7.7.3",
+        "tag": "ios-v7.7.3",
+        "notes": "Equaliser boosts no longer distort.\n\nDuotone for iPhone 7.7.3\n\nFixed\n- Equaliser: raising a band no longer distorts the sound. The limiter now lowers the volume just before a loud peak instead of bending the wave on it, so bass boosts stay clean.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.1...ios-v7.7.3",
+        "publishedAt": "2026-12-02T16:13:13Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.7.3",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21305818,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa",
-          "downloads": 40
+          "size": 21307901,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.3/Duotone.ipa",
+          "downloads": 1
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.3/Duotone.ipa"
       },
       "windows": {
         "version": "7.7.3",
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 8341703,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.3/Duotone-Setup.exe",
-          "downloads": 0
+          "downloads": 15
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.3/Duotone-Setup.exe"
       },
