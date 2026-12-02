@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-02T19:36:32.287Z",
+  "generatedAt": "2026-12-02T19:47:35.691Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.7.3",
-        "tag": "ios-v7.7.3",
-        "notes": "Equaliser boosts no longer distort.\n\nDuotone for iPhone 7.7.3\n\nFixed\n- Equaliser: raising a band no longer distorts the sound. The limiter now lowers the volume just before a loud peak instead of bending the wave on it, so bass boosts stay clean.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.1...ios-v7.7.3",
-        "publishedAt": "2026-12-02T16:13:13Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.7.3",
+        "version": "7.7.4",
+        "tag": "ios-v7.7.4",
+        "notes": "Age-restricted songs play, and no longer stop the queue.\n\nDuotone for iPhone 7.7.4\n\nImproved\n- Age-restricted songs now play: Duotone finds the official audio of the same song and plays it in their place. It looks while the song before is still playing, so it works with the screen locked, and it remembers the copy for next time. With no safe copy, the song is skipped.\n\nFixed\n- An age-restricted song could stop playback for good with the screen locked. It was sent to a player that can't play it either; now it plays the copy or moves on.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.3...ios-v7.7.4",
+        "publishedAt": "2026-12-02T19:36:11Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.7.4",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21307901,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.3/Duotone.ipa",
-          "downloads": 4
+          "size": 21313215,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.4/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.3/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.4/Duotone.ipa"
       },
       "windows": {
         "version": "7.7.4",
