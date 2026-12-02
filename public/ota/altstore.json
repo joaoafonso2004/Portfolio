@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.7.1",
+          "date": "2026-12-02T03:45:00Z",
+          "localizedDescription": "Songs start sooner when you tap them, and an Auto pre-amp for the equaliser.\n\nDuotone for iPhone 7.7.1\n\nNew\n- Settings › Sound: \"Auto pre-amp\", off by default. Turn it on and the whole song lowers by your equaliser's biggest boost, so boosts stay clean instead of compressed. Songs sound quieter, so turn the volume up.\n\nImproved\n- Tapping a song: the music starts sooner, and the player still opens smoothly.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.0...ios-v7.7.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa",
+          "size": 21305818,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.7.0",
           "date": "2026-12-01T21:56:55Z",
           "localizedDescription": "Choose where a song starts and ends, a setting for explicit content, and a smoother player opening.\n\nDuotone for iPhone 7.7.0\n\nNew\n- Start and end: pick where any song starts and ends from its menu (\"Start and end…\"). It syncs to your other devices.\n- Settings: \"Allow explicit content\", on by default. Turn it off for clean versions where they exist, and to keep explicit songs out of Radio, autoplay, artist mixes and the Daily mix.\n- \"Go to channel\" in a song's menu, when the song was posted by a channel that isn't the artist. It opens the channel's music.\n\nImproved\n- Now Playing opens smoothly when you tap a song, without stalling halfway.\n- Artists: your songs (liked or in your playlists) come first on an artist's page.\n- Artists: collaborations written as \"A and B\" split into both artists when you already have each of them.\n- The equaliser in Settings applies right away to the song that's playing, unless that song has its own.\n\nFixed\n- Edit profile: \"Show my stats to everyone\" now waits for Save, and Cancel undoes it.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.6.0...ios-v7.7.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.3.3/Duotone.ipa",
           "size": 20521857,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.3.2",
-          "date": "2026-11-28T04:25:53Z",
-          "localizedDescription": "The real iOS 26 tab bar, glass opacity you can set, and a tidier mini player.\n\nDuotone for iPhone 7.3.2\n\nNew\n- Liquid Glass: the tabs are now the system tab bar, so you can hold the selected tab and drag the glass lens from tab to tab.\n- Customise: a Glass opacity slider under Liquid Glass, from clear glass to a dark capsule.\n- Up next: an X on the \"Back to …\" row hides it.\n\nImproved\n- Liquid Glass: the mini player capsule is now smaller than the tab bar, and its artwork has rounded corners and sits centred.\n\nFixed\n- The mini player artwork had almost square corners; they are rounded again.\n\nMinimum version: 7.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.3.1...ios-v7.3.2",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.3.2/Duotone.ipa",
-          "size": 20511786,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.7.0",
-      "versionDate": "2026-12-01T21:56:55Z",
-      "versionDescription": "Choose where a song starts and ends, a setting for explicit content, and a smoother player opening.\n\nDuotone for iPhone 7.7.0\n\nNew\n- Start and end: pick where any song starts and ends from its menu (\"Start and end…\"). It syncs to your other devices.\n- Settings: \"Allow explicit content\", on by default. Turn it off for clean versions where they exist, and to keep explicit songs out of Radio, autoplay, artist mixes and the Daily mix.\n- \"Go to channel\" in a song's menu, when the song was posted by a channel that isn't the artist. It opens the channel's music.\n\nImproved\n- Now Playing opens smoothly when you tap a song, without stalling halfway.\n- Artists: your songs (liked or in your playlists) come first on an artist's page.\n- Artists: collaborations written as \"A and B\" split into both artists when you already have each of them.\n- The equaliser in Settings applies right away to the song that's playing, unless that song has its own.\n\nFixed\n- Edit profile: \"Show my stats to everyone\" now waits for Save, and Cancel undoes it.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.6.0...ios-v7.7.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.0/Duotone.ipa",
-      "size": 21303418
+      "version": "7.7.1",
+      "versionDate": "2026-12-02T03:45:00Z",
+      "versionDescription": "Songs start sooner when you tap them, and an Auto pre-amp for the equaliser.\n\nDuotone for iPhone 7.7.1\n\nNew\n- Settings › Sound: \"Auto pre-amp\", off by default. Turn it on and the whole song lowers by your equaliser's biggest boost, so boosts stay clean instead of compressed. Songs sound quieter, so turn the volume up.\n\nImproved\n- Tapping a song: the music starts sooner, and the player still opens smoothly.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.0...ios-v7.7.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.1/Duotone.ipa",
+      "size": 21305818
     }
   ],
   "news": []
