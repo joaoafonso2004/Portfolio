@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:00:00.422Z",
+  "generatedAt": "2026-12-03T14:32:02.089Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21511857,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
-          "downloads": 21
+          "downloads": 39
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa"
       },
       "windows": {
-        "version": "7.8.1",
-        "tag": "win-v7.8.1",
-        "notes": "Your 2026 comes alive on Home.\n\nDuotone for Windows 7.8.1\n\nNew\n- The Your 2026 card on Home has holographic ribbons that float and follow your mouse.\n- Your story now grows out of the card when you open it, and goes back into it when you close.\n- The first time, the card appears on Home and your story opens from it.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.8.0...win-v7.8.1",
-        "publishedAt": "2026-12-03T02:50:59Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.8.1",
+        "version": "7.9.0",
+        "tag": "win-v7.9.0",
+        "notes": "Bring your playlists over from Lyra.\n\nDuotone for Windows 7.9.0\n\nNew\n- Import a playlist from Lyra: paste the link of a shared Lyra playlist in Import.\n- Smart Shuffle adds suggestions more often in short playlists, and with repeat on, every round brings new ones.\n- If playback ever breaks, it can now be fixed without waiting for an update.\n\nFixed\n- Leaving Ambient full screen no longer flickers.\n- AutoMix keeps working when you remove the next song from the queue.\n- Your 2026: the photos of your top and new artists show up even when they load late, and Top genre and listening age are back.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.8.1...win-v7.9.0",
+        "publishedAt": "2026-12-03T14:30:27Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.9.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8497036,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.1/Duotone-Setup.exe",
-          "downloads": 14
+          "size": 8525111,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.9.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.9.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
