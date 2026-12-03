@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:31:57.259Z",
+  "generatedAt": "2026-12-03T01:44:42.903Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21314425,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.5/Duotone.ipa",
-          "downloads": 0
+          "downloads": 19
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.5/Duotone.ipa"
       },
       "windows": {
-        "version": "7.7.5",
-        "tag": "win-v7.7.5",
-        "notes": "AutoMix on Windows.\n\nDuotone for Windows 7.7.5\n\nNew\n- AutoMix (Settings › Sound): songs blend like a DJ set. When the tempos match, the next song comes in on the beat; otherwise with a cut or a filter at the end of a phrase. Without a clear beat it falls back to a short crossfade.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.4...win-v7.7.5",
-        "publishedAt": "2026-12-02T21:26:02Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.7.5",
+        "version": "7.8.0",
+        "tag": "win-v7.8.0",
+        "notes": "Your 2026: your year in music.\n\nDuotone for Windows 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Save it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above Continue and your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.5...win-v7.8.0",
+        "publishedAt": "2026-12-03T01:43:12Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.8.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8351862,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.5/Duotone-Setup.exe",
+          "size": 8494466,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.0/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.7.5/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
