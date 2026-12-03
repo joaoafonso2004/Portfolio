@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.10.0",
+          "date": "2026-12-03T20:09:25Z",
+          "localizedDescription": "Your artists, counted right.\n\nDuotone for iPhone 7.10.0\n\nNew\n- In the car: the Live Activity shows the next song, with a small card for the CarPlay dashboard on iOS 26.\n- In the car, Now Playing shows clean titles and where the song is playing from (\"From Liked Songs\").\n- Artist page: Most played and Newest sit right above the songs.\n\nImproved\n- A song's artist is the real artist, not the channel that uploaded it: in your stats, Your 2026, the monthly recap and Artists.\n- Your 2026: new artists are real first listens, and your listening personality fits what you play.\n- Home follows what you listen to most, and Discover daily skips what you heard in the last two weeks.\n- Artist page: Most played and Newest order the whole list, and songs with no plays or date go last.\n\nFixed\n- Social: a friend who stopped listening shows as Online, not stuck at the end of a song.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.9.0...ios-v7.10.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa",
+          "size": 21586723,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.9.0",
           "date": "2026-12-03T14:38:57Z",
           "localizedDescription": "Bring your playlists over from Lyra.\n\nDuotone for iPhone 7.9.0\n\nNew\n- Import a playlist from Lyra: paste the link of a shared Lyra playlist in Import.\n- Smart Shuffle adds suggestions more often in short playlists, and with repeat on, every round brings new ones.\n- If playback ever breaks, it can now be fixed without waiting for an update.\n- Hold a folder in Playlists or a friend in Social and it lifts above the blur before the menu, like songs do.\n- The artist page now comes in section by section as the photo lands.\n\nFixed\n- AutoMix keeps working when you remove the next song from the queue.\n- Your 2026: the photos of your top and new artists show up even when they load late, and Top genre and listening age are back.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.8.1...ios-v7.9.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa",
           "size": 20570481,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.4.4",
-          "date": "2026-11-30T04:46:58Z",
-          "localizedDescription": "The player opens smoothly on the first song, and artists no longer repeat songs.\n\nDuotone for iPhone 7.4.4\n\nFixed\n- Now Playing: tapping a song when nothing was playing no longer freezes the player halfway through opening. It now opens smoothly from start to finish.\n- Artists: the same song from a single and an album shows once.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.2...ios-v7.4.4",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.4/Duotone.ipa",
-          "size": 20560436,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.9.0",
-      "versionDate": "2026-12-03T14:38:57Z",
-      "versionDescription": "Bring your playlists over from Lyra.\n\nDuotone for iPhone 7.9.0\n\nNew\n- Import a playlist from Lyra: paste the link of a shared Lyra playlist in Import.\n- Smart Shuffle adds suggestions more often in short playlists, and with repeat on, every round brings new ones.\n- If playback ever breaks, it can now be fixed without waiting for an update.\n- Hold a folder in Playlists or a friend in Social and it lifts above the blur before the menu, like songs do.\n- The artist page now comes in section by section as the photo lands.\n\nFixed\n- AutoMix keeps working when you remove the next song from the queue.\n- Your 2026: the photos of your top and new artists show up even when they load late, and Top genre and listening age are back.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.8.1...ios-v7.9.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.9.0/Duotone.ipa",
-      "size": 21548487
+      "version": "7.10.0",
+      "versionDate": "2026-12-03T20:09:25Z",
+      "versionDescription": "Your artists, counted right.\n\nDuotone for iPhone 7.10.0\n\nNew\n- In the car: the Live Activity shows the next song, with a small card for the CarPlay dashboard on iOS 26.\n- In the car, Now Playing shows clean titles and where the song is playing from (\"From Liked Songs\").\n- Artist page: Most played and Newest sit right above the songs.\n\nImproved\n- A song's artist is the real artist, not the channel that uploaded it: in your stats, Your 2026, the monthly recap and Artists.\n- Your 2026: new artists are real first listens, and your listening personality fits what you play.\n- Home follows what you listen to most, and Discover daily skips what you heard in the last two weeks.\n- Artist page: Most played and Newest order the whole list, and songs with no plays or date go last.\n\nFixed\n- Social: a friend who stopped listening shows as Online, not stuck at the end of a song.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.9.0...ios-v7.10.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa",
+      "size": 21586723
     }
   ],
   "news": []
