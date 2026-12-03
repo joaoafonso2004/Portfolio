@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-03T14:32:02.089Z",
+  "generatedAt": "2026-12-03T14:40:32.767Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.8.0",
-        "tag": "ios-v7.8.0",
-        "notes": "Your 2026: your year in music.\n\nDuotone for iPhone 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Share it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.5...ios-v7.8.0",
-        "publishedAt": "2026-12-03T01:47:04Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.8.0",
+        "version": "7.9.0",
+        "tag": "ios-v7.9.0",
+        "notes": "Bring your playlists over from Lyra.\n\nDuotone for iPhone 7.9.0\n\nNew\n- Import a playlist from Lyra: paste the link of a shared Lyra playlist in Import.\n- Smart Shuffle adds suggestions more often in short playlists, and with repeat on, every round brings new ones.\n- If playback ever breaks, it can now be fixed without waiting for an update.\n- Hold a folder in Playlists or a friend in Social and it lifts above the blur before the menu, like songs do.\n- The artist page now comes in section by section as the photo lands.\n\nFixed\n- AutoMix keeps working when you remove the next song from the queue.\n- Your 2026: the photos of your top and new artists show up even when they load late, and Top genre and listening age are back.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.8.1...ios-v7.9.0",
+        "publishedAt": "2026-12-03T14:38:57Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.9.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21511857,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
-          "downloads": 39
+          "size": 21548487,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.9.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.9.0/Duotone.ipa"
       },
       "windows": {
         "version": "7.9.0",

@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.9.0",
+          "date": "2026-12-03T14:38:57Z",
+          "localizedDescription": "Bring your playlists over from Lyra.\n\nDuotone for iPhone 7.9.0\n\nNew\n- Import a playlist from Lyra: paste the link of a shared Lyra playlist in Import.\n- Smart Shuffle adds suggestions more often in short playlists, and with repeat on, every round brings new ones.\n- If playback ever breaks, it can now be fixed without waiting for an update.\n- Hold a folder in Playlists or a friend in Social and it lifts above the blur before the menu, like songs do.\n- The artist page now comes in section by section as the photo lands.\n\nFixed\n- AutoMix keeps working when you remove the next song from the queue.\n- Your 2026: the photos of your top and new artists show up even when they load late, and Top genre and listening age are back.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.8.1...ios-v7.9.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.9.0/Duotone.ipa",
+          "size": 21548487,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.8.0",
           "date": "2026-12-03T01:47:04Z",
           "localizedDescription": "Your 2026: your year in music.\n\nDuotone for iPhone 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Share it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.5...ios-v7.8.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.4/Duotone.ipa",
           "size": 20560436,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.4.2",
-          "date": "2026-11-30T00:54:16Z",
-          "localizedDescription": "The player opens again when you tap a song, and playlists keep their colour as they open.\n\nDuotone for iPhone 7.4.2\n\nFixed\n- Now Playing: tapping a song opens the player again. In 7.4.1 it could take a moment, or stop opening until the app was restarted.\n- Playlists and artists opened from a cover keep the page background while they open, instead of turning black.\n- Artists: photos have a thin outline, so a photo that is dark at the top no longer looks cut off.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.1...ios-v7.4.2",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
-          "size": 20559090,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.8.0",
-      "versionDate": "2026-12-03T01:47:04Z",
-      "versionDescription": "Your 2026: your year in music.\n\nDuotone for iPhone 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Share it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.5...ios-v7.8.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
-      "size": 21511857
+      "version": "7.9.0",
+      "versionDate": "2026-12-03T14:38:57Z",
+      "versionDescription": "Bring your playlists over from Lyra.\n\nDuotone for iPhone 7.9.0\n\nNew\n- Import a playlist from Lyra: paste the link of a shared Lyra playlist in Import.\n- Smart Shuffle adds suggestions more often in short playlists, and with repeat on, every round brings new ones.\n- If playback ever breaks, it can now be fixed without waiting for an update.\n- Hold a folder in Playlists or a friend in Social and it lifts above the blur before the menu, like songs do.\n- The artist page now comes in section by section as the photo lands.\n\nFixed\n- AutoMix keeps working when you remove the next song from the queue.\n- Your 2026: the photos of your top and new artists show up even when they load late, and Top genre and listening age are back.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.8.1...ios-v7.9.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.9.0/Duotone.ipa",
+      "size": 21548487
     }
   ],
   "news": []
