@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:48:37.883Z",
+  "generatedAt": "2026-12-03T02:52:40.103Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21511857,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 7
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa"
       },
       "windows": {
-        "version": "7.8.0",
-        "tag": "win-v7.8.0",
-        "notes": "Your 2026: your year in music.\n\nDuotone for Windows 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Save it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above Continue and your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.7.5...win-v7.8.0",
-        "publishedAt": "2026-12-03T01:43:12Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.8.0",
+        "version": "7.8.1",
+        "tag": "win-v7.8.1",
+        "notes": "Your 2026 comes alive on Home.\n\nDuotone for Windows 7.8.1\n\nNew\n- The Your 2026 card on Home has holographic ribbons that float and follow your mouse.\n- Your story now grows out of the card when you open it, and goes back into it when you close.\n- The first time, the card appears on Home and your story opens from it.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.8.0...win-v7.8.1",
+        "publishedAt": "2026-12-03T02:50:59Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.8.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8494466,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.0/Duotone-Setup.exe",
+          "size": 8497036,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.1/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.8.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
