@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-03T01:44:42.903Z",
+  "generatedAt": "2026-12-03T01:48:37.883Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "7.7.5",
-        "tag": "ios-v7.7.5",
-        "notes": "Faster HD cover and steady buttons when the player opens.\n\nDuotone for iPhone 7.7.5\n\nImproved\n- The HD cover now arrives as soon as the player stops moving, about half a second sooner, and starts downloading the moment you tap the song.\n- The blurred artwork behind the player shows from the first frame, and no longer changes when the HD cover arrives (also when skipping).\n\nFixed\n- The heart no longer empties for a moment when the player opens.\n- The play button shows pause from the tap, instead of play and then pause.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.4...ios-v7.7.5",
-        "publishedAt": "2026-12-02T21:30:22Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.7.5",
+        "version": "7.8.0",
+        "tag": "ios-v7.8.0",
+        "notes": "Your 2026: your year in music.\n\nDuotone for iPhone 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Share it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.5...ios-v7.8.0",
+        "publishedAt": "2026-12-03T01:47:04Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v7.8.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21314425,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.5/Duotone.ipa",
-          "downloads": 19
+          "size": 21511857,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.5/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa"
       },
       "windows": {
         "version": "7.8.0",

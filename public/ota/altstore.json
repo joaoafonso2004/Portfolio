@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.8.0",
+          "date": "2026-12-03T01:47:04Z",
+          "localizedDescription": "Your 2026: your year in music.\n\nDuotone for iPhone 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Share it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.5...ios-v7.8.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
+          "size": 21511857,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.7.5",
           "date": "2026-12-02T21:30:22Z",
           "localizedDescription": "Faster HD cover and steady buttons when the player opens.\n\nDuotone for iPhone 7.7.5\n\nImproved\n- The HD cover now arrives as soon as the player stops moving, about half a second sooner, and starts downloading the moment you tap the song.\n- The blurred artwork behind the player shows from the first frame, and no longer changes when the HD cover arrives (also when skipping).\n\nFixed\n- The heart no longer empties for a moment when the player opens.\n- The play button shows pause from the tap, instead of play and then pause.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.4...ios-v7.7.5",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.2/Duotone.ipa",
           "size": 20559090,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.4.1",
-          "date": "2026-11-29T19:30:19Z",
-          "localizedDescription": "A smoother Now Playing, pages that open straight away, and solid top bars.\n\nDuotone for iPhone 7.4.1\n\nImproved\n- Now Playing: opening the player and the Eclipse cover change run more smoothly. Skipping no longer nudges the cover back, and the sides of the 3D cover darken with the disc.\n- Artists and playlists opened from a cover show their page right away instead of a black screen.\n- Playlists and artists: the top bar turns solid when you scroll, in the artist's colour, instead of a blur.\n- Customise: Float moves in the preview, and the lyrics options turn the preview to the lyrics at the size you pick.\n- Smoother: the song title scroll, the 3D cover assembling, More in Settings, and Background follows the song.\n- Long-press menus: the blurred background no longer flickers as they open and close.\n- Liquid Glass: the tab bar stays clear when you switch tabs.\n- Home: the refresh button is gone. Pull down to refresh.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.0...ios-v7.4.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.4.1/Duotone.ipa",
-          "size": 20558167,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.7.5",
-      "versionDate": "2026-12-02T21:30:22Z",
-      "versionDescription": "Faster HD cover and steady buttons when the player opens.\n\nDuotone for iPhone 7.7.5\n\nImproved\n- The HD cover now arrives as soon as the player stops moving, about half a second sooner, and starts downloading the moment you tap the song.\n- The blurred artwork behind the player shows from the first frame, and no longer changes when the HD cover arrives (also when skipping).\n\nFixed\n- The heart no longer empties for a moment when the player opens.\n- The play button shows pause from the tap, instead of play and then pause.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.4...ios-v7.7.5",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.5/Duotone.ipa",
-      "size": 21314425
+      "version": "7.8.0",
+      "versionDate": "2026-12-03T01:47:04Z",
+      "versionDescription": "Your 2026: your year in music.\n\nDuotone for iPhone 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Share it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.5...ios-v7.8.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
+      "size": 21511857
     }
   ],
   "news": []
