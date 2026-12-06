@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:59:14.673Z",
+  "generatedAt": "2026-12-06T18:02:07.240Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21586723,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa",
-          "downloads": 95
+          "downloads": 99
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa"
       },
       "windows": {
-        "version": "7.10.0",
-        "tag": "win-v7.10.0",
-        "notes": "Your artists, counted right.\n\nDuotone for Windows 7.10.0\n\nImproved\n- A song's artist is the real artist, not the channel that uploaded it: in your stats, Your 2026, the monthly recap and Artists.\n- Your 2026: new artists are real first listens, and your listening personality fits what you play.\n- Home follows what you listen to most, and Discover daily skips what you heard in the last two weeks.\n- Artist page: Most played and Newest order the whole list, and songs with no plays or date go last.\n- The volume bar is a straight bar, like the song's.\n\nFixed\n- The arrows on Home rows scroll again.\n- Social: a friend who stopped listening shows as Online, not stuck at the end of a song.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.9.0...win-v7.10.0",
-        "publishedAt": "2026-12-03T20:02:55Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.10.0",
+        "version": "7.10.1",
+        "tag": "win-v7.10.1",
+        "notes": "Songs start sooner.\n\nDuotone for Windows 7.10.1\n\nImproved\n- New songs start sooner, especially on a slow connection: playback begins as soon as the first audio arrives.\n- Clicking a song you were hovering over carries on from what had already started loading.\n\nFixed\n- The handles on the volume and song bars sit centred on the bar.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.10.0...win-v7.10.1",
+        "publishedAt": "2026-12-06T18:00:37Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.10.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8527681,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.10.0/Duotone-Setup.exe",
-          "downloads": 43
+          "size": 8524450,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.10.1/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.10.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.10.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
