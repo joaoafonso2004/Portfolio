@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:04:40.503Z",
+  "generatedAt": "2026-12-07T22:50:24.417Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21586723,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa",
-          "downloads": 130
+          "downloads": 138
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa"
       },
       "windows": {
-        "version": "7.10.1",
-        "tag": "win-v7.10.1",
-        "notes": "Songs start sooner.\n\nDuotone for Windows 7.10.1\n\nImproved\n- New songs start sooner, especially on a slow connection: playback begins as soon as the first audio arrives.\n- Clicking a song you were hovering over carries on from what had already started loading.\n\nFixed\n- The handles on the volume and song bars sit centred on the bar.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.10.0...win-v7.10.1",
-        "publishedAt": "2026-12-06T18:00:37Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.10.1",
+        "version": "7.11.0",
+        "tag": "win-v7.11.0",
+        "notes": "Skip the talking, sort by album.\n\nDuotone for Windows 7.11.0\n\nNew\n- Skip non-music parts: spoken intros and video endings are skipped on their own (Settings). A start and end you set yourself always wins.\n- Sort a playlist by album.\n- Artists: show all your artists or just your favourites.\n\nImproved\n- Discoveries follow the genres you listen to most, with a little from elsewhere.\n- Artists no longer lists people who only appear as a guest (\"feat.\"), unless they're a favourite.\n\nFixed\n- Songs no longer show up as artists in Artists.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.10.1...win-v7.11.0",
+        "publishedAt": "2026-12-07T22:48:55Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.11.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8524450,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.10.1/Duotone-Setup.exe",
-          "downloads": 31
+          "size": 8528582,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.11.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.10.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.11.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
