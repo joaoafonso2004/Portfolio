@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "7.11.0",
+          "date": "2026-12-07T22:57:14Z",
+          "localizedDescription": "Name the song playing around you.\n\nDuotone for iPhone 7.11.0\n\nNew\n- What's playing?: tap the ear next to search to recognise the song playing around you, then play it or add it to Liked Songs.\n- Beat pulse (Customise): the artwork pulses gently with the beat. Off by default, in three strengths.\n- Waveform progress bar (Customise): the shape of the song, with the chorus in your theme colour.\n- Skip non-music parts: spoken intros and video endings are skipped on their own (Settings). A start and end you set yourself always wins.\n- Sort a playlist by album.\n- Artists: show all your artists or just your favourites.\n- In the car: the Live Activity counts down to the next song, shows its artwork and has a button to take it out of the queue.\n- Siri plays Duotone without opening the app (Daily mix, Liked Songs on shuffle).\n\nImproved\n- In the car, the next four songs are kept ready, so a tunnel or a dead zone doesn't stop the music.\n- Discoveries follow the genres you listen to most, with a little from elsewhere.\n- Artists no longer lists people who only appear as a guest (\"feat.\"), unless they're a favourite.\n\nFixed\n- Songs no longer show up as artists in Artists.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.10.0...ios-v7.11.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.11.0/Duotone.ipa",
+          "size": 21654153,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "7.10.0",
           "date": "2026-12-03T20:09:25Z",
           "localizedDescription": "Your artists, counted right.\n\nDuotone for iPhone 7.10.0\n\nNew\n- In the car: the Live Activity shows the next song, with a small card for the CarPlay dashboard on iOS 26.\n- In the car, Now Playing shows clean titles and where the song is playing from (\"From Liked Songs\").\n- Artist page: Most played and Newest sit right above the songs.\n\nImproved\n- A song's artist is the real artist, not the channel that uploaded it: in your stats, Your 2026, the monthly recap and Artists.\n- Your 2026: new artists are real first listens, and your listening personality fits what you play.\n- Home follows what you listen to most, and Discover daily skips what you heard in the last two weeks.\n- Artist page: Most played and Newest order the whole list, and songs with no plays or date go last.\n\nFixed\n- Social: a friend who stopped listening shows as Online, not stuck at the end of a song.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.9.0...ios-v7.10.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.6.0/Duotone.ipa",
           "size": 21281392,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.5.1",
-          "date": "2026-11-30T21:41:47Z",
-          "localizedDescription": "The player opens the moment you tap a song, songs with several artists link to each of them, and OG badges on profiles.\n\nDuotone for iPhone 7.5.1\n\nNew\n- Profiles: some profiles now show an OG badge on their photo.\n\nImproved\n- Now Playing: tapping a song opens the player right away, with that song on screen, instead of waiting for it to load first.\n- Artists: a song by several artists (like \"DaBoii, OHGEESY, Fenix Flexin\") now belongs to each of them. Tap the artist name in the player to choose whose page to open.\n\nFixed\n- Artists: the same song no longer shows twice when one copy has producer credits or a video tag in its title.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.4.4...ios-v7.5.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.5.1/Duotone.ipa",
-          "size": 20570481,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "7.10.0",
-      "versionDate": "2026-12-03T20:09:25Z",
-      "versionDescription": "Your artists, counted right.\n\nDuotone for iPhone 7.10.0\n\nNew\n- In the car: the Live Activity shows the next song, with a small card for the CarPlay dashboard on iOS 26.\n- In the car, Now Playing shows clean titles and where the song is playing from (\"From Liked Songs\").\n- Artist page: Most played and Newest sit right above the songs.\n\nImproved\n- A song's artist is the real artist, not the channel that uploaded it: in your stats, Your 2026, the monthly recap and Artists.\n- Your 2026: new artists are real first listens, and your listening personality fits what you play.\n- Home follows what you listen to most, and Discover daily skips what you heard in the last two weeks.\n- Artist page: Most played and Newest order the whole list, and songs with no plays or date go last.\n\nFixed\n- Social: a friend who stopped listening shows as Online, not stuck at the end of a song.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.9.0...ios-v7.10.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa",
-      "size": 21586723
+      "version": "7.11.0",
+      "versionDate": "2026-12-07T22:57:14Z",
+      "versionDescription": "Name the song playing around you.\n\nDuotone for iPhone 7.11.0\n\nNew\n- What's playing?: tap the ear next to search to recognise the song playing around you, then play it or add it to Liked Songs.\n- Beat pulse (Customise): the artwork pulses gently with the beat. Off by default, in three strengths.\n- Waveform progress bar (Customise): the shape of the song, with the chorus in your theme colour.\n- Skip non-music parts: spoken intros and video endings are skipped on their own (Settings). A start and end you set yourself always wins.\n- Sort a playlist by album.\n- Artists: show all your artists or just your favourites.\n- In the car: the Live Activity counts down to the next song, shows its artwork and has a button to take it out of the queue.\n- Siri plays Duotone without opening the app (Daily mix, Liked Songs on shuffle).\n\nImproved\n- In the car, the next four songs are kept ready, so a tunnel or a dead zone doesn't stop the music.\n- Discoveries follow the genres you listen to most, with a little from elsewhere.\n- Artists no longer lists people who only appear as a guest (\"feat.\"), unless they're a favourite.\n\nFixed\n- Songs no longer show up as artists in Artists.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.10.0...ios-v7.11.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.11.0/Duotone.ipa",
+      "size": 21654153
     }
   ],
   "news": []
