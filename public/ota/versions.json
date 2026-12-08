@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:30:42.073Z",
+  "generatedAt": "2026-12-08T20:51:13.393Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21668708,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.0.0/Duotone.ipa",
-          "downloads": 37
+          "downloads": 42
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.0.0/Duotone.ipa"
       },
       "windows": {
-        "version": "7.11.0",
-        "tag": "win-v7.11.0",
-        "notes": "Skip the talking, sort by album.\n\nDuotone for Windows 7.11.0\n\nNew\n- Skip non-music parts: spoken intros and video endings are skipped on their own (Settings). A start and end you set yourself always wins.\n- Sort a playlist by album.\n- Artists: show all your artists or just your favourites.\n\nImproved\n- Discoveries follow the genres you listen to most, with a little from elsewhere.\n- Artists no longer lists people who only appear as a guest (\"feat.\"), unless they're a favourite.\n\nFixed\n- Songs no longer show up as artists in Artists.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.10.1...win-v7.11.0",
-        "publishedAt": "2026-12-07T22:48:55Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v7.11.0",
+        "version": "8.0.1",
+        "tag": "win-v8.0.1",
+        "notes": "A new Home, and your Library in one place.\n\nDuotone for Windows 8.0.1\n\nNew\n- A new Home: a slow, living backdrop painted from the song that's playing, with the song up front, Made for you today and Jump back in. Hover a cover to colour the room and hear the chorus.\n- All, Your 2026, Mixes and New at the top of Home.\n- Library in the sidebar: your playlists, artists and albums in one place.\n- Home background: Moving or Still (Settings › Appearance).\n- Right-click a result in the Ctrl+F search to open its menu.\n\nImproved\n- Pausing and resuming fade the sound gently.\n- Sending to friends closes right away, and a notice says who got it.\n- Home opens ready, even before the network answers. Rare finds change once a day.\n- The heart fills the moment you tap it.\n- Shelves and friends slide in and out instead of popping.\n- Flat artwork in Now Playing no longer has a border.\n- Empty pages show the Duotone symbol.\n\nFixed\n- Artist photos now show up in Your 2026.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v7.11.0...win-v8.0.1",
+        "publishedAt": "2026-12-08T20:49:36Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.0.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8528582,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.11.0/Duotone-Setup.exe",
-          "downloads": 30
+          "size": 8597799,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.0.1/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v7.11.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.0.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
