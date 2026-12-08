@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-08T20:51:13.393Z",
+  "generatedAt": "2026-12-08T20:55:58.008Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.0.0",
-        "tag": "ios-v8.0.0",
-        "notes": "A new Home, Discover and Library, and a faster app.\n\nDuotone for iPhone 8.0.0\n\nNew\n- A new Home: Made for you today comes first (Daily mix, Discover daily and new releases), with All, Your 2026, Mixes and New at the top.\n- Discover: one song at a time, full screen, playing from the chorus. Swipe up for the next one, save it or play the whole song.\n- Library: your playlists, artists and albums in one place.\n- Friends on Home: see who's listening right now. Tap to open, or tap the headphones to listen along.\n- Lyrics under the artwork: the line being sung, right below the cover (Customise).\n- Flying artwork (Customise): the cover flies into the page you open. Off by default.\n\nImproved\n- Pages open with the native iOS slide, and tabs switch instantly.\n- Songs start as soon as you tap them, even while they download, and the player opens with the artwork already in HD.\n- Your playlists open instantly and refresh in the background.\n- The Daily mix is ready as soon as the app opens, even offline.\n- Pausing and resuming fade the sound gently.\n- Library remembers the tab you were on.\n- Discover's For you is more varied.\n- Smoother start-up.\n\nFixed\n- Dropping a song in the queue no longer flashes the old order.\n- Closing the player and then the app no longer brings the last song back in the mini player.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.11.0...ios-v8.0.0",
-        "publishedAt": "2026-12-08T05:38:24Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.0.0",
+        "version": "8.0.1",
+        "tag": "ios-v8.0.1",
+        "notes": "Discover in cards, and music that keeps playing on the lock screen.\n\nDuotone for iPhone 8.0.1\n\nNew\n- Discover in cards: swipe up for the next song, down to go back. Tap the cover to mute, double-tap to save. Pull down to refresh.\n- Discover's Friends also shows what your friends played recently.\n- Tapping the Dynamic Island or the Live Activity opens the player.\n- Sending to friends: the Send button turns into a check, and a notice says who got it.\n\nImproved\n- The next song in Discover is ready before you get to it, with the artwork in HD.\n- Home opens ready, even before the network answers, with more room between sections.\n- Rare finds change once a day.\n- The heart fills the moment you tap it.\n- Shelves, friends and notices fade in and out instead of popping.\n- Lyrics under the artwork is now off by default (Customise › Now Playing), and the dots under the artwork are gone.\n- Flat artwork in Now Playing no longer has a border.\n- Empty pages show the Duotone symbol.\n\nFixed\n- Music no longer stops when moving to the next song with the screen locked.\n- \"What's playing?\" no longer closes the app.\n- Artist photos now show up in Your 2026.\n- Album names in Discover's New no longer change as they come to the front.\n- Swiping past Discover between tabs no longer quiets the music.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.0.0...ios-v8.0.1",
+        "publishedAt": "2026-12-08T20:54:17Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.0.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21668708,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.0.0/Duotone.ipa",
-          "downloads": 42
+          "size": 21767867,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.0.1/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.0.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.0.1/Duotone.ipa"
       },
       "windows": {
         "version": "8.0.1",
