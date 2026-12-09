@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "8.2.1",
+          "date": "2026-12-09T23:31:39Z",
+          "localizedDescription": "Something new every time you open the app, and smoother podcasts.\n\nDuotone for iPhone 8.2.1\n\nImproved\n- New to you and Discover change every time you open the app. Songs you've already seen move to the back, and once you've seen almost all of today's discoveries, new ones come in.\n- Your friends' favourites and Forgotten favourites come in a different order each time.\n- Less empty space between your friends and New to you on Home.\n\nFixed\n- Podcasts with thousands of episodes no longer freeze the app while they load.\n- In Discover, scrolling while a song plays no longer starts the next card's preview over it. Tap a cover to hear its chorus.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.0...ios-v8.2.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.1/Duotone.ipa",
+          "size": 21830697,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.2.0",
           "date": "2026-12-09T18:40:14Z",
           "localizedDescription": "Podcasts, faster starts, and search by lyrics.\n\nDuotone for iPhone 8.2.0\n\nNew\n- Podcasts: find shows in Search › Podcasts, follow them into your Library, and every episode picks up where you left off. While an episode plays you get −15 s, +30 s and playback speed.\n- Search by lyrics: type a line you remember (four words or more) and \"From the lyrics\" shows the songs that sing it.\n- Play counts on album pages, in an artist's Newest, and in About.\n- New to you at the top of Home: unreleased songs from your artists, with a new batch every day and every time you refresh.\n- Home learns from you: when you play a song from Home and save it, its artist shows up more in New to you and in your discoveries.\n\nImproved\n- Songs that aren't on your phone start playing within a second or two, instead of waiting for the whole file.\n- Made for you now sits where Rare finds used to be.\n- Pull to refresh on Home is quick, and the new songs fade in.\n- In Discover, Play song is brushed metal that fills up over the 15-second preview; the tabs are just the words, and the lyrics glide from line to line.\n- The cover's beat pulse follows the kick drum, and the cover stays sharp between beats.\n\nFixed\n- Some songs and episodes played dubbed in another language; they now play in the original one.\n- The dark box under the lyrics in Discover is gone.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.0.2...ios-v8.2.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.5/Duotone.ipa",
           "size": 21314425,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.7.4",
-          "date": "2026-12-02T19:36:11Z",
-          "localizedDescription": "Age-restricted songs play, and no longer stop the queue.\n\nDuotone for iPhone 7.7.4\n\nImproved\n- Age-restricted songs now play: Duotone finds the official audio of the same song and plays it in their place. It looks while the song before is still playing, so it works with the screen locked, and it remembers the copy for next time. With no safe copy, the song is skipped.\n\nFixed\n- An age-restricted song could stop playback for good with the screen locked. It was sent to a player that can't play it either; now it plays the copy or moves on.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.3...ios-v7.7.4",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.4/Duotone.ipa",
-          "size": 21313215,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.2.0",
-      "versionDate": "2026-12-09T18:40:14Z",
-      "versionDescription": "Podcasts, faster starts, and search by lyrics.\n\nDuotone for iPhone 8.2.0\n\nNew\n- Podcasts: find shows in Search › Podcasts, follow them into your Library, and every episode picks up where you left off. While an episode plays you get −15 s, +30 s and playback speed.\n- Search by lyrics: type a line you remember (four words or more) and \"From the lyrics\" shows the songs that sing it.\n- Play counts on album pages, in an artist's Newest, and in About.\n- New to you at the top of Home: unreleased songs from your artists, with a new batch every day and every time you refresh.\n- Home learns from you: when you play a song from Home and save it, its artist shows up more in New to you and in your discoveries.\n\nImproved\n- Songs that aren't on your phone start playing within a second or two, instead of waiting for the whole file.\n- Made for you now sits where Rare finds used to be.\n- Pull to refresh on Home is quick, and the new songs fade in.\n- In Discover, Play song is brushed metal that fills up over the 15-second preview; the tabs are just the words, and the lyrics glide from line to line.\n- The cover's beat pulse follows the kick drum, and the cover stays sharp between beats.\n\nFixed\n- Some songs and episodes played dubbed in another language; they now play in the original one.\n- The dark box under the lyrics in Discover is gone.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.0.2...ios-v8.2.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.0/Duotone.ipa",
-      "size": 21825289
+      "version": "8.2.1",
+      "versionDate": "2026-12-09T23:31:39Z",
+      "versionDescription": "Something new every time you open the app, and smoother podcasts.\n\nDuotone for iPhone 8.2.1\n\nImproved\n- New to you and Discover change every time you open the app. Songs you've already seen move to the back, and once you've seen almost all of today's discoveries, new ones come in.\n- Your friends' favourites and Forgotten favourites come in a different order each time.\n- Less empty space between your friends and New to you on Home.\n\nFixed\n- Podcasts with thousands of episodes no longer freeze the app while they load.\n- In Discover, scrolling while a song plays no longer starts the next card's preview over it. Tap a cover to hear its chorus.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.0...ios-v8.2.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.1/Duotone.ipa",
+      "size": 21830697
     }
   ],
   "news": []
