@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:41:49.708Z",
+  "generatedAt": "2026-12-09T19:48:16.331Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,7 +13,7 @@
           "name": "Duotone.ipa",
           "size": 21825289,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 4
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.0/Duotone.ipa"
       },
