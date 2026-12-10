@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "8.3.0",
+          "date": "2026-12-10T05:23:38Z",
+          "localizedDescription": "A Home that learns what you like.\n\nDuotone for iPhone 8.3.0\n\nNew\n- Made for you has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Start listening, Albums with songs you like and Artists you might like.\n- Home learns the order of its sections from what you play.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Radios show the artists' faces, and mixes have a cover with their name.\n- Your styles, genres and artist playlists are together in Your mixes.\n- Your friends' favourites show who loves each song.\n- Discover daily has its own cover, and new releases are marked.\n- Discover follows what you've been playing lately.\n- In Discover, the background colour follows your finger and the song starts as soon as you let go.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.1...ios-v8.3.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa",
+          "size": 21868265,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.2.1",
           "date": "2026-12-09T23:31:39Z",
           "localizedDescription": "Something new every time you open the app, and smoother podcasts.\n\nDuotone for iPhone 8.2.1\n\nImproved\n- New to you and Discover change every time you open the app. Songs you've already seen move to the back, and once you've seen almost all of today's discoveries, new ones come in.\n- Your friends' favourites and Forgotten favourites come in a different order each time.\n- Less empty space between your friends and New to you on Home.\n\nFixed\n- Podcasts with thousands of episodes no longer freeze the app while they load.\n- In Discover, scrolling while a song plays no longer starts the next card's preview over it. Tap a cover to hear its chorus.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.0...ios-v8.2.1",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
           "size": 21511857,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.7.5",
-          "date": "2026-12-02T21:30:22Z",
-          "localizedDescription": "Faster HD cover and steady buttons when the player opens.\n\nDuotone for iPhone 7.7.5\n\nImproved\n- The HD cover now arrives as soon as the player stops moving, about half a second sooner, and starts downloading the moment you tap the song.\n- The blurred artwork behind the player shows from the first frame, and no longer changes when the HD cover arrives (also when skipping).\n\nFixed\n- The heart no longer empties for a moment when the player opens.\n- The play button shows pause from the tap, instead of play and then pause.\n\nMinimum version: 7.4.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.4...ios-v7.7.5",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.7.5/Duotone.ipa",
-          "size": 21314425,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.2.1",
-      "versionDate": "2026-12-09T23:31:39Z",
-      "versionDescription": "Something new every time you open the app, and smoother podcasts.\n\nDuotone for iPhone 8.2.1\n\nImproved\n- New to you and Discover change every time you open the app. Songs you've already seen move to the back, and once you've seen almost all of today's discoveries, new ones come in.\n- Your friends' favourites and Forgotten favourites come in a different order each time.\n- Less empty space between your friends and New to you on Home.\n\nFixed\n- Podcasts with thousands of episodes no longer freeze the app while they load.\n- In Discover, scrolling while a song plays no longer starts the next card's preview over it. Tap a cover to hear its chorus.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.0...ios-v8.2.1",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.1/Duotone.ipa",
-      "size": 21830697
+      "version": "8.3.0",
+      "versionDate": "2026-12-10T05:23:38Z",
+      "versionDescription": "A Home that learns what you like.\n\nDuotone for iPhone 8.3.0\n\nNew\n- Made for you has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Start listening, Albums with songs you like and Artists you might like.\n- Home learns the order of its sections from what you play.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Radios show the artists' faces, and mixes have a cover with their name.\n- Your styles, genres and artist playlists are together in Your mixes.\n- Your friends' favourites show who loves each song.\n- Discover daily has its own cover, and new releases are marked.\n- Discover follows what you've been playing lately.\n- In Discover, the background colour follows your finger and the song starts as soon as you let go.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.1...ios-v8.3.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa",
+      "size": 21868265
     }
   ],
   "news": []
