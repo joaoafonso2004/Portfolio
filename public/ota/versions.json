@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:33:54.776Z",
+  "generatedAt": "2026-12-11T06:41:44.576Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -18,19 +18,19 @@
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.2.2",
-        "tag": "win-v8.2.2",
-        "notes": "Podcasts, Discover and search by lyrics come to Windows, and something new every time you open the app.\n\nDuotone for Windows 8.2.2\n\nNew\n- Podcasts: find shows in Search › Podcasts, follow them into your Library, and every episode picks up where you left off. While an episode plays you get −15 s, +30 s and playback speed.\n- Discover, between Liked Songs and Library: one song at a time, with its chorus playing and the lyrics gliding along. Use the mouse wheel or ↑ ↓ to move, Space to mute, Enter to play the whole song, L to save and Q to add to queue. While a song is playing, Discover stays quiet; click a cover to hear its chorus.\n- Search by lyrics: type a line you remember (four words or more) and \"From the lyrics\" shows the songs that sing it.\n- Play counts on album pages, in an artist's Newest, and in About.\n- Discord shows what you're listening to again.\n\nImproved\n- New to you (formerly Rare finds) and Discover change every time you open the app. Songs you've already seen move to the back, and once you've seen almost all of today's discoveries, new ones come in.\n- New to you learns from the songs you play from Home and save.\n- Your friends' favourites and Forgotten favourites come in a different order each time.\n- In Discover, Play song is brushed metal that fills up over the 15-second preview.\n\nFixed\n- Some songs and episodes played dubbed in another language; they now play in the original one.\n- No more shadows at the top of Home when you scroll.\n- The play button on a friend's row is centred.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.0.1...win-v8.2.2",
-        "publishedAt": "2026-12-10T02:26:51Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.2.2",
+        "version": "8.4.0",
+        "tag": "win-v8.4.0",
+        "notes": "A Home that learns what you like, a new Discover, and friends who listen together.\n\nDuotone for Windows 8.4.0\n\nNew\n- Made for you today has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Radio, Start listening, Albums with songs you like, Your mixes, Artists you might like and Decades.\n- Home learns the order of its sections from what you play.\n- Friends listening together are linked in the sidebar. Friends listening with you get a ring, and your photo shows how many.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Discover has a new look: a big cover in the middle, the lyrics under the buttons, and the keys shown on the buttons.\n- Discover's For you never runs out, and the next song is ready before you get to it.\n- Your friends' favourites show who loves each song, and new releases are marked.\n- The play button on a friend's row is brushed metal, with the triangle centred.\n\nFixed\n- With 3D cover off, the Discover cover is flat.\n- Discover no longer goes black when you come back from Now Playing.\n- Song titles that list several artists show the song's name.\n- Songs from an artist's official channel show the same artist on every device.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.2.2...win-v8.4.0",
+        "publishedAt": "2026-12-11T06:40:14Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.4.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8686274,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.2.2/Duotone-Setup.exe",
-          "downloads": 31
+          "size": 8696350,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.2.2/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
