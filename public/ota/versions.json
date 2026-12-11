@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-10T21:44:58.924Z",
+  "generatedAt": "2026-12-11T06:33:54.776Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.3.0",
-        "tag": "ios-v8.3.0",
-        "notes": "A Home that learns what you like.\n\nDuotone for iPhone 8.3.0\n\nNew\n- Made for you has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Start listening, Albums with songs you like and Artists you might like.\n- Home learns the order of its sections from what you play.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Radios show the artists' faces, and mixes have a cover with their name.\n- Your styles, genres and artist playlists are together in Your mixes.\n- Your friends' favourites show who loves each song.\n- Discover daily has its own cover, and new releases are marked.\n- Discover follows what you've been playing lately.\n- In Discover, the background colour follows your finger and the song starts as soon as you let go.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.1...ios-v8.3.0",
-        "publishedAt": "2026-12-10T05:23:38Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.3.0",
+        "version": "8.4.0",
+        "tag": "ios-v8.4.0",
+        "notes": "See who's listening with you, and a steadier Up next in the car.\n\nDuotone for iPhone 8.4.0\n\nNew\n- See who's listening with you: their faces appear next to Queue in the player. Tap to see who's there and send them a message.\n\nFixed\n- In CarPlay and on the Lock Screen, Up next no longer gets stuck at 0:00 with crossfade or AutoMix, and the countdown ends when the next song starts.\n- Long podcast episodes no longer get stuck at 0:00.\n- Songs from an artist's official channel show the same artist on every device.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.3.0...ios-v8.4.0",
+        "publishedAt": "2026-12-11T06:32:14Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.4.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21868265,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa",
-          "downloads": 34
+          "size": 21879395,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa"
       },
       "windows": {
         "version": "8.2.2",
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 8686274,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.2.2/Duotone-Setup.exe",
-          "downloads": 27
+          "downloads": 31
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.2.2/Duotone-Setup.exe"
       },

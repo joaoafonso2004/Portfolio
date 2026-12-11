@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "8.4.0",
+          "date": "2026-12-11T06:32:14Z",
+          "localizedDescription": "See who's listening with you, and a steadier Up next in the car.\n\nDuotone for iPhone 8.4.0\n\nNew\n- See who's listening with you: their faces appear next to Queue in the player. Tap to see who's there and send them a message.\n\nFixed\n- In CarPlay and on the Lock Screen, Up next no longer gets stuck at 0:00 with crossfade or AutoMix, and the countdown ends when the next song starts.\n- Long podcast episodes no longer get stuck at 0:00.\n- Songs from an artist's official channel show the same artist on every device.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.3.0...ios-v8.4.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
+          "size": 21879395,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.3.0",
           "date": "2026-12-10T05:23:38Z",
           "localizedDescription": "A Home that learns what you like.\n\nDuotone for iPhone 8.3.0\n\nNew\n- Made for you has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Start listening, Albums with songs you like and Artists you might like.\n- Home learns the order of its sections from what you play.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Radios show the artists' faces, and mixes have a cover with their name.\n- Your styles, genres and artist playlists are together in Your mixes.\n- Your friends' favourites show who loves each song.\n- Discover daily has its own cover, and new releases are marked.\n- Discover follows what you've been playing lately.\n- In Discover, the background colour follows your finger and the song starts as soon as you let go.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.1...ios-v8.3.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.9.0/Duotone.ipa",
           "size": 21548487,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.8.0",
-          "date": "2026-12-03T01:47:04Z",
-          "localizedDescription": "Your 2026: your year in music.\n\nDuotone for iPhone 7.8.0\n\nNew\n- Your 2026: a story of your year in music. Your minutes, your listening age, top genres, song and artists of the year, discoveries, your listening personality and your year month by month.\n- Share it as an image, or save your top songs as a playlist.\n- It opens by itself once, then stays on Home above your Daily mix until the end of January. You can also watch it again from Year in review.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.7.5...ios-v7.8.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.8.0/Duotone.ipa",
-          "size": 21511857,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.3.0",
-      "versionDate": "2026-12-10T05:23:38Z",
-      "versionDescription": "A Home that learns what you like.\n\nDuotone for iPhone 8.3.0\n\nNew\n- Made for you has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Start listening, Albums with songs you like and Artists you might like.\n- Home learns the order of its sections from what you play.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Radios show the artists' faces, and mixes have a cover with their name.\n- Your styles, genres and artist playlists are together in Your mixes.\n- Your friends' favourites show who loves each song.\n- Discover daily has its own cover, and new releases are marked.\n- Discover follows what you've been playing lately.\n- In Discover, the background colour follows your finger and the song starts as soon as you let go.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.1...ios-v8.3.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa",
-      "size": 21868265
+      "version": "8.4.0",
+      "versionDate": "2026-12-11T06:32:14Z",
+      "versionDescription": "See who's listening with you, and a steadier Up next in the car.\n\nDuotone for iPhone 8.4.0\n\nNew\n- See who's listening with you: their faces appear next to Queue in the player. Tap to see who's there and send them a message.\n\nFixed\n- In CarPlay and on the Lock Screen, Up next no longer gets stuck at 0:00 with crossfade or AutoMix, and the countdown ends when the next song starts.\n- Long podcast episodes no longer get stuck at 0:00.\n- Songs from an artist's official channel show the same artist on every device.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.3.0...ios-v8.4.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
+      "size": 21879395
     }
   ],
   "news": []
