@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:23:48.350Z",
+  "generatedAt": "2026-12-13T05:22:38.092Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21879395,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
-          "downloads": 38
+          "downloads": 43
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.4.0",
-        "tag": "win-v8.4.0",
-        "notes": "A Home that learns what you like, a new Discover, and friends who listen together.\n\nDuotone for Windows 8.4.0\n\nNew\n- Made for you today has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Radio, Start listening, Albums with songs you like, Your mixes, Artists you might like and Decades.\n- Home learns the order of its sections from what you play.\n- Friends listening together are linked in the sidebar. Friends listening with you get a ring, and your photo shows how many.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Discover has a new look: a big cover in the middle, the lyrics under the buttons, and the keys shown on the buttons.\n- Discover's For you never runs out, and the next song is ready before you get to it.\n- Your friends' favourites show who loves each song, and new releases are marked.\n- The play button on a friend's row is brushed metal, with the triangle centred.\n\nFixed\n- With 3D cover off, the Discover cover is flat.\n- Discover no longer goes black when you come back from Now Playing.\n- Song titles that list several artists show the song's name.\n- Songs from an artist's official channel show the same artist on every device.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.2.2...win-v8.4.0",
-        "publishedAt": "2026-12-11T06:40:14Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.4.0",
+        "version": "8.4.1",
+        "tag": "win-v8.4.1",
+        "notes": "Mica and Acrylic now really show your desktop, and the window opens where you left it.\n\nDuotone for Windows 8.4.1\n\nImproved\n- Window effect works even with transparency effects turned off in Windows: Acrylic blurs what's behind the app, and Mica shows your wallpaper.\n- If you closed the window maximised, it opens maximised straight away.\n\nFixed\n- Mica and Acrylic were hidden behind Duotone's own background.\n- The window forgot its size and position after being maximised.\n- Discover's New tab no longer suggests songs you've already saved.\n- The half circle at the top of the sign-in screen is gone.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.4.0...win-v8.4.1",
+        "publishedAt": "2026-12-13T05:21:06Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.4.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8696350,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.0/Duotone-Setup.exe",
-          "downloads": 31
+          "size": 8632892,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.1/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
