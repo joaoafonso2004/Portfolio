@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:43:48.451Z",
+  "generatedAt": "2026-12-14T02:56:56.277Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21879395,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
-          "downloads": 52
+          "downloads": 56
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.4.1",
-        "tag": "win-v8.4.1",
-        "notes": "Mica and Acrylic now really show your desktop, and the window opens where you left it.\n\nDuotone for Windows 8.4.1\n\nImproved\n- Window effect works even with transparency effects turned off in Windows: Acrylic blurs what's behind the app, and Mica shows your wallpaper.\n- If you closed the window maximised, it opens maximised straight away.\n\nFixed\n- Mica and Acrylic were hidden behind Duotone's own background.\n- The window forgot its size and position after being maximised.\n- Discover's New tab no longer suggests songs you've already saved.\n- The half circle at the top of the sign-in screen is gone.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.4.0...win-v8.4.1",
-        "publishedAt": "2026-12-13T05:21:06Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.4.1",
+        "version": "8.5.0",
+        "tag": "win-v8.5.0",
+        "notes": "A new page for every podcast, and search finds them by name or host.\n\nDuotone for Windows 8.5.0\n\nNew\n- A new podcast page: the latest episode up front, and the others with their artwork and where you stopped. Filter by Unplayed or In progress, or search the episodes.\n- Search finds podcasts by name or host, right next to artists, once you follow or play one.\n- Send podcast episodes to friends in the chat.\n\nImproved\n- The skip buttons show how many seconds they jump.\n- Times show hours on long episodes.\n\nFixed\n- Episodes pick up where you stopped after pausing, switching or playing from the queue.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.4.1...win-v8.5.0",
+        "publishedAt": "2026-12-14T02:55:28Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.5.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8632892,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.1/Duotone-Setup.exe",
-          "downloads": 27
+          "size": 8633677,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.4.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
