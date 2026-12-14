@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-14T02:56:56.277Z",
+  "generatedAt": "2026-12-14T03:06:17.229Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.4.0",
-        "tag": "ios-v8.4.0",
-        "notes": "See who's listening with you, and a steadier Up next in the car.\n\nDuotone for iPhone 8.4.0\n\nNew\n- See who's listening with you: their faces appear next to Queue in the player. Tap to see who's there and send them a message.\n\nFixed\n- In CarPlay and on the Lock Screen, Up next no longer gets stuck at 0:00 with crossfade or AutoMix, and the countdown ends when the next song starts.\n- Long podcast episodes no longer get stuck at 0:00.\n- Songs from an artist's official channel show the same artist on every device.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.3.0...ios-v8.4.0",
-        "publishedAt": "2026-12-11T06:32:14Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.4.0",
+        "version": "8.5.0",
+        "tag": "ios-v8.5.0",
+        "notes": "Podcasts play on iPhone, with a new page for every show.\n\nDuotone for iPhone 8.5.0\n\nNew\n- A new podcast page: the latest episode up front, and the others with their artwork and where you stopped. Filter by Unplayed or In progress.\n- Search finds podcasts by name or host, right next to artists, once you follow or play one.\n- Send podcast episodes to friends in the chat.\n- The player has Share and Notes for episodes, instead of the heart and Lyrics.\n\nImproved\n- On the Lock Screen, an episode skips back and forward instead of changing track.\n- Times show hours on long episodes.\n\nFixed\n- Podcast episodes got stuck at 0:00.\n- Episodes pick up where you stopped after pausing, switching or playing from the queue.\n- Discover's New tab no longer suggests songs you've already saved.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.4.0...ios-v8.5.0",
+        "publishedAt": "2026-12-14T03:04:46Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.5.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21879395,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
-          "downloads": 56
+          "size": 21898761,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.0/Duotone.ipa"
       },
       "windows": {
         "version": "8.5.0",
