@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:06:17.229Z",
+  "generatedAt": "2026-12-14T19:09:03.409Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21898761,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 23
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.5.0",
-        "tag": "win-v8.5.0",
-        "notes": "A new page for every podcast, and search finds them by name or host.\n\nDuotone for Windows 8.5.0\n\nNew\n- A new podcast page: the latest episode up front, and the others with their artwork and where you stopped. Filter by Unplayed or In progress, or search the episodes.\n- Search finds podcasts by name or host, right next to artists, once you follow or play one.\n- Send podcast episodes to friends in the chat.\n\nImproved\n- The skip buttons show how many seconds they jump.\n- Times show hours on long episodes.\n\nFixed\n- Episodes pick up where you stopped after pausing, switching or playing from the queue.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.4.1...win-v8.5.0",
-        "publishedAt": "2026-12-14T02:55:28Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.5.0",
+        "version": "8.5.1",
+        "tag": "win-v8.5.1",
+        "notes": "Songs no longer stop in the middle until you skip.\n\nDuotone for Windows 8.5.1\n\nNew\n- Right-click a podcast in your library to open it or remove it, with Undo.\n\nImproved\n- Social and Home load with fewer requests.\n\nFixed\n- Songs that stopped in the middle and only came back by skipping. They now recover from a connection hiccup, or when your headphones disconnect.\n- \"JWT expired\" in Social, and Jams that wouldn't start, when the PC's clock is a few minutes behind.\n- When a Jam can't start, the message now says why.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.5.0...win-v8.5.1",
+        "publishedAt": "2026-12-14T19:07:31Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.5.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8633677,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.0/Duotone-Setup.exe",
+          "size": 8715504,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.1/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
