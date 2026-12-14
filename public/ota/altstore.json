@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "8.5.1",
+          "date": "2026-12-14T19:17:22Z",
+          "localizedDescription": "Remove a podcast from your library, and no more \"JWT expired\" in Social.\n\nDuotone for iPhone 8.5.1\n\nNew\n- Hold a podcast in your library to open it or remove it, with Undo.\n\nImproved\n- Social and Home load with fewer requests.\n\nFixed\n- \"JWT expired\" in Social when the device's clock is a few minutes behind.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.0...ios-v8.5.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.1/Duotone.ipa",
+          "size": 21902370,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.5.0",
           "date": "2026-12-14T03:04:46Z",
           "localizedDescription": "Podcasts play on iPhone, with a new page for every show.\n\nDuotone for iPhone 8.5.0\n\nNew\n- A new podcast page: the latest episode up front, and the others with their artwork and where you stopped. Filter by Unplayed or In progress.\n- Search finds podcasts by name or host, right next to artists, once you follow or play one.\n- Send podcast episodes to friends in the chat.\n- The player has Share and Notes for episodes, instead of the heart and Lyrics.\n\nImproved\n- On the Lock Screen, an episode skips back and forward instead of changing track.\n- Times show hours on long episodes.\n\nFixed\n- Podcast episodes got stuck at 0:00.\n- Episodes pick up where you stopped after pausing, switching or playing from the queue.\n- Discover's New tab no longer suggests songs you've already saved.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.4.0...ios-v8.5.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.11.0/Duotone.ipa",
           "size": 21654153,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.10.0",
-          "date": "2026-12-03T20:09:25Z",
-          "localizedDescription": "Your artists, counted right.\n\nDuotone for iPhone 7.10.0\n\nNew\n- In the car: the Live Activity shows the next song, with a small card for the CarPlay dashboard on iOS 26.\n- In the car, Now Playing shows clean titles and where the song is playing from (\"From Liked Songs\").\n- Artist page: Most played and Newest sit right above the songs.\n\nImproved\n- A song's artist is the real artist, not the channel that uploaded it: in your stats, Your 2026, the monthly recap and Artists.\n- Your 2026: new artists are real first listens, and your listening personality fits what you play.\n- Home follows what you listen to most, and Discover daily skips what you heard in the last two weeks.\n- Artist page: Most played and Newest order the whole list, and songs with no plays or date go last.\n\nFixed\n- Social: a friend who stopped listening shows as Online, not stuck at the end of a song.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.9.0...ios-v7.10.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.10.0/Duotone.ipa",
-          "size": 21586723,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.5.0",
-      "versionDate": "2026-12-14T03:04:46Z",
-      "versionDescription": "Podcasts play on iPhone, with a new page for every show.\n\nDuotone for iPhone 8.5.0\n\nNew\n- A new podcast page: the latest episode up front, and the others with their artwork and where you stopped. Filter by Unplayed or In progress.\n- Search finds podcasts by name or host, right next to artists, once you follow or play one.\n- Send podcast episodes to friends in the chat.\n- The player has Share and Notes for episodes, instead of the heart and Lyrics.\n\nImproved\n- On the Lock Screen, an episode skips back and forward instead of changing track.\n- Times show hours on long episodes.\n\nFixed\n- Podcast episodes got stuck at 0:00.\n- Episodes pick up where you stopped after pausing, switching or playing from the queue.\n- Discover's New tab no longer suggests songs you've already saved.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.4.0...ios-v8.5.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.0/Duotone.ipa",
-      "size": 21898761
+      "version": "8.5.1",
+      "versionDate": "2026-12-14T19:17:22Z",
+      "versionDescription": "Remove a podcast from your library, and no more \"JWT expired\" in Social.\n\nDuotone for iPhone 8.5.1\n\nNew\n- Hold a podcast in your library to open it or remove it, with Undo.\n\nImproved\n- Social and Home load with fewer requests.\n\nFixed\n- \"JWT expired\" in Social when the device's clock is a few minutes behind.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.0...ios-v8.5.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.1/Duotone.ipa",
+      "size": 21902370
     }
   ],
   "news": []
