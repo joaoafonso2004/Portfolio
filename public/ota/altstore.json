@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "8.6.0",
+          "date": "2026-12-15T03:36:59Z",
+          "localizedDescription": "Your 2026 ends with a card made to share, as an image or a video.\n\nDuotone for iPhone 8.6.0\n\nNew\n- Your 2026 ends with a share card: your #1 artist's photo, your top artists and songs, your minutes and your genre. Share it as an image or as an 8-second video.\n\nImproved\n- Artist photos now show the artist you actually listen to, not someone with the same name.\n- Your 2026 shows clean song titles and artist names.\n- Podcasts: hold an episode in Continue listening to go to its podcast or remove it.\n\nFixed\n- Your 2026 top artists: the bars now follow the ranking.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.1...ios-v8.6.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.0/Duotone.ipa",
+          "size": 21925816,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.5.1",
           "date": "2026-12-14T19:17:22Z",
           "localizedDescription": "Remove a podcast from your library, and no more \"JWT expired\" in Social.\n\nDuotone for iPhone 8.5.1\n\nNew\n- Hold a podcast in your library to open it or remove it, with Undo.\n\nImproved\n- Social and Home load with fewer requests.\n\nFixed\n- \"JWT expired\" in Social when the device's clock is a few minutes behind.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.0...ios-v8.5.1",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.0.0/Duotone.ipa",
           "size": 21668708,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "7.11.0",
-          "date": "2026-12-07T22:57:14Z",
-          "localizedDescription": "Name the song playing around you.\n\nDuotone for iPhone 7.11.0\n\nNew\n- What's playing?: tap the ear next to search to recognise the song playing around you, then play it or add it to Liked Songs.\n- Beat pulse (Customise): the artwork pulses gently with the beat. Off by default, in three strengths.\n- Waveform progress bar (Customise): the shape of the song, with the chorus in your theme colour.\n- Skip non-music parts: spoken intros and video endings are skipped on their own (Settings). A start and end you set yourself always wins.\n- Sort a playlist by album.\n- Artists: show all your artists or just your favourites.\n- In the car: the Live Activity counts down to the next song, shows its artwork and has a button to take it out of the queue.\n- Siri plays Duotone without opening the app (Daily mix, Liked Songs on shuffle).\n\nImproved\n- In the car, the next four songs are kept ready, so a tunnel or a dead zone doesn't stop the music.\n- Discoveries follow the genres you listen to most, with a little from elsewhere.\n- Artists no longer lists people who only appear as a guest (\"feat.\"), unless they're a favourite.\n\nFixed\n- Songs no longer show up as artists in Artists.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v7.10.0...ios-v7.11.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v7.11.0/Duotone.ipa",
-          "size": 21654153,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.5.1",
-      "versionDate": "2026-12-14T19:17:22Z",
-      "versionDescription": "Remove a podcast from your library, and no more \"JWT expired\" in Social.\n\nDuotone for iPhone 8.5.1\n\nNew\n- Hold a podcast in your library to open it or remove it, with Undo.\n\nImproved\n- Social and Home load with fewer requests.\n\nFixed\n- \"JWT expired\" in Social when the device's clock is a few minutes behind.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.0...ios-v8.5.1",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.1/Duotone.ipa",
-      "size": 21902370
+      "version": "8.6.0",
+      "versionDate": "2026-12-15T03:36:59Z",
+      "versionDescription": "Your 2026 ends with a card made to share, as an image or a video.\n\nDuotone for iPhone 8.6.0\n\nNew\n- Your 2026 ends with a share card: your #1 artist's photo, your top artists and songs, your minutes and your genre. Share it as an image or as an 8-second video.\n\nImproved\n- Artist photos now show the artist you actually listen to, not someone with the same name.\n- Your 2026 shows clean song titles and artist names.\n- Podcasts: hold an episode in Continue listening to go to its podcast or remove it.\n\nFixed\n- Your 2026 top artists: the bars now follow the ranking.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.1...ios-v8.6.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.0/Duotone.ipa",
+      "size": 21925816
     }
   ],
   "news": []

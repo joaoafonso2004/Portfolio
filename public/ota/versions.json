@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-15T00:06:45.867Z",
+  "generatedAt": "2026-12-15T03:38:32.015Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.5.1",
-        "tag": "ios-v8.5.1",
-        "notes": "Remove a podcast from your library, and no more \"JWT expired\" in Social.\n\nDuotone for iPhone 8.5.1\n\nNew\n- Hold a podcast in your library to open it or remove it, with Undo.\n\nImproved\n- Social and Home load with fewer requests.\n\nFixed\n- \"JWT expired\" in Social when the device's clock is a few minutes behind.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.0...ios-v8.5.1",
-        "publishedAt": "2026-12-14T19:17:22Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.5.1",
+        "version": "8.6.0",
+        "tag": "ios-v8.6.0",
+        "notes": "Your 2026 ends with a card made to share, as an image or a video.\n\nDuotone for iPhone 8.6.0\n\nNew\n- Your 2026 ends with a share card: your #1 artist's photo, your top artists and songs, your minutes and your genre. Share it as an image or as an 8-second video.\n\nImproved\n- Artist photos now show the artist you actually listen to, not someone with the same name.\n- Your 2026 shows clean song titles and artist names.\n- Podcasts: hold an episode in Continue listening to go to its podcast or remove it.\n\nFixed\n- Your 2026 top artists: the bars now follow the ranking.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.1...ios-v8.6.0",
+        "publishedAt": "2026-12-15T03:36:59Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.6.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21902370,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.1/Duotone.ipa",
-          "downloads": 15
+          "size": 21925816,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.1/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.0/Duotone.ipa"
       },
       "windows": {
         "version": "8.5.1",
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 8715504,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.1/Duotone-Setup.exe",
-          "downloads": 22
+          "downloads": 24
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.5.1/Duotone-Setup.exe"
       },
