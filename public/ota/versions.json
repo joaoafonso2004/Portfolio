@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:47:08.213Z",
+  "generatedAt": "2026-12-15T12:02:32.023Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21925816,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 13
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.6.0",
-        "tag": "win-v8.6.0",
-        "notes": "Your 2026 ends with a card made to share, and the icons look sharper.\n\nDuotone for Windows 8.6.0\n\nNew\n- Your 2026 ends with a share card: your #1 artist's photo, your top artists and songs, your minutes and your genre. Save it as an image or as an 8-second video.\n- Click the artist's name in the player bar to open their page.\n\nImproved\n- Sharper icons, with a slightly heavier line.\n- A smaller play and pause symbol in the player bar.\n- The cover at the top of Home no longer tilts with the mouse.\n- Artist photos now show the artist you actually listen to, not someone with the same name.\n- Your 2026 shows clean song titles and artist names.\n- Podcasts: right-click an episode in Continue listening to go to its podcast or remove it.\n\nFixed\n- Opening Your 2026 no longer shows Home through the background.\n- Your 2026 top artists: the bars now follow the ranking.\n- The Podcasts tab in Library lines up with the page and scrolls.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.5.1...win-v8.6.0",
-        "publishedAt": "2026-12-15T03:45:34Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.6.0",
+        "version": "8.6.1",
+        "tag": "win-v8.6.1",
+        "notes": "Library pages line up, and Smart Shuffle keeps Up next full.\n\nDuotone for Windows 8.6.1\n\nImproved\n- Artist pages show the artist's own photo instead of the cover of one of their songs.\n\nFixed\n- Smart Shuffle: playing a single song no longer leaves Up next saying \"Queue is empty\".\n- Artists and Albums in Library line up with the rest of the page, and Albums scrolls.\n- Long titles on Home and in Now Playing no longer show a clipped shadow.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.6.0...win-v8.6.1",
+        "publishedAt": "2026-12-15T12:00:53Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.6.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8716923,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.6.0/Duotone-Setup.exe",
+          "size": 8720007,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.6.1/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.6.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.6.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
