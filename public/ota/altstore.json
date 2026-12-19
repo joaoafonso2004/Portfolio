@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "8.9.0",
+          "date": "2026-12-19T20:50:14Z",
+          "localizedDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
+          "size": 21944090,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.8.0",
           "date": "2026-12-19T18:31:07Z",
           "localizedDescription": "Cleaner tabs in Library and Home, pictures for more artists, and the scroll bar no longer picks a song.\n\nDuotone for iPhone 8.8.0\n\nImproved\n- Library and Home sections are now simple text tabs instead of pills, with a line that slides to the one you pick.\n- Artists without a photo show their official profile picture instead of a song cover.\n- About this song shows a picture for the artist instead of an empty one.\n\nFixed\n- Dragging the scroll bar on the right no longer selects or plays the song under your finger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.7.0...ios-v8.8.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.1/Duotone.ipa",
           "size": 21830697,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.2.0",
-          "date": "2026-12-09T18:40:14Z",
-          "localizedDescription": "Podcasts, faster starts, and search by lyrics.\n\nDuotone for iPhone 8.2.0\n\nNew\n- Podcasts: find shows in Search › Podcasts, follow them into your Library, and every episode picks up where you left off. While an episode plays you get −15 s, +30 s and playback speed.\n- Search by lyrics: type a line you remember (four words or more) and \"From the lyrics\" shows the songs that sing it.\n- Play counts on album pages, in an artist's Newest, and in About.\n- New to you at the top of Home: unreleased songs from your artists, with a new batch every day and every time you refresh.\n- Home learns from you: when you play a song from Home and save it, its artist shows up more in New to you and in your discoveries.\n\nImproved\n- Songs that aren't on your phone start playing within a second or two, instead of waiting for the whole file.\n- Made for you now sits where Rare finds used to be.\n- Pull to refresh on Home is quick, and the new songs fade in.\n- In Discover, Play song is brushed metal that fills up over the 15-second preview; the tabs are just the words, and the lyrics glide from line to line.\n- The cover's beat pulse follows the kick drum, and the cover stays sharp between beats.\n\nFixed\n- Some songs and episodes played dubbed in another language; they now play in the original one.\n- The dark box under the lyrics in Discover is gone.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.0.2...ios-v8.2.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.0/Duotone.ipa",
-          "size": 21825289,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.8.0",
-      "versionDate": "2026-12-19T18:31:07Z",
-      "versionDescription": "Cleaner tabs in Library and Home, pictures for more artists, and the scroll bar no longer picks a song.\n\nDuotone for iPhone 8.8.0\n\nImproved\n- Library and Home sections are now simple text tabs instead of pills, with a line that slides to the one you pick.\n- Artists without a photo show their official profile picture instead of a song cover.\n- About this song shows a picture for the artist instead of an empty one.\n\nFixed\n- Dragging the scroll bar on the right no longer selects or plays the song under your finger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.7.0...ios-v8.8.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.8.0/Duotone.ipa",
-      "size": 21940874
+      "version": "8.9.0",
+      "versionDate": "2026-12-19T20:50:14Z",
+      "versionDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
+      "size": 21944090
     }
   ],
   "news": []

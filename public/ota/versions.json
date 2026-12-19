@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-19T20:45:46.295Z",
+  "generatedAt": "2026-12-19T20:51:50.766Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.8.0",
-        "tag": "ios-v8.8.0",
-        "notes": "Cleaner tabs in Library and Home, pictures for more artists, and the scroll bar no longer picks a song.\n\nDuotone for iPhone 8.8.0\n\nImproved\n- Library and Home sections are now simple text tabs instead of pills, with a line that slides to the one you pick.\n- Artists without a photo show their official profile picture instead of a song cover.\n- About this song shows a picture for the artist instead of an empty one.\n\nFixed\n- Dragging the scroll bar on the right no longer selects or plays the song under your finger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.7.0...ios-v8.8.0",
-        "publishedAt": "2026-12-19T18:31:07Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.8.0",
+        "version": "8.9.0",
+        "tag": "ios-v8.9.0",
+        "notes": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
+        "publishedAt": "2026-12-19T20:50:14Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.9.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21940874,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.8.0/Duotone.ipa",
-          "downloads": 13
+          "size": 21944090,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.8.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa"
       },
       "windows": {
         "version": "8.9.0",
