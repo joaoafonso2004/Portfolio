@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-19T11:19:45.346Z",
+  "generatedAt": "2026-12-19T18:31:09.322Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.7.0",
-        "tag": "ios-v8.7.0",
-        "notes": "Search inside a podcast, and the right artist when two share a name.\n\nDuotone for iPhone 8.7.0\n\nNew\n- Search episodes on a podcast's page.\n\nImproved\n- An artist link opens the artist of that song, even when another artist has the same name.\n\nFixed\n- The −15 and +30 buttons have their numbers centred in the arrow.\n- Numbers that count up (time listened, songs in a playlist) line up with the rest of the text when the text size is larger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.6.1...ios-v8.7.0",
-        "publishedAt": "2026-12-19T04:07:58Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.7.0",
+        "version": "8.8.0",
+        "tag": "ios-v8.8.0",
+        "notes": "Cleaner tabs in Library and Home, pictures for more artists, and the scroll bar no longer picks a song.\n\nDuotone for iPhone 8.8.0\n\nImproved\n- Library and Home sections are now simple text tabs instead of pills, with a line that slides to the one you pick.\n- Artists without a photo show their official profile picture instead of a song cover.\n- About this song shows a picture for the artist instead of an empty one.\n\nFixed\n- Dragging the scroll bar on the right no longer selects or plays the song under your finger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.7.0...ios-v8.8.0",
+        "publishedAt": "2026-12-19T18:31:07Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.8.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21936456,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.7.0/Duotone.ipa",
-          "downloads": 12
+          "size": 21940874,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.8.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.7.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.8.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.7.0",
-        "tag": "win-v8.7.0",
-        "notes": "Smoother playback, the right like state, and the right artist when two share a name.\n\nDuotone for Windows 8.7.0\n\nImproved\n- An artist link opens the artist of that song, even when another artist has the same name.\n\nFixed\n- Songs no longer stall, or stop and start again, a few seconds in.\n- The heart in the player bar and in Now Playing no longer shows a song as liked after you like a different one.\n- Play counts on this PC are kept, instead of resetting after each song.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.6.1...win-v8.7.0",
-        "publishedAt": "2026-12-19T04:01:33Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.7.0",
+        "version": "8.8.0",
+        "tag": "win-v8.8.0",
+        "notes": "A new Home background that moves with the music, cleaner tabs, and pictures for more artists.\n\nDuotone for Windows 8.8.0\n\nNew\n- The Home background is a satin ribbon in the colours of what's playing, with a ripple on every beat. With nothing playing, it just drifts.\n\nImproved\n- Library and Home sections are now simple text tabs instead of pills, with a line that slides to the one you pick.\n- Artists without a photo show their official profile picture on their page instead of a song cover.\n\nMinimum version: 7.8.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.7.0...win-v8.8.0",
+        "publishedAt": "2026-12-19T18:29:32Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.8.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8722680,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.7.0/Duotone-Setup.exe",
-          "downloads": 19
+          "size": 8747258,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.8.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.7.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.8.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
