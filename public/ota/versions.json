@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:51:50.766Z",
+  "generatedAt": "2026-12-19T21:18:33.742Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21944090,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 1
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.9.0",
-        "tag": "win-v8.9.0",
-        "notes": "A smoother Home background, a calmer Discover cover, and Discord no longer shows a song you stopped.\n\nDuotone for Windows 8.9.0\n\nImproved\n- The Home background is smoother and sharper, runs at 60 fps and no longer follows the mouse. Its edge now takes the colour of the cover.\n- The Discover cover barely moves with the mouse, and glides instead of snapping.\n\nFixed\n- Discord no longer shows you listening to a song you paused or never played. After a minute of pause, the status goes away.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.8.0...win-v8.9.0",
-        "publishedAt": "2026-12-19T20:44:14Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.9.0",
+        "version": "8.9.1",
+        "tag": "win-v8.9.1",
+        "notes": "Global shortcuts are back: control Duotone from any app, even from the tray.\n\nDuotone for Windows 8.9.1\n\nNew\n- Global shortcuts in Settings › Keyboard shortcuts: set a key for play/pause, next, previous, volume, save, search, the mini player and more. They work while you're in another app, and with Duotone in the tray. Shortcuts you had set before come back on their own.\n- Settings › Keyboard shortcuts lists the shortcuts that work inside the window (Space, Ctrl+F, Ctrl+L and the arrows).\n\nFixed\n- The shortcuts section had disappeared from Settings.\n- The end of the Home and Discover background no longer shows on the left in wide windows.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.9.0...win-v8.9.1",
+        "publishedAt": "2026-12-19T21:17:01Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.9.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8744034,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.0/Duotone-Setup.exe",
+          "size": 8809196,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.1/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
