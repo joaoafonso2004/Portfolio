@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-19T04:03:26.536Z",
+  "generatedAt": "2026-12-19T04:09:35.838Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.6.1",
-        "tag": "ios-v8.6.1",
-        "notes": "Smart Shuffle keeps Up next full, and more artists show their own photo.\n\nDuotone for iPhone 8.6.1\n\nImproved\n- More artists show their own photo instead of the cover of one of their songs.\n\nFixed\n- Smart Shuffle: playing a single song no longer leaves Up next saying \"Queue is empty\".\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.6.0...ios-v8.6.1",
-        "publishedAt": "2026-12-15T12:11:52Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.6.1",
+        "version": "8.7.0",
+        "tag": "ios-v8.7.0",
+        "notes": "Search inside a podcast, and the right artist when two share a name.\n\nDuotone for iPhone 8.7.0\n\nNew\n- Search episodes on a podcast's page.\n\nImproved\n- An artist link opens the artist of that song, even when another artist has the same name.\n\nFixed\n- The −15 and +30 buttons have their numbers centred in the arrow.\n- Numbers that count up (time listened, songs in a playlist) line up with the rest of the text when the text size is larger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.6.1...ios-v8.7.0",
+        "publishedAt": "2026-12-19T04:07:58Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.7.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21925568,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.1/Duotone.ipa",
-          "downloads": 70
+          "size": 21936456,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.7.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.1/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.7.0/Duotone.ipa"
       },
       "windows": {
         "version": "8.7.0",
