@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:18:33.742Z",
+  "generatedAt": "2026-12-19T22:33:36.550Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21944090,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
-          "downloads": 1
+          "downloads": 8
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.9.1",
-        "tag": "win-v8.9.1",
-        "notes": "Global shortcuts are back: control Duotone from any app, even from the tray.\n\nDuotone for Windows 8.9.1\n\nNew\n- Global shortcuts in Settings › Keyboard shortcuts: set a key for play/pause, next, previous, volume, save, search, the mini player and more. They work while you're in another app, and with Duotone in the tray. Shortcuts you had set before come back on their own.\n- Settings › Keyboard shortcuts lists the shortcuts that work inside the window (Space, Ctrl+F, Ctrl+L and the arrows).\n\nFixed\n- The shortcuts section had disappeared from Settings.\n- The end of the Home and Discover background no longer shows on the left in wide windows.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.9.0...win-v8.9.1",
-        "publishedAt": "2026-12-19T21:17:01Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.9.1",
+        "version": "8.9.2",
+        "tag": "win-v8.9.2",
+        "notes": "Deleted playlists clear their pin, and artist pages open with one stable image.\n\nDuotone for Windows 8.9.2\n\nFixed\n- Deleted playlists are removed from Pinned, including playlists deleted on another device. A failed connection leaves valid pins in place.\n- The artist page waits for a verified portrait. On a slow connection, it keeps the best image available after 1.5 seconds. Play counts appear once their source is ready.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.9.1...win-v8.9.2",
+        "publishedAt": "2026-12-19T22:32:05Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.9.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8809196,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.1/Duotone-Setup.exe",
+          "size": 8807690,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
