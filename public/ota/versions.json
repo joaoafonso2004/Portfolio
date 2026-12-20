@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:52:02.990Z",
+  "generatedAt": "2026-12-20T03:07:52.900Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21944090,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
-          "downloads": 14
+          "downloads": 15
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa"
       },
       "windows": {
-        "version": "8.9.2",
-        "tag": "win-v8.9.2",
-        "notes": "Deleted playlists clear their pin, and artist pages open with one stable image.\n\nDuotone for Windows 8.9.2\n\nFixed\n- Deleted playlists are removed from Pinned, including playlists deleted on another device. A failed connection leaves valid pins in place.\n- The artist page waits for a verified portrait. On a slow connection, it keeps the best image available after 1.5 seconds. Play counts appear once their source is ready.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.9.1...win-v8.9.2",
-        "publishedAt": "2026-12-19T22:32:05Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.9.2",
+        "version": "8.9.3",
+        "tag": "win-v8.9.3",
+        "notes": "Going back to Home is instant again.\n\nDuotone for Windows 8.9.3\n\nImproved\n- Home stays ready between visits. Coming back from another page no longer stutters, and Home keeps your scroll position.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.9.2...win-v8.9.3",
+        "publishedAt": "2026-12-20T03:06:21Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.9.3",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8807690,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe",
-          "downloads": 13
+          "size": 8807600,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.3/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.3/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
