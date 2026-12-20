@@ -20,7 +20,7 @@
         {
           "version": "8.9.0",
           "date": "2026-12-19T20:50:14Z",
-          "localizedDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
+          "localizedDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
           "size": 21944090,
           "minOSVersion": "16.4"
@@ -100,7 +100,7 @@
       ],
       "version": "8.9.0",
       "versionDate": "2026-12-19T20:50:14Z",
-      "versionDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
+      "versionDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
       "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
       "size": 21944090
     }

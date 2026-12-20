@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T22:33:36.550Z",
+  "generatedAt": "2026-12-20T01:52:02.990Z",
   "apps": {
     "duotone": {
       "ios": {
         "version": "8.9.0",
         "tag": "ios-v8.9.0",
-        "notes": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
+        "notes": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
         "publishedAt": "2026-12-19T20:50:14Z",
         "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.9.0",
         "prerelease": false,
@@ -13,7 +13,7 @@
           "name": "Duotone.ipa",
           "size": 21944090,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
-          "downloads": 8
+          "downloads": 14
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa"
       },
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 8807690,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe",
-          "downloads": 0
+          "downloads": 13
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe"
       },
