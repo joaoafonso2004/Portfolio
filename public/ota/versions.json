@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T20:32:45.512Z",
+  "generatedAt": "2026-12-20T20:59:35.672Z",
   "apps": {
     "duotone": {
       "ios": {
         "version": "9.0.0",
         "tag": "ios-v9.0.0",
-        "notes": "Required update: versions before 9.0.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.0.0\n\nNew\n- Keep original pitch: in Settings, change the speed without changing the pitch.\n- 15-second skips both ways: in episodes, in songs (with the option on) and on the lock screen.\n- What your PC is playing opens in a player of its own, with the cover in two tones. The mini player shows a disc with the progress and the artist.\n\nImproved\n- Songs and episodes start sooner: playback begins once the first seconds have loaded.\n- Search: the field opens where the title is, and your recent searches sit at the top.\n- A more consistent look: one set of text sizes and corners across the app.\n- Metal play buttons only on what plays music, with a light tap when you press them.\n- The \"Playing on PC\" card tucks into the corner after 4 seconds. Tap the tab to bring it back.\n- A friend's profile: Message and Add friend are outlined, Stats shows once, and Recently played shows the song names.\n- Songs look the same on your iPhone and your PC: same cover, title and artist.\n\nFixed\n- Text was cut off at the top or bottom in some places.\n- The \"Playing on PC\" card was see-through over your chats.\n\nMinimum version: 9.0.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.9.0...ios-v9.0.0",
+        "notes": "Duotone for iPhone 9.0.0\r\n\r\nNew\r\n- Keep original pitch: in Settings, change the speed without changing the pitch.\r\n- 15-second skips both ways: in episodes, in songs (with the option on) and on the lock screen.\r\n- What your PC is playing opens in a player of its own, with the cover in two tones. The mini player shows a disc with the progress and the artist.\r\n\r\nImproved\r\n- Songs and episodes start sooner: playback begins once the first seconds have loaded.\r\n- Search: the field opens where the title is, and your recent searches sit at the top.\r\n- A more consistent look: one set of text sizes and corners across the app.\r\n- Metal play buttons only on what plays music, with a light tap when you press them.\r\n- The \"Playing on PC\" card tucks into the corner after 4 seconds. Tap the tab to bring it back.\r\n- A friend's profile: Message and Add friend are outlined, Stats shows once, and Recently played shows the song names.\r\n- Songs look the same on your iPhone and your PC: same cover, title and artist.\r\n\r\nFixed\r\n- Text was cut off at the top or bottom in some places.\r\n- The \"Playing on PC\" card was see-through over your chats.\r\n\r\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.9.0...ios-v9.0.0",
         "publishedAt": "2026-12-20T20:30:48Z",
         "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.0.0",
         "prerelease": false,
@@ -13,7 +13,7 @@
           "name": "Duotone.ipa",
           "size": 21969635,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 10
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.0/Duotone.ipa"
       },
