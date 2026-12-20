@@ -1,0 +1,120 @@
+---
+/**
+ * Os números do Duotone no topo da página dele, no mesmo formato da faixa de
+ * estatísticas do Liminal: número grande, etiqueta mono por baixo, entre duas
+ * linhas.
+ *
+ * As visualizações são escritas à mão. Os ouvintes partem do último número
+ * dado à mão; quando a contagem de `src/data/duotone-users.json` (que o
+ * workflow `contar-utilizadores.yml` reescreve uma vez por dia) passar disso,
+ * ganha ela, arredondada às centenas: 734 contas dão "700+".
+ *
+ * Tudo entra no HTML ao compilar: sem JavaScript os números estão lá na mesma;
+ * com ele, contam de 0 ao aparecer, ao ritmo dos do Liminal.
+ */
+import users from '../data/duotone-users.json';
+
+/** Escritos à mão. Actualizar aqui. */
+const VISUALIZACOES_MIL = 100;
+const OUVINTES_A_MAO = 600;
+
+const contas = Math.max(0, Math.floor(Number(users.users) || 0));
+const ouvintes = Math.max(OUVINTES_A_MAO, Math.floor(contas / 100) * 100);
+
+const stats = [
+  { label: 'Page views', target: VISUALIZACOES_MIL, suffix: 'K+' },
+  { label: 'Listeners', target: ouvintes, suffix: '+' },
+];
+const formato = new Intl.NumberFormat('en-US');
+---
+
+<div class="duo-stats" data-duo-stats>
+  {stats.map((stat) => (
+    <div class="stat">
+      <span class="stat-value" data-target={stat.target} data-suffix={stat.suffix}>
+        {formato.format(stat.target)}{stat.suffix}
+      </span>
+      <span class="stat-label">{stat.label}</span>
+    </div>
+  ))}
+</div>
+
+<style>
+  .duo-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 405px;
+    margin-top: 36px;
+    padding-block: 20px;
+    border-block: 1px solid #ffffff1a;
+  }
+  .stat {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .stat-value {
+    color: #f2efe8;
+    font-family: 'Clash Display', system-ui, sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+  .stat-label {
+    color: #a2a1ab;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    line-height: 1.6;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  @media (max-width: 767px) {
+    .duo-stats { margin-top: 28px; padding-block: 18px; }
+    .stat-value { font-size: 28px; }
+  }
+</style>
+
+<script>
+  document.addEventListener('astro:page-load', () => {
+    const faixa = document.querySelector<HTMLElement>('[data-duo-stats]');
+    // `astro:page-load` corre a cada navegação: conta-se uma vez por página.
+    if (!faixa || faixa.dataset.contado) return;
+    faixa.dataset.contado = 'true';
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const numeros = Array.from(faixa.querySelectorAll<HTMLElement>('[data-target]'))
+      .map((el) => ({ el, alvo: Number(el.dataset.target), sufixo: el.dataset.suffix ?? '' }))
+      .filter((n) => Number.isFinite(n.alvo) && n.alvo > 0);
+    if (numeros.length === 0) return;
+
+    const formato = new Intl.NumberFormat('en-US');
+    // O mesmo ritmo do Liminal: 2,5 s, a abrandar no fim, depois de 0,3 s.
+    const DURACAO_MS = 2500;
+    const ATRASO_MS = 300;
+    const escrever = (progresso: number) => {
+      numeros.forEach(({ el, alvo, sufixo }) => {
+        el.textContent = formato.format(Math.round(alvo * progresso)) + sufixo;
+      });
+    };
+
+    const contar = () => {
+      const inicio = performance.now() + ATRASO_MS;
+      const passo = (agora: number) => {
+        const t = Math.min(1, Math.max(0, (agora - inicio) / DURACAO_MS));
+        escrever(1 - Math.pow(1 - t, 3));
+        if (t < 1) requestAnimationFrame(passo);
+      };
+      escrever(0);
+      requestAnimationFrame(passo);
+    };
+
+    const vista = new IntersectionObserver((entradas) => {
+      if (!entradas.some((e) => e.isIntersecting)) return;
+      vista.disconnect();
+      contar();
+    });
+    vista.observe(faixa);
+  });
+</script>
