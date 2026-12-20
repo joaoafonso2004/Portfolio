@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.0.0",
+          "date": "2026-12-20T20:30:48Z",
+          "localizedDescription": "Required update: versions before 9.0.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.0.0\n\nNew\n- Keep original pitch: in Settings, change the speed without changing the pitch.\n- 15-second skips both ways: in episodes, in songs (with the option on) and on the lock screen.\n- What your PC is playing opens in a player of its own, with the cover in two tones. The mini player shows a disc with the progress and the artist.\n\nImproved\n- Songs and episodes start sooner: playback begins once the first seconds have loaded.\n- Search: the field opens where the title is, and your recent searches sit at the top.\n- A more consistent look: one set of text sizes and corners across the app.\n- Metal play buttons only on what plays music, with a light tap when you press them.\n- The \"Playing on PC\" card tucks into the corner after 4 seconds. Tap the tab to bring it back.\n- A friend's profile: Message and Add friend are outlined, Stats shows once, and Recently played shows the song names.\n- Songs look the same on your iPhone and your PC: same cover, title and artist.\n\nFixed\n- Text was cut off at the top or bottom in some places.\n- The \"Playing on PC\" card was see-through over your chats.\n\nMinimum version: 9.0.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.9.0...ios-v9.0.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.0/Duotone.ipa",
+          "size": 21969635,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.9.0",
           "date": "2026-12-19T20:50:14Z",
           "localizedDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa",
           "size": 21868265,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.2.1",
-          "date": "2026-12-09T23:31:39Z",
-          "localizedDescription": "Something new every time you open the app, and smoother podcasts.\n\nDuotone for iPhone 8.2.1\n\nImproved\n- New to you and Discover change every time you open the app. Songs you've already seen move to the back, and once you've seen almost all of today's discoveries, new ones come in.\n- Your friends' favourites and Forgotten favourites come in a different order each time.\n- Less empty space between your friends and New to you on Home.\n\nFixed\n- Podcasts with thousands of episodes no longer freeze the app while they load.\n- In Discover, scrolling while a song plays no longer starts the next card's preview over it. Tap a cover to hear its chorus.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.0...ios-v8.2.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.1/Duotone.ipa",
-          "size": 21830697,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.9.0",
-      "versionDate": "2026-12-19T20:50:14Z",
-      "versionDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
-      "size": 21944090
+      "version": "9.0.0",
+      "versionDate": "2026-12-20T20:30:48Z",
+      "versionDescription": "Required update: versions before 9.0.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.0.0\n\nNew\n- Keep original pitch: in Settings, change the speed without changing the pitch.\n- 15-second skips both ways: in episodes, in songs (with the option on) and on the lock screen.\n- What your PC is playing opens in a player of its own, with the cover in two tones. The mini player shows a disc with the progress and the artist.\n\nImproved\n- Songs and episodes start sooner: playback begins once the first seconds have loaded.\n- Search: the field opens where the title is, and your recent searches sit at the top.\n- A more consistent look: one set of text sizes and corners across the app.\n- Metal play buttons only on what plays music, with a light tap when you press them.\n- The \"Playing on PC\" card tucks into the corner after 4 seconds. Tap the tab to bring it back.\n- A friend's profile: Message and Add friend are outlined, Stats shows once, and Recently played shows the song names.\n- Songs look the same on your iPhone and your PC: same cover, title and artist.\n\nFixed\n- Text was cut off at the top or bottom in some places.\n- The \"Playing on PC\" card was see-through over your chats.\n\nMinimum version: 9.0.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.9.0...ios-v9.0.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.0/Duotone.ipa",
+      "size": 21969635
     }
   ],
   "news": []
