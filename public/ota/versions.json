@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-21T04:46:37.629Z",
+  "generatedAt": "2026-12-21T04:50:33.621Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.0.1",
-        "tag": "ios-v9.0.1",
-        "notes": "Duotone for iPhone 9.0.1\n\nImproved\n- Songs that aren't downloaded yet start faster: the beginning loads first and the rest downloads in the background, faster than before.\n\nFixed\n- A song could jump to the next one halfway through, without you touching anything.\n- A song could stop on its own with the speed changed or during an AutoMix transition.\n- Some songs took a long time to start.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.0...ios-v9.0.1",
-        "publishedAt": "2026-12-21T03:26:37Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.0.1",
+        "version": "9.0.2",
+        "tag": "ios-v9.0.2",
+        "notes": "Duotone for iPhone 9.0.2\n\nFixed\n- A song you started right before locking your iPhone only began once you opened the app again.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.1...ios-v9.0.2",
+        "publishedAt": "2026-12-21T04:48:55Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.0.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21978088,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.1/Duotone.ipa",
-          "downloads": 4
+          "size": 21980229,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.1/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa"
       },
       "windows": {
         "version": "9.0.2",
