@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.1.0",
+          "date": "2026-12-21T06:52:28Z",
+          "localizedDescription": "Required update: versions before 9.1.0 stop working 10 hours after it's out.\n\nDuotone for iPhone 9.1.0\n\nFixed\n- A song you start right before locking your iPhone now plays while it's locked, even when it still has to download.\n- Some songs showed the wrong artist.\n\nMinimum version: 9.1.0 in 10 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.2...ios-v9.1.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.0/Duotone.ipa",
+          "size": 21982735,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.0.2",
           "date": "2026-12-21T04:48:55Z",
           "localizedDescription": "Duotone for iPhone 9.0.2\n\nFixed\n- A song you started right before locking your iPhone only began once you opened the app again.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.1...ios-v9.0.2",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.1/Duotone.ipa",
           "size": 21902370,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.5.0",
-          "date": "2026-12-14T03:04:46Z",
-          "localizedDescription": "Podcasts play on iPhone, with a new page for every show.\n\nDuotone for iPhone 8.5.0\n\nNew\n- A new podcast page: the latest episode up front, and the others with their artwork and where you stopped. Filter by Unplayed or In progress.\n- Search finds podcasts by name or host, right next to artists, once you follow or play one.\n- Send podcast episodes to friends in the chat.\n- The player has Share and Notes for episodes, instead of the heart and Lyrics.\n\nImproved\n- On the Lock Screen, an episode skips back and forward instead of changing track.\n- Times show hours on long episodes.\n\nFixed\n- Podcast episodes got stuck at 0:00.\n- Episodes pick up where you stopped after pausing, switching or playing from the queue.\n- Discover's New tab no longer suggests songs you've already saved.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.4.0...ios-v8.5.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.0/Duotone.ipa",
-          "size": 21898761,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.0.2",
-      "versionDate": "2026-12-21T04:48:55Z",
-      "versionDescription": "Duotone for iPhone 9.0.2\n\nFixed\n- A song you started right before locking your iPhone only began once you opened the app again.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.1...ios-v9.0.2",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa",
-      "size": 21980229
+      "version": "9.1.0",
+      "versionDate": "2026-12-21T06:52:28Z",
+      "versionDescription": "Required update: versions before 9.1.0 stop working 10 hours after it's out.\n\nDuotone for iPhone 9.1.0\n\nFixed\n- A song you start right before locking your iPhone now plays while it's locked, even when it still has to download.\n- Some songs showed the wrong artist.\n\nMinimum version: 9.1.0 in 10 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.2...ios-v9.1.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.0/Duotone.ipa",
+      "size": 21982735
     }
   ],
   "news": []

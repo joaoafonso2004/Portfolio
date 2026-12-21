@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-21T04:50:33.621Z",
+  "generatedAt": "2026-12-21T06:52:48.661Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.0.2",
-        "tag": "ios-v9.0.2",
-        "notes": "Duotone for iPhone 9.0.2\n\nFixed\n- A song you started right before locking your iPhone only began once you opened the app again.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.1...ios-v9.0.2",
-        "publishedAt": "2026-12-21T04:48:55Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.0.2",
+        "version": "9.1.0",
+        "tag": "ios-v9.1.0",
+        "notes": "Required update: versions before 9.1.0 stop working 10 hours after it's out.\n\nDuotone for iPhone 9.1.0\n\nFixed\n- A song you start right before locking your iPhone now plays while it's locked, even when it still has to download.\n- Some songs showed the wrong artist.\n\nMinimum version: 9.1.0 in 10 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.2...ios-v9.1.0",
+        "publishedAt": "2026-12-21T06:52:28Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.1.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21980229,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa",
+          "size": 21982735,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.0/Duotone.ipa",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.0/Duotone.ipa"
       },
       "windows": {
-        "version": "9.0.2",
-        "tag": "win-v9.0.2",
-        "notes": "Duotone for Windows 9.0.2\n\nNew\n- Keep original pitch: in Settings, change the speed without changing the pitch.\n- 15-second skip now goes both ways: back and forward buttons in the player.\n\nImproved\n- The Home and Discover backgrounds now hit with the beat, like the Now Playing cover.\n- The icon of the page you're on is filled in the sidebar.\n\nFixed\n- The beat effect stopped after a pause or after leaving Now Playing.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.9.3...win-v9.0.2",
-        "publishedAt": "2026-12-21T04:45:04Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.0.2",
+        "version": "9.1.0",
+        "tag": "win-v9.1.0",
+        "notes": "Required update: versions before 9.1.0 stop working 10 hours after it's out.\n\nDuotone for Windows 9.1.0\n\nNew\n- The Home background hears more of the song: it shimmers with the cymbals, breathes with the loud and quiet parts, moves in steps with the tempo and lifts with the vocals.\n\nImproved\n- The beat effects follow the kick drum instead of the vocals, and no longer get weaker when you turn the volume down.\n- The Home background hits the beat more gently.\n- Full screen after a while away now fades in and out smoothly, without flickering.\n- The Save and Lyrics buttons on Home are larger and better balanced.\n- \"Your 2026\" on Home slowly shifts colour.\n\nFixed\n- The beat effects only worked on the first song you played.\n- The line under the Home tabs sat under the wrong tab.\n- Some songs showed the wrong artist.\n\nMinimum version: 9.1.0 in 10 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.0.2...win-v9.1.0",
+        "publishedAt": "2026-12-21T06:51:09Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.1.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8813086,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.0.2/Duotone-Setup.exe",
+          "size": 8815175,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.1.0/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.0.2/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.1.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
