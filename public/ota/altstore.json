@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.0.1",
+          "date": "2026-12-21T03:26:37Z",
+          "localizedDescription": "Duotone for iPhone 9.0.1\n\nImproved\n- Songs that aren't downloaded yet start faster: the beginning loads first and the rest downloads in the background, faster than before.\n\nFixed\n- A song could jump to the next one halfway through, without you touching anything.\n- A song could stop on its own with the speed changed or during an AutoMix transition.\n- Some songs took a long time to start.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.0...ios-v9.0.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.1/Duotone.ipa",
+          "size": 21978088,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.0.0",
           "date": "2026-12-20T20:30:48Z",
           "localizedDescription": "Duotone for iPhone 9.0.0\r\n\r\nNew\r\n- Keep original pitch: in Settings, change the speed without changing the pitch.\r\n- 15-second skips both ways: in episodes, in songs (with the option on) and on the lock screen.\r\n- What your PC is playing opens in a player of its own, with the cover in two tones. The mini player shows a disc with the progress and the artist.\r\n\r\nImproved\r\n- Songs and episodes start sooner: playback begins once the first seconds have loaded.\r\n- Search: the field opens where the title is, and your recent searches sit at the top.\r\n- A more consistent look: one set of text sizes and corners across the app.\r\n- Metal play buttons only on what plays music, with a light tap when you press them.\r\n- The \"Playing on PC\" card tucks into the corner after 4 seconds. Tap the tab to bring it back.\r\n- A friend's profile: Message and Add friend are outlined, Stats shows once, and Recently played shows the song names.\r\n- Songs look the same on your iPhone and your PC: same cover, title and artist.\r\n\r\nFixed\r\n- Text was cut off at the top or bottom in some places.\r\n- The \"Playing on PC\" card was see-through over your chats.\r\n\r\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.9.0...ios-v9.0.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
           "size": 21879395,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.3.0",
-          "date": "2026-12-10T05:23:38Z",
-          "localizedDescription": "A Home that learns what you like.\n\nDuotone for iPhone 8.3.0\n\nNew\n- Made for you has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Start listening, Albums with songs you like and Artists you might like.\n- Home learns the order of its sections from what you play.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Radios show the artists' faces, and mixes have a cover with their name.\n- Your styles, genres and artist playlists are together in Your mixes.\n- Your friends' favourites show who loves each song.\n- Discover daily has its own cover, and new releases are marked.\n- Discover follows what you've been playing lately.\n- In Discover, the background colour follows your finger and the song starts as soon as you let go.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.1...ios-v8.3.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa",
-          "size": 21868265,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.0.0",
-      "versionDate": "2026-12-20T20:30:48Z",
-      "versionDescription": "Duotone for iPhone 9.0.0\r\n\r\nNew\r\n- Keep original pitch: in Settings, change the speed without changing the pitch.\r\n- 15-second skips both ways: in episodes, in songs (with the option on) and on the lock screen.\r\n- What your PC is playing opens in a player of its own, with the cover in two tones. The mini player shows a disc with the progress and the artist.\r\n\r\nImproved\r\n- Songs and episodes start sooner: playback begins once the first seconds have loaded.\r\n- Search: the field opens where the title is, and your recent searches sit at the top.\r\n- A more consistent look: one set of text sizes and corners across the app.\r\n- Metal play buttons only on what plays music, with a light tap when you press them.\r\n- The \"Playing on PC\" card tucks into the corner after 4 seconds. Tap the tab to bring it back.\r\n- A friend's profile: Message and Add friend are outlined, Stats shows once, and Recently played shows the song names.\r\n- Songs look the same on your iPhone and your PC: same cover, title and artist.\r\n\r\nFixed\r\n- Text was cut off at the top or bottom in some places.\r\n- The \"Playing on PC\" card was see-through over your chats.\r\n\r\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.9.0...ios-v9.0.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.0/Duotone.ipa",
-      "size": 21969635
+      "version": "9.0.1",
+      "versionDate": "2026-12-21T03:26:37Z",
+      "versionDescription": "Duotone for iPhone 9.0.1\n\nImproved\n- Songs that aren't downloaded yet start faster: the beginning loads first and the rest downloads in the background, faster than before.\n\nFixed\n- A song could jump to the next one halfway through, without you touching anything.\n- A song could stop on its own with the speed changed or during an AutoMix transition.\n- Some songs took a long time to start.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.0...ios-v9.0.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.1/Duotone.ipa",
+      "size": 21978088
     }
   ],
   "news": []
