@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:54:15.040Z",
+  "generatedAt": "2026-12-22T07:18:56.627Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 21984486,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.1/Duotone.ipa",
-          "downloads": 16
+          "downloads": 57
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.1/Duotone.ipa"
       },
       "windows": {
-        "version": "9.1.0",
-        "tag": "win-v9.1.0",
-        "notes": "Required update: versions before 9.1.0 stop working 10 hours after it's out.\n\nDuotone for Windows 9.1.0\n\nNew\n- The Home background hears more of the song: it shimmers with the cymbals, breathes with the loud and quiet parts, moves in steps with the tempo and lifts with the vocals.\n\nImproved\n- The beat effects follow the kick drum instead of the vocals, and no longer get weaker when you turn the volume down.\n- The Home background hits the beat more gently.\n- Full screen after a while away now fades in and out smoothly, without flickering.\n- The Save and Lyrics buttons on Home are larger and better balanced.\n- \"Your 2026\" on Home slowly shifts colour.\n\nFixed\n- The beat effects only worked on the first song you played.\n- The line under the Home tabs sat under the wrong tab.\n- Some songs showed the wrong artist.\n\nMinimum version: 9.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.0.2...win-v9.1.0",
-        "publishedAt": "2026-12-21T06:51:09Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.1.0",
+        "version": "9.2.0",
+        "tag": "win-v9.2.0",
+        "notes": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for Windows 9.2.0\n\nNew\n- The silk background is now behind the whole app, not just Home.\n- Buttons are cut from the same silk, in the colours of the cover.\n- New metal play buttons, with three finishes to choose from in Settings, under Appearance.\n- Friends can join your Jam straight from Discord.\n\nImproved\n- The background follows only the kick drum, hits softer on light beats and works the same at any volume.\n- The background stays smooth while you scroll.\n- Every page has a cleaner layout, and Shuffle works the same way everywhere.\n- Icons and text sit in the centre of their buttons.\n\nMinimum version: 9.2.0 in 6 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.1.0...win-v9.2.0",
+        "publishedAt": "2026-12-22T07:17:24Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8815175,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.1.0/Duotone-Setup.exe",
-          "downloads": 23
+          "size": 8768064,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.1.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.0/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
