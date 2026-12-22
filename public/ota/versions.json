@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-22T13:24:30.464Z",
+  "generatedAt": "2026-12-22T17:59:17.578Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.2.0",
-        "tag": "ios-v9.2.0",
-        "notes": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for iPhone 9.2.0\n\nNew\n- Profiles with a background photo are now made of fabric: the photo rolls up as you scroll, ripples when you touch it, and unrolls when you pull down.\n- Buttons are cut from silk, in the colours of the cover or of the profile you're on.\n- New metal play buttons, with three finishes to choose from in Customise.\n\nImproved\n- Now Playing, Search, Home, Discover, Liked Songs, Social and the other pages have a cleaner layout.\n- \"Your 2026\" moved from Home to your profile.\n- The song on a profile can now be paused, and picks up where it stopped.\n- Switches that are on are easier to see.\n- Icons and text sit in the centre of their buttons.\n\nFixed\n- Music could pause by itself a few seconds into a song.\n- The player could open without the 3D cover.\n- The Dynamic Island shows the Duotone symbol.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.1...ios-v9.2.0",
-        "publishedAt": "2026-12-22T07:22:55Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.2.0",
+        "version": "9.2.1",
+        "tag": "ios-v9.2.1",
+        "notes": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
+        "publishedAt": "2026-12-22T17:57:37Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.2.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29241225,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa",
-          "downloads": 13
+          "size": 29339297,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa"
       },
       "windows": {
-        "version": "9.2.0",
-        "tag": "win-v9.2.0",
-        "notes": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for Windows 9.2.0\n\nNew\n- The silk background is now behind the whole app, not just Home.\n- Buttons are cut from the same silk, in the colours of the cover.\n- New metal play buttons, with three finishes to choose from in Settings, under Appearance.\n- Friends can join your Jam straight from Discord.\n\nImproved\n- The background follows only the kick drum, hits softer on light beats and works the same at any volume.\n- The background stays smooth while you scroll.\n- Every page has a cleaner layout, and Shuffle works the same way everywhere.\n- Icons and text sit in the centre of their buttons.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.1.0...win-v9.2.0",
-        "publishedAt": "2026-12-22T07:17:24Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.0",
+        "version": "9.2.1",
+        "tag": "win-v9.2.1",
+        "notes": "Duotone for Windows 9.2.1\n\nNew\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Much lighter while you play: when a game or another window covers Duotone, it stops drawing. Your music keeps going.\n\nFixed\n- The top of Home could slide under \"Made for you today\" while scrolling.\n- Some new releases showed an empty square instead of the cover.\n- An artist could show a song's cover instead of their photo.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.0...win-v9.2.1",
+        "publishedAt": "2026-12-22T17:58:24Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8768064,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.0/Duotone-Setup.exe",
-          "downloads": 20
+          "size": 8825521,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.1/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",

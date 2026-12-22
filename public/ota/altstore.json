@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.2.1",
+          "date": "2026-12-22T17:57:37Z",
+          "localizedDescription": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
+          "size": 29339297,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.2.0",
           "date": "2026-12-22T07:22:55Z",
           "localizedDescription": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for iPhone 9.2.0\n\nNew\n- Profiles with a background photo are now made of fabric: the photo rolls up as you scroll, ripples when you touch it, and unrolls when you pull down.\n- Buttons are cut from silk, in the colours of the cover or of the profile you're on.\n- New metal play buttons, with three finishes to choose from in Customise.\n\nImproved\n- Now Playing, Search, Home, Discover, Liked Songs, Social and the other pages have a cleaner layout.\n- \"Your 2026\" moved from Home to your profile.\n- The song on a profile can now be paused, and picks up where it stopped.\n- Switches that are on are easier to see.\n- Icons and text sit in the centre of their buttons.\n\nFixed\n- Music could pause by itself a few seconds into a song.\n- The player could open without the 3D cover.\n- The Dynamic Island shows the Duotone symbol.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.1...ios-v9.2.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.7.0/Duotone.ipa",
           "size": 21936456,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.6.1",
-          "date": "2026-12-15T12:11:52Z",
-          "localizedDescription": "Smart Shuffle keeps Up next full, and more artists show their own photo.\n\nDuotone for iPhone 8.6.1\n\nImproved\n- More artists show their own photo instead of the cover of one of their songs.\n\nFixed\n- Smart Shuffle: playing a single song no longer leaves Up next saying \"Queue is empty\".\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.6.0...ios-v8.6.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.1/Duotone.ipa",
-          "size": 21925568,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.2.0",
-      "versionDate": "2026-12-22T07:22:55Z",
-      "versionDescription": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for iPhone 9.2.0\n\nNew\n- Profiles with a background photo are now made of fabric: the photo rolls up as you scroll, ripples when you touch it, and unrolls when you pull down.\n- Buttons are cut from silk, in the colours of the cover or of the profile you're on.\n- New metal play buttons, with three finishes to choose from in Customise.\n\nImproved\n- Now Playing, Search, Home, Discover, Liked Songs, Social and the other pages have a cleaner layout.\n- \"Your 2026\" moved from Home to your profile.\n- The song on a profile can now be paused, and picks up where it stopped.\n- Switches that are on are easier to see.\n- Icons and text sit in the centre of their buttons.\n\nFixed\n- Music could pause by itself a few seconds into a song.\n- The player could open without the 3D cover.\n- The Dynamic Island shows the Duotone symbol.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.1...ios-v9.2.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa",
-      "size": 29241225
+      "version": "9.2.1",
+      "versionDate": "2026-12-22T17:57:37Z",
+      "versionDescription": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
+      "size": 29339297
     }
   ],
   "news": []
