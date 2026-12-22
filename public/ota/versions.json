@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:24:33.318Z",
+  "generatedAt": "2026-12-22T13:17:50.507Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,14 +13,14 @@
           "name": "Duotone.ipa",
           "size": 29241225,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa",
-          "downloads": 0
+          "downloads": 13
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa"
       },
       "windows": {
         "version": "9.2.0",
         "tag": "win-v9.2.0",
-        "notes": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for Windows 9.2.0\n\nNew\n- The silk background is now behind the whole app, not just Home.\n- Buttons are cut from the same silk, in the colours of the cover.\n- New metal play buttons, with three finishes to choose from in Settings, under Appearance.\n- Friends can join your Jam straight from Discord.\n\nImproved\n- The background follows only the kick drum, hits softer on light beats and works the same at any volume.\n- The background stays smooth while you scroll.\n- Every page has a cleaner layout, and Shuffle works the same way everywhere.\n- Icons and text sit in the centre of their buttons.\n\nMinimum version: 9.2.0 in 6 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.1.0...win-v9.2.0",
+        "notes": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for Windows 9.2.0\n\nNew\n- The silk background is now behind the whole app, not just Home.\n- Buttons are cut from the same silk, in the colours of the cover.\n- New metal play buttons, with three finishes to choose from in Settings, under Appearance.\n- Friends can join your Jam straight from Discord.\n\nImproved\n- The background follows only the kick drum, hits softer on light beats and works the same at any volume.\n- The background stays smooth while you scroll.\n- Every page has a cleaner layout, and Shuffle works the same way everywhere.\n- Icons and text sit in the centre of their buttons.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.1.0...win-v9.2.0",
         "publishedAt": "2026-12-22T07:17:24Z",
         "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.0",
         "prerelease": false,
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 8768064,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.0/Duotone-Setup.exe",
-          "downloads": 0
+          "downloads": 20
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.0/Duotone-Setup.exe"
       },
