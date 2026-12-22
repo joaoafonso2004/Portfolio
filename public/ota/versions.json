@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T13:18:57.558Z",
+  "generatedAt": "2026-12-22T13:24:30.464Z",
   "apps": {
     "duotone": {
       "ios": {
         "version": "9.2.0",
         "tag": "ios-v9.2.0",
-        "notes": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for iPhone 9.2.0\n\nNew\n- Profiles with a background photo are now made of fabric: the photo rolls up as you scroll, ripples when you touch it, and unrolls when you pull down.\n- Buttons are cut from silk, in the colours of the cover or of the profile you're on.\n- New metal play buttons, with three finishes to choose from in Customise.\n\nImproved\n- Now Playing, Search, Home, Discover, Liked Songs, Social and the other pages have a cleaner layout.\n- \"Your 2026\" moved from Home to your profile.\n- The song on a profile can now be paused, and picks up where it stopped.\n- Switches that are on are easier to see.\n- Icons and text sit in the centre of their buttons.\n\nFixed\n- Music could pause by itself a few seconds into a song.\n- The player could open without the 3D cover.\n- The Dynamic Island shows the Duotone symbol.\n\nMinimum version: 9.2.0 in 6 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.1...ios-v9.2.0",
+        "notes": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for iPhone 9.2.0\n\nNew\n- Profiles with a background photo are now made of fabric: the photo rolls up as you scroll, ripples when you touch it, and unrolls when you pull down.\n- Buttons are cut from silk, in the colours of the cover or of the profile you're on.\n- New metal play buttons, with three finishes to choose from in Customise.\n\nImproved\n- Now Playing, Search, Home, Discover, Liked Songs, Social and the other pages have a cleaner layout.\n- \"Your 2026\" moved from Home to your profile.\n- The song on a profile can now be paused, and picks up where it stopped.\n- Switches that are on are easier to see.\n- Icons and text sit in the centre of their buttons.\n\nFixed\n- Music could pause by itself a few seconds into a song.\n- The player could open without the 3D cover.\n- The Dynamic Island shows the Duotone symbol.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.1...ios-v9.2.0",
         "publishedAt": "2026-12-22T07:22:55Z",
         "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.2.0",
         "prerelease": false,
