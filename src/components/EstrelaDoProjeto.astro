@@ -1,0 +1,116 @@
+---
+/**
+ * A estrela no topo da página do Duotone (22/12/2026): quantas pessoas a deram, e um toque para
+ * dar a sua. A app abre esta página a partir do "Leave a star" (a janela "Enjoying Duotone?").
+ *
+ * O número é o verdadeiro (`/api/estrelas`). Se a conta não responder, a estrela não aparece:
+ * um botão que não guarda nada é pior do que não estar lá. O lugar dela fica reservado, para
+ * nada saltar quando chega.
+ */
+---
+
+<div class="estrela" data-estrela>
+  <button type="button" aria-pressed="false" data-estrela-botao disabled>
+    <span class="marca" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="19" height="19"><path d="M12 2.9l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.3l-5.7 3.1 1.2-6.4L2.8 9.6l6.4-.8z" /></svg>
+      <i></i>
+    </span>
+    <span class="rotulo" data-estrela-rotulo>Star</span>
+    <span class="conta" data-estrela-conta></span>
+  </button>
+  <span class="so-leitor" role="status" data-estrela-aviso></span>
+</div>
+
+<style>
+  .estrela { position: relative; min-width: 104px; min-height: 44px; display: flex; justify-content: flex-end; }
+  button {
+    display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px;
+    border: 1px solid #ffffff24; border-radius: 99px; color: #f2efe8; background: #ffffff08;
+    font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.5; cursor: pointer;
+    opacity: 0; visibility: hidden; transition: opacity 0.35s, visibility 0.35s, border-color 0.2s, background-color 0.2s, transform 0.16s;
+  }
+  .pronta button { opacity: 1; visibility: visible; }
+  button:hover { border-color: #c4b5df80; background: #c4b5df14; }
+  button:active { transform: scale(0.96); }
+  button:focus-visible { outline: 2px solid #c4b5df; outline-offset: 3px; }
+  .marca { position: relative; display: grid; place-items: center; }
+  path { fill: transparent; stroke: #c4b5df; stroke-width: 1.6; stroke-linejoin: round; transition: fill 0.2s; }
+  .dada path { fill: #c4b5df; }
+  .conta { color: #a2a1ab; font-variant-numeric: tabular-nums; }
+  .conta:empty { display: none; }
+  .dada .conta { color: #c4b5df; }
+  .marca i { position: absolute; inset: -7px; border: 1.5px solid #c4b5df; border-radius: 50%; opacity: 0; pointer-events: none; }
+  .festa svg { animation: estrela-salta 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+  .festa .marca i { animation: estrela-anel 0.55s ease-out; }
+  @keyframes estrela-salta { 0% { transform: scale(0.6) rotate(-24deg); } 55% { transform: scale(1.18) rotate(5deg); } 100% { transform: none; } }
+  @keyframes estrela-anel { 0% { opacity: 0.9; transform: scale(0.35); } 100% { opacity: 0; transform: scale(1.25); } }
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  @media (prefers-reduced-motion: reduce) { button, path { transition: none; } .festa svg, .festa .marca i { animation: none; } }
+</style>
+
+<script>
+  const VISITANTE = 'duotone:visitante';
+  const DADA = 'duotone:estrela';
+  const ler = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
+  const guardar = (k: string, v: string | null) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* modo privado */ } };
+
+  document.addEventListener('astro:page-load', () => {
+    const casa = document.querySelector<HTMLElement>('[data-estrela]');
+    if (!casa || casa.dataset.ligada) return;
+    casa.dataset.ligada = 'true';
+    const botao = casa.querySelector<HTMLButtonElement>('[data-estrela-botao]')!;
+    const rotulo = casa.querySelector<HTMLElement>('[data-estrela-rotulo]')!;
+    const conta = casa.querySelector<HTMLElement>('[data-estrela-conta]')!;
+    const aviso = casa.querySelector<HTMLElement>('[data-estrela-aviso]')!;
+    const formato = new Intl.NumberFormat('en-US');
+    let dada = ler(DADA) !== null;
+    let estrelas = 0;
+    let aGuardar = false;
+
+    const pintar = () => {
+      casa.classList.toggle('dada', dada);
+      botao.setAttribute('aria-pressed', String(dada));
+      rotulo.textContent = dada ? 'Starred' : 'Star';
+      conta.textContent = estrelas > 0 ? formato.format(estrelas) : '';
+      botao.setAttribute('aria-label', `${dada ? 'Remove your star from' : 'Give a star to'} Duotone${estrelas > 0 ? `, ${formato.format(estrelas)} so far` : ''}`);
+    };
+
+    fetch('/api/estrelas').then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (typeof d?.stars !== 'number') return;
+      // A conta vem da cache: se a minha ainda não entrou, vale a que o servidor me deu ao dá-la.
+      estrelas = dada ? Math.max(d.stars, Number(ler(DADA)) || 1) : d.stars;
+      botao.disabled = false;
+      casa.classList.add('pronta');
+      pintar();
+    }).catch(() => {});
+
+    botao.addEventListener('click', async () => {
+      if (aGuardar) return;
+      aGuardar = true;
+      const antes = { dada, estrelas };
+      // Muda no toque; se não ficar guardada, volta atrás e diz porquê.
+      dada = !dada;
+      estrelas = Math.max(0, estrelas + (dada ? 1 : -1));
+      pintar();
+      casa.classList.remove('festa');
+      if (dada) { void casa.offsetWidth; casa.classList.add('festa'); }
+      try {
+        const visitor = ler(VISITANTE) ?? crypto.randomUUID();
+        guardar(VISITANTE, visitor);
+        const r = await fetch('/api/estrelas', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ visitor, star: dada }) });
+        const d = await r.json().catch(() => null);
+        if (!r.ok || typeof d?.stars !== 'number') throw new Error();
+        estrelas = d.stars;
+        guardar(DADA, dada ? String(estrelas) : null);
+        pintar();
+        aviso.textContent = dada ? 'Thank you! Your star was added.' : 'Your star was removed.';
+      } catch {
+        ({ dada, estrelas } = antes);
+        pintar();
+        rotulo.textContent = 'Try again';
+        aviso.textContent = 'Your star was not saved. Try again.';
+      }
+      aGuardar = false;
+    });
+  });
+</script>
