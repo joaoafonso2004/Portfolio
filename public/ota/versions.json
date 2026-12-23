@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:48:45.788Z",
+  "generatedAt": "2026-12-23T23:23:57.477Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 29397238,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa",
-          "downloads": 0
+          "downloads": 23
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa"
       },
       "windows": {
-        "version": "9.2.2",
-        "tag": "win-v9.2.2",
-        "notes": "Duotone for Windows 9.2.2\n\nNew\n- Your messages show up the moment you send them. If one doesn't go through, you can try again.\n\nImproved\n- Metal buttons are sharp on every screen.\n- Moving the mouse to the \"Add to playlist\" panel no longer closes it.\n- Signing out works even when the server is down, and only signs out this PC.\n\nFixed\n- The pause button sat higher than the play button.\n- \"Add songs\" could empty a playlist if you clicked \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.1...win-v9.2.2",
-        "publishedAt": "2026-12-23T14:11:56Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.2",
+        "version": "9.2.3",
+        "tag": "win-v9.2.3",
+        "notes": "Duotone for Windows 9.2.3\n\nNew\n- Clean versions already in your playlists and Liked Songs are swapped for the explicit ones, in the same place, with \"Undo\". This is off if you don't allow explicit content.\n\nImproved\n- The silk behind the app moves slowly and smoothly, and no longer jumps with the beat.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.2...win-v9.2.3",
+        "publishedAt": "2026-12-23T23:22:21Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.3",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8838322,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.2/Duotone-Setup.exe",
-          "downloads": 13
+          "size": 8844553,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.3/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.2/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.3/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
