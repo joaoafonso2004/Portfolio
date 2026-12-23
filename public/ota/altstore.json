@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.2.2",
+          "date": "2026-12-23T14:46:51Z",
+          "localizedDescription": "Duotone for iPhone 9.2.2\n\nNew\n- The silk from your profile now moves on artist pages, playlists, Home and the mini player.\n- \"New\" on Home has many more songs to discover.\n- Send buttons in chats are now metal, and your messages show up the moment you tap. If one doesn't go through, you can try again.\n\nImproved\n- In the car you see the real album and every artist.\n- The library opens without internet, and errors say what went wrong, with \"Try again\".\n- Better with VoiceOver, larger text and French.\n- \"Clear cache\" asks before removing anything.\n\nFixed\n- Music could pause at the end of every song on a HomePod or AirPlay speaker.\n- \"Add songs\" could empty a playlist if you tapped \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.1...ios-v9.2.2",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa",
+          "size": 29397238,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.2.1",
           "date": "2026-12-22T17:57:37Z",
           "localizedDescription": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.8.0/Duotone.ipa",
           "size": 21940874,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.7.0",
-          "date": "2026-12-19T04:07:58Z",
-          "localizedDescription": "Search inside a podcast, and the right artist when two share a name.\n\nDuotone for iPhone 8.7.0\n\nNew\n- Search episodes on a podcast's page.\n\nImproved\n- An artist link opens the artist of that song, even when another artist has the same name.\n\nFixed\n- The −15 and +30 buttons have their numbers centred in the arrow.\n- Numbers that count up (time listened, songs in a playlist) line up with the rest of the text when the text size is larger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.6.1...ios-v8.7.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.7.0/Duotone.ipa",
-          "size": 21936456,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.2.1",
-      "versionDate": "2026-12-22T17:57:37Z",
-      "versionDescription": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
-      "size": 29339297
+      "version": "9.2.2",
+      "versionDate": "2026-12-23T14:46:51Z",
+      "versionDescription": "Duotone for iPhone 9.2.2\n\nNew\n- The silk from your profile now moves on artist pages, playlists, Home and the mini player.\n- \"New\" on Home has many more songs to discover.\n- Send buttons in chats are now metal, and your messages show up the moment you tap. If one doesn't go through, you can try again.\n\nImproved\n- In the car you see the real album and every artist.\n- The library opens without internet, and errors say what went wrong, with \"Try again\".\n- Better with VoiceOver, larger text and French.\n- \"Clear cache\" asks before removing anything.\n\nFixed\n- Music could pause at the end of every song on a HomePod or AirPlay speaker.\n- \"Add songs\" could empty a playlist if you tapped \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.1...ios-v9.2.2",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa",
+      "size": 29397238
     }
   ],
   "news": []
