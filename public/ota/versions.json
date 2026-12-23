@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:57:17.279Z",
+  "generatedAt": "2026-12-23T14:13:34.433Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,40 +13,26 @@
           "name": "Duotone.ipa",
           "size": 29339297,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
-          "downloads": 58
+          "downloads": 60
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa"
       },
       "windows": {
-        "version": "9.2.1",
-        "tag": "win-v9.2.1",
-        "notes": "Duotone for Windows 9.2.1\n\nNew\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Much lighter while you play: when a game or another window covers Duotone, it stops drawing. Your music keeps going.\n\nFixed\n- The top of Home could slide under \"Made for you today\" while scrolling.\n- Some new releases showed an empty square instead of the cover.\n- An artist could show a song's cover instead of their photo.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.0...win-v9.2.1",
-        "publishedAt": "2026-12-22T17:58:24Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.1",
+        "version": "9.2.2",
+        "tag": "win-v9.2.2",
+        "notes": "Duotone for Windows 9.2.2\n\nNew\n- Your messages show up the moment you send them. If one doesn't go through, you can try again.\n\nImproved\n- Metal buttons are sharp on every screen.\n- Moving the mouse to the \"Add to playlist\" panel no longer closes it.\n- Signing out works even when the server is down, and only signs out this PC.\n\nFixed\n- The pause button sat higher than the play button.\n- \"Add songs\" could empty a playlist if you clicked \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.1...win-v9.2.2",
+        "publishedAt": "2026-12-23T14:11:56Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8825521,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.1/Duotone-Setup.exe",
-          "downloads": 35
+          "size": 8838322,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.2/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.2/Duotone-Setup.exe"
       },
-      "windowsPreview": {
-        "version": "0.2.0",
-        "tag": "win-preview-v0.2.0",
-        "notes": "Duotone Preview 0.2.0\n\nNew\n- Social redesigned: conversations without a frame, the friend you're listening with in a resizable panel on the right, the window takes their cover's colour, and messages, rows and panels animate in and out.\n- The Preview now updates itself (installed copy only).\n\nImproved\n- Panels, dialogs, notices, menus and the selection bar slide in and out instead of popping.\n\nFixed\n- Settings restored from your account after launch (3D cover, two-tone covers, layout, colour) now apply right away.\n- The Preview no longer asks you to install the Duotone update.\n- Friend lists could jump far off screen while reordering.",
-        "publishedAt": "2026-11-22T17:15:32Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-preview-v0.2.0",
-        "prerelease": false,
-        "asset": {
-          "name": "Duotone-Preview-Setup.exe",
-          "size": 7690739,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-preview-v0.2.0/Duotone-Preview-Setup.exe",
-          "downloads": 1
-        },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-preview-v0.2.0/Duotone-Preview-Setup.exe"
-      }
+      "windowsPreview": null
     }
   }
 }
