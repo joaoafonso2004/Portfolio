@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duotone — Open source licenses</title>
+  <meta name="description" content="The open source software and community data Duotone is built with." />
+  <meta name="theme-color" content="#090A0C" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" />
+  <style>
+    :root { --ink: #090A0C; --coal: #141516; --paper: #F2EFE8; --muted: #8B8D91; --accent: #C8A96B; }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; background: var(--ink); color: var(--paper);
+      font: 400 17px/1.65 Satoshi, system-ui, -apple-system, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 20px 96px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    .eyebrow { color: var(--muted); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 12px; }
+    h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.1; font-weight: 700; margin: 0 0 16px; letter-spacing: -.01em; }
+    h2 { font-size: 26px; line-height: 1.2; margin: 56px 0 8px; padding-top: 24px; border-top: 1px solid var(--coal); }
+    h3 { font-size: 18px; margin: 28px 0 6px; }
+    p, ul { margin: 0 0 14px; }
+    ul { padding-left: 20px; }
+    li { margin: 4px 0; }
+    .lead { color: #cfccc5; font-size: 18px; }
+    .muted { color: var(--muted); }
+    nav.toc { display: flex; gap: 16px; flex-wrap: wrap; margin: 24px 0 0; }
+    footer { margin-top: 64px; color: var(--muted); font-size: 14px; }
+  </style>
+  <style>
+    ul.pacotes { list-style: none; padding: 0; font-size: 15px; }
+    ul.pacotes li { margin: 0 0 12px; overflow-wrap: anywhere; }
+    ul.pacotes span, ul.pacotes small { color: var(--muted); }
+    ul.pacotes small { font-size: 13px; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; color: #cfccc5; font: 400 14px/1.6 ui-monospace, Consolas, monospace; }
+    summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 500; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Duotone</p>
+  <h1>Open source licenses</h1>
+  <p class="lead">Duotone is built with software and data other people share. Thank you. This is what is inside the apps, with the notice each license asks for.</p>
+  <nav class="toc"><a href="#data">Data</a><a href="#fonts">Fonts</a><a href="#app">iPhone and Windows</a><a href="#windows">Windows</a><a href="#texts">License texts</a><a href="/duotone/privacy">Privacy &amp; Terms</a></nav>
+
+  <h2 id="data">Data</h2>
+  <ul>
+    <li><strong>SponsorBlock:</strong> where the music starts and ends in a video comes from <a href="https://sponsor.ajay.app/">SponsorBlock</a>, under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</li>
+    <li><strong>AutoEq:</strong> the headphone presets in <em>Recommended</em> come from <a href="https://github.com/jaakkopasanen/AutoEq">AutoEq</a> by Jaakko Pasanen (MIT).</li>
+    <li><strong>LRCLIB, Deezer, TheAudioDB and Apple Podcasts</strong> provide lyrics, artist information, photos and podcast listings.</li>
+    <li><strong>Unsplash:</strong> the starter profile pictures, under the <a href="https://unsplash.com/license">Unsplash License</a>.</li>
+  </ul>
+  <h3>Song recognition</h3>
+  <p>The way <em>What's playing?</em> turns sound into a fingerprint follows <a href="https://github.com/marin-m/SongRec">SongRec</a> by marin-m (GPL-3.0).</p>
+
+  <h2 id="fonts">Fonts</h2>
+  <p>Archivo, Public Sans and JetBrains Mono, under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>.</p>
+
+  <h2 id="app">iPhone and Windows</h2>
+  <ul class="pacotes">
+    <li><strong>@babel/runtime</strong> 7.29.7 <span>MIT</span><br><small>Copyright (c) 2014-present Sebastian McKenzie and other contributors</small></li>
+    <li><strong>@egjs/hammerjs</strong> 2.0.17 <span>MIT</span><br><small>Copyright (c) 2018-present NAVER Corp.<br>Copyright (C) 2011-2017 by Jorik Tangelder (Eight Media)</small></li>
+    <li><strong>@expo/cli</strong> 57.0.21 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>@expo/metro-runtime</strong> 57.0.15 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>@expo/vector-icons</strong> 15.1.1 <span>MIT</span><br><small>Copyright (c) 2015 Joel Arvidsson<br>Copyright (c) 2020 650 Industries</small></li>
+    <li><strong>@legendapp/list</strong> 3.7.1 <span>MIT</span><br><small>Copyright (c) 2022 Moo.do LLC</small></li>
+    <li><strong>@react-native-async-storage/async-storage</strong> 2.2.0 <span>MIT</span><br><small>Copyright (c) 2015-present, Facebook, Inc.</small></li>
+    <li><strong>@react-native-community/netinfo</strong> 12.0.1 <span>MIT</span><br><small>Copyright (c) 2015-present, Facebook, Inc.</small></li>
+    <li><strong>@react-native-masked-view/masked-view</strong> 0.3.2 <span>MIT</span><br><small>Copyright (c) 2015-present, Facebook, Inc.</small></li>
+    <li><strong>@react-native/assets-registry</strong> 0.86.3 <span>MIT</span></li>
+    <li><strong>@react-native/js-polyfills</strong> 0.86.3 <span>MIT</span></li>
+    <li><strong>@react-native/normalize-colors</strong> 0.86.3 <span>MIT</span></li>
+    <li><strong>@react-native/virtualized-lists</strong> 0.86.3 <span>MIT</span></li>
+    <li><strong>@react-navigation/bottom-tabs</strong> 7.24.0 <span>MIT</span><br><small>Copyright (c) 2017 React Navigation Contributors</small></li>
+    <li><strong>@react-navigation/core</strong> 7.25.3 <span>MIT</span><br><small>Copyright (c) 2017 React Navigation Contributors</small></li>
+    <li><strong>@react-navigation/elements</strong> 2.9.49 <span>MIT</span><br><small>Copyright (c) 2017 React Navigation Contributors</small></li>
+    <li><strong>@react-navigation/material-top-tabs</strong> 7.8.5 <span>MIT</span><br><small>Copyright (c) 2017 React Navigation Contributors</small></li>
+    <li><strong>@react-navigation/native</strong> 7.5.5 <span>MIT</span><br><small>Copyright (c) 2017 React Navigation Contributors</small></li>
+    <li><strong>@react-navigation/native-stack</strong> 7.22.0 <span>MIT</span><br><small>Copyright (c) 2017 React Navigation Contributors</small></li>
+    <li><strong>@react-navigation/routers</strong> 7.6.6 <span>MIT</span><br><small>Copyright (c) 2017 React Navigation Contributors</small></li>
+    <li><strong>@supabase/auth-js</strong> 2.110.0 <span>MIT</span><br><small>Copyright (c) 2020 Supabase</small></li>
+    <li><strong>@supabase/functions-js</strong> 2.110.0 <span>MIT</span><br><small>Copyright (c) 2020 Supabase</small></li>
+    <li><strong>@supabase/phoenix</strong> 0.4.4 <span>MIT</span><br><small>Copyright (c) 2014 Chris McCord</small></li>
+    <li><strong>@supabase/postgrest-js</strong> 2.110.0 <span>MIT</span><br><small>Copyright (c) 2020 Supabase</small></li>
+    <li><strong>@supabase/realtime-js</strong> 2.110.0 <span>MIT</span><br><small>Copyright (c) 2020 Supabase</small></li>
+    <li><strong>@supabase/storage-js</strong> 2.110.0 <span>MIT</span><br><small>Copyright (c) 2020 Supabase</small></li>
+    <li><strong>@supabase/supabase-js</strong> 2.110.0 <span>MIT</span><br><small>Copyright (c) 2020 Supabase</small></li>
+    <li><strong>@ungap/structured-clone</strong> 1.3.2 <span>ISC</span><br><small>Copyright (c) 2021, Andrea Giammarchi, @WebReflection</small></li>
+    <li><strong>abort-controller</strong> 3.0.0 <span>MIT</span><br><small>Copyright (c) 2017 Toru Nagashima</small></li>
+    <li><strong>badgin</strong> 1.2.3 <span>MIT</span><br><small>Copyright (c) Julian Hundeloh</small></li>
+    <li><strong>base64-js</strong> 1.5.1 <span>MIT</span><br><small>Copyright (c) 2014 Jameson Little</small></li>
+    <li><strong>buffer</strong> 5.7.1 <span>MIT</span><br><small>Copyright (c) Feross Aboukhadijeh, and other contributors.</small></li>
+    <li><strong>color</strong> 4.2.3 <span>MIT</span><br><small>Copyright (c) 2012 Heather Arthur</small></li>
+    <li><strong>color-convert</strong> 2.0.1 <span>MIT</span><br><small>Copyright (c) 2011-2016 Heather Arthur &lt;fayearthur@gmail.com&gt;</small></li>
+    <li><strong>color-name</strong> 1.1.4 <span>MIT</span><br><small>Copyright (c) 2015 Dmitry Ivanov</small></li>
+    <li><strong>color-string</strong> 1.9.1 <span>MIT</span><br><small>Copyright (c) 2011 Heather Arthur &lt;fayearthur@gmail.com&gt;</small></li>
+    <li><strong>css-in-js-utils</strong> 3.1.0 <span>MIT</span><br><small>Copyright (c) 2017 Robin Frischmann</small></li>
+    <li><strong>escape-string-regexp</strong> 4.0.0 <span>MIT</span><br><small>Copyright (c) Sindre Sorhus &lt;sindresorhus@gmail.com&gt; (https://sindresorhus.com)</small></li>
+    <li><strong>event-target-shim</strong> 5.0.1 <span>MIT</span><br><small>Copyright (c) 2015 Toru Nagashima</small></li>
+    <li><strong>expo</strong> 57.0.19 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-application</strong> 57.0.2 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-asset</strong> 57.0.16 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-auth-session</strong> 57.0.11 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-background-task</strong> 57.0.15 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-battery</strong> 57.0.2 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-blur</strong> 57.0.2 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-brightness</strong> 57.0.1 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-build-properties</strong> 57.0.16 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-clipboard</strong> 57.0.1 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-constants</strong> 57.0.17 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-crypto</strong> 57.0.2 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-dev-client</strong> 57.0.18 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-file-system</strong> 57.0.6 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-font</strong> 57.0.3 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-glass-effect</strong> 57.0.5 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-haptics</strong> 57.0.2 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-image</strong> 57.0.4 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-image-manipulator</strong> 57.0.15 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-image-picker</strong> 57.0.15 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-keep-awake</strong> 57.0.1 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-linear-gradient</strong> 57.0.1 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-linking</strong> 57.0.9 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-modules-core</strong> 57.0.15 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-notifications</strong> 57.0.16 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-secure-store</strong> 57.0.3 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-status-bar</strong> 57.0.1 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-task-manager</strong> 57.0.15 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-video</strong> 57.0.3 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>expo-web-browser</strong> 57.0.2 <span>MIT</span><br><small>Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)</small></li>
+    <li><strong>fast-deep-equal</strong> 3.1.3 <span>MIT</span><br><small>Copyright (c) 2017 Evgeny Poberezkin</small></li>
+    <li><strong>fbjs</strong> 3.0.5 <span>MIT</span><br><small>Copyright (c) 2013-present, Facebook, Inc.</small></li>
+    <li><strong>flow-enums-runtime</strong> 0.0.6 <span>MIT</span><br><small>Copyright (c) Facebook, Inc. and its affiliates.</small></li>
+    <li><strong>fontfaceobserver</strong> 2.3.0 <span>BSD-2-Clause</span><br><small>Copyright (c) 2014 - Bram Stein</small></li>
+    <li><strong>hoist-non-react-statics</strong> 3.3.2 <span>BSD-3-Clause</span><br><small>Copyright (c) 2015, Yahoo! Inc. All rights reserved.</small></li>
+    <li><strong>hyphenate-style-name</strong> 1.1.0 <span>BSD-3-Clause</span><br><small>Copyright (c) 2015, Espen Hovlandsdal</small></li>
+    <li><strong>iceberg-js</strong> 0.8.1 <span>MIT</span><br><small>Copyright (c) 2025 Supabase</small></li>
+    <li><strong>ieee754</strong> 1.2.1 <span>BSD-3-Clause</span><br><small>Copyright 2008 Fair Oaks Labs, Inc.</small></li>
+    <li><strong>inline-style-prefixer</strong> 7.0.1 <span>MIT</span><br><small>Copyright (c) 2015 Robin Frischmann</small></li>
+    <li><strong>invariant</strong> 2.2.4 <span>MIT</span><br><small>Copyright (c) 2013-present, Facebook, Inc.</small></li>
+    <li><strong>is-arrayish</strong> 0.3.4 <span>MIT</span><br><small>Copyright (c) 2015 JD Ballard</small></li>
+    <li><strong>is-plain-obj</strong> 2.1.0 <span>MIT</span><br><small>Copyright (c) Sindre Sorhus &lt;sindresorhus@gmail.com&gt; (sindresorhus.com)</small></li>
+    <li><strong>memoize-one</strong> 5.2.1 <span>MIT</span><br><small>Copyright (c) 2019 Alexander Reardon</small></li>
+    <li><strong>merge-options</strong> 3.0.4 <span>MIT</span><br><small>Copyright (c) Michael Mayer &lt;michael@schnittstabil.de&gt;</small></li>
+    <li><strong>metro-runtime</strong> 0.84.5 <span>MIT</span></li>
+    <li><strong>nanoid</strong> 3.3.20 <span>MIT</span><br><small>Copyright 2017 Andrey Sitnik &lt;andrey@sitnik.ru&gt;</small></li>
+    <li><strong>nullthrows</strong> 1.1.1 <span>MIT</span><br><small>Copyright (c) 2016 Andres Suarez</small></li>
+    <li><strong>postcss-value-parser</strong> 4.2.0 <span>MIT</span><br><small>Copyright (c) Bogdan Chadkin &lt;trysound@yandex.ru&gt;</small></li>
+    <li><strong>promise</strong> 8.3.0 <span>MIT</span><br><small>Copyright (c) 2014 Forbes Lindesay</small></li>
+    <li><strong>punycode</strong> 2.3.1 <span>MIT</span><br><small>Copyright (c) Mathias Bynens</small></li>
+    <li><strong>qrcode-generator</strong> 2.0.4 <span>MIT</span><br><small>Copyright (c) Kazuhiko Arase</small></li>
+    <li><strong>react</strong> 19.2.3 <span>MIT</span><br><small>Copyright (c) Meta Platforms, Inc. and affiliates.</small></li>
+    <li><strong>react-dom</strong> 19.2.3 <span>MIT</span><br><small>Copyright (c) Meta Platforms, Inc. and affiliates.</small></li>
+    <li><strong>react-freeze</strong> 1.0.4 <span>MIT</span><br><small>Copyright (c) 2021 Software Mansion</small></li>
+    <li><strong>react-is</strong> 16.13.1 <span>MIT</span><br><small>Copyright (c) Facebook, Inc. and its affiliates.</small></li>
+    <li><strong>react-native</strong> 0.86.3 <span>MIT</span><br><small>Copyright (c) Meta Platforms, Inc. and affiliates.</small></li>
+    <li><strong>react-native-gesture-handler</strong> 2.32.0 <span>MIT</span><br><small>Copyright (c) 2016 Software Mansion &lt;swmansion.com&gt;</small></li>
+    <li><strong>react-native-is-edge-to-edge</strong> 1.3.1 <span>MIT</span><br><small>Copyright (c) 2024 Mathieu Acthernoene</small></li>
+    <li><strong>react-native-keyboard-controller</strong> 1.21.9 <span>MIT</span><br><small>Copyright (c) 2021 Kiryl Ziusko</small></li>
+    <li><strong>react-native-mmkv</strong> 4.3.2 <span>MIT</span><br><small>Copyright (c) Marc Rousavy</small></li>
+    <li><strong>react-native-nitro-modules</strong> 0.37.1 <span>MIT</span><br><small>Copyright (c) Marc Rousavy</small></li>
+    <li><strong>react-native-pager-view</strong> 8.0.2 <span>MIT</span><br><small>Copyright (c) 2021 Callstack</small></li>
+    <li><strong>react-native-reanimated</strong> 4.5.1 <span>MIT</span><br><small>Copyright (c) 2016 Software Mansion &lt;swmansion.com&gt;</small></li>
+    <li><strong>react-native-safe-area-context</strong> 5.7.0 <span>MIT</span><br><small>Copyright (c) 2019 Th3rd Wave</small></li>
+    <li><strong>react-native-screens</strong> 4.26.2 <span>MIT</span><br><small>Copyright (c) 2018 Software Mansion &lt;swmansion.com&gt;</small></li>
+    <li><strong>react-native-tab-view</strong> 4.3.6 <span>MIT</span><br><small>Copyright (c) 2017 React Native Community</small></li>
+    <li><strong>react-native-url-polyfill</strong> 2.0.0 <span>MIT</span><br><small>Copyright (c) 2019 Nicolas Charpentier</small></li>
+    <li><strong>react-native-web</strong> 0.21.2 <span>MIT</span><br><small>Copyright (c) Nicolas Gallagher.<br>Copyright (c) Meta Platforms, Inc. and affiliates.</small></li>
+    <li><strong>react-native-webview</strong> 13.16.1 <span>MIT</span><br><small>Copyright (c) 2015-present, Facebook, Inc.</small></li>
+    <li><strong>react-native-worklets</strong> 0.10.1 <span>MIT</span><br><small>Copyright (c) 2024 nobody</small></li>
+    <li><strong>regenerator-runtime</strong> 0.13.11 <span>MIT</span><br><small>Copyright (c) 2014-present, Facebook, Inc.</small></li>
+    <li><strong>scheduler</strong> 0.27.0 <span>MIT</span><br><small>Copyright (c) Meta Platforms, Inc. and affiliates.</small></li>
+    <li><strong>semver</strong> 7.8.5 <span>ISC</span><br><small>Copyright (c) Isaac Z. Schlueter and Contributors</small></li>
+    <li><strong>simple-swizzle</strong> 0.2.4 <span>MIT</span><br><small>Copyright (c) 2015 Josh Junon</small></li>
+    <li><strong>stacktrace-parser</strong> 0.1.11 <span>MIT</span><br><small>Copyright (c) 2014-2019 Georg Tavonius</small></li>
+    <li><strong>styleq</strong> 0.1.3 <span>MIT</span><br><small>Copyright (c) Nicolas Gallagher</small></li>
+    <li><strong>tslib</strong> 2.8.1 <span>0BSD</span><br><small>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>use-latest-callback</strong> 0.2.6 <span>MIT</span><br><small>Copyright (c) 2023 Satyajit Sahoo</small></li>
+    <li><strong>use-sync-external-store</strong> 1.6.0 <span>MIT</span><br><small>Copyright (c) Meta Platforms, Inc. and affiliates.</small></li>
+    <li><strong>warn-once</strong> 0.1.1 <span>MIT</span><br><small>Copyright (c) 2022 Satyajit Sahoo</small></li>
+    <li><strong>webidl-conversions</strong> 5.0.0 <span>BSD-2-Clause</span><br><small>Copyright (c) 2014, Domenic Denicola</small></li>
+    <li><strong>whatwg-fetch</strong> 3.6.20 <span>MIT</span><br><small>Copyright (c) 2014-2023 GitHub, Inc.</small></li>
+    <li><strong>whatwg-url-minimum</strong> 0.1.2 <span>MIT</span><br><small>Copyright (c) Phil Pluckthun,<br>Copyright (c) 650 Industries, Inc. (aka Expo),<br>Copyright (c) Sebastian Mayr</small></li>
+    <li><strong>whatwg-url-without-unicode</strong> 8.0.0-3 <span>MIT</span><br><small>Copyright (c) 2015–2016 Sebastian Mayr</small></li>
+    <li><strong>zustand</strong> 5.0.14 <span>MIT</span><br><small>Copyright (c) 2019 Paul Henschel</small></li>
+  </ul>
+
+  <h2 id="windows">Windows</h2>
+  <ul class="pacotes">
+    <li><strong>adler2</strong> 2.0.1 <span>0BSD OR MIT OR Apache-2.0</span><br><small>Copyright (C) Jonas Schievink &lt;jonasschievink@gmail.com&gt;<br>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>aho-corasick</strong> 1.1.5 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>alloc-no-stdlib</strong> 3.0.0 <span>BSD-3-Clause</span><br><small>Copyright (c) 2016 Dropbox, Inc.</small></li>
+    <li><strong>alloc-stdlib</strong> 0.3.0 <span>BSD-3-Clause</span><br><small>Copyright (c) Daniel Reiter Horn</small></li>
+    <li><strong>anyhow</strong> 1.0.104 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>ascii</strong> 1.1.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 Thomas Bahn and contributors<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>async-compression</strong> 0.4.52 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 the rustasync developers</small></li>
+    <li><strong>atomic-waker</strong> 1.1.2 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>base64</strong> 0.22.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015 Alice Maz</small></li>
+    <li><strong>bit-set</strong> 0.8.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2023 The Rust Project Developers</small></li>
+    <li><strong>bit-vec</strong> 0.8.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2023 The Rust Project Developers</small></li>
+    <li><strong>bitflags</strong> 2.13.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>block-buffer</strong> 0.10.4 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018-2019 The RustCrypto Project Developers</small></li>
+    <li><strong>brotli</strong> 9.1.3 <span>BSD-3-Clause AND MIT</span><br><small>Copyright (c) 2016 Dropbox, Inc.<br>Copyright (c) 2009, 2010, 2013-2016 by the Brotli Authors.</small></li>
+    <li><strong>brotli-decompressor</strong> 6.3.2 <span>BSD-3-Clause/MIT</span><br><small>Copyright (c) 2016 Dropbox, Inc.</small></li>
+    <li><strong>bs58</strong> 0.5.1 <span>MIT/Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 The roaring-rs developers.</small></li>
+    <li><strong>byteorder</strong> 1.5.0 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>bytes</strong> 1.12.2 <span>MIT</span><br><small>Copyright (c) 2018 Carl Lerche</small></li>
+    <li><strong>camino</strong> 1.2.6 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>cargo_metadata</strong> 0.19.2 <span>MIT</span><br><small>Copyright (c) Oliver Schneider</small></li>
+    <li><strong>cargo-platform</strong> 0.1.9 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>cfb</strong> 0.14.0 <span>MIT</span><br><small>Copyright (c) 2017 Matthew D. Steele</small></li>
+    <li><strong>cfg-if</strong> 1.0.5 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 Alex Crichton</small></li>
+    <li><strong>chacha20</strong> 0.10.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2019-2026 The RustCrypto Project Developers</small></li>
+    <li><strong>chrono</strong> 0.4.45 <span>MIT OR Apache-2.0</span><br><small>Copyright (c) 2014, Kang Seonghoon.<br>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>chunked_transfer</strong> 1.5.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015 The tiny-http Contributors<br>Copyright (c) 2015 The rust-chunked-transfer Contributors</small></li>
+    <li><strong>compression-codecs</strong> 0.4.48 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 the rustasync developers</small></li>
+    <li><strong>compression-core</strong> 0.4.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 the rustasync developers</small></li>
+    <li><strong>const-oid</strong> 0.10.3 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2020-2026 The RustCrypto Project Developers</small></li>
+    <li><strong>cookie</strong> 0.18.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2017 Sergio Benitez<br>Copyright 2014 Alex Chricton<br>Copyright (c) 2017 Sergio Benitez</small></li>
+    <li><strong>core_detect</strong> 1.0.0 <span>MIT/Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017-2020 The Rust Project Developers</small></li>
+    <li><strong>cpufeatures</strong> 0.2.17 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2020-2025 The RustCrypto Project Developers</small></li>
+    <li><strong>crc32fast</strong> 1.5.5 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 Sam Rijs, Alex Crichton and contributors</small></li>
+    <li><strong>crossbeam-channel</strong> 0.5.17 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2019 The Crossbeam Project Developers<br>Copyright (c) 2009 The Go Authors. All rights reserved.</small></li>
+    <li><strong>crossbeam-utils</strong> 0.8.23 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2019 The Crossbeam Project Developers</small></li>
+    <li><strong>crypto-common</strong> 0.1.7 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2021 RustCrypto Developers</small></li>
+    <li><strong>cssparser</strong> 0.37.0 <span>MPL-2.0</span><br><small>(c) under Patent Claims infringed by Covered Software in the absence of</small></li>
+    <li><strong>cssparser-macros</strong> 0.7.1 <span>MPL-2.0</span><br><small>(c) under Patent Claims infringed by Covered Software in the absence of</small></li>
+    <li><strong>ctor</strong> 1.0.14 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>darling</strong> 0.24.1 <span>MIT</span><br><small>Copyright (c) 2017 Ted Driggs</small></li>
+    <li><strong>darling_core</strong> 0.24.1 <span>MIT</span><br><small>Copyright (c) 2017 Ted Driggs</small></li>
+    <li><strong>darling_macro</strong> 0.24.1 <span>MIT</span><br><small>Copyright (c) 2017 Ted Driggs</small></li>
+    <li><strong>deranged</strong> 0.5.9 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2024 Jacob Pratt et al.<br>Copyright (c) 2024 Jacob Pratt et al.</small></li>
+    <li><strong>derive_more</strong> 2.1.1 <span>MIT</span><br><small>Copyright (c) 2016 Jelte Fennema</small></li>
+    <li><strong>derive_more-impl</strong> 2.1.1 <span>MIT</span><br><small>Copyright (c) 2016 Jelte Fennema</small></li>
+    <li><strong>digest</strong> 0.10.7 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 Artyom Pavlov</small></li>
+    <li><strong>dirs</strong> 7.0.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018-2019 dirs-rs contributors</small></li>
+    <li><strong>dirs-sys</strong> 0.5.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018-2019 dirs-rs contributors</small></li>
+    <li><strong>displaydoc</strong> 0.2.7 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>dom_query</strong> 0.28.0 <span>MIT</span><br><small>Copyright (c) 2023 Mykola Humanov</small></li>
+    <li><strong>dpi</strong> 0.1.2 <span>Apache-2.0 AND MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 Jorge Aparicio<br>Copyright © 2005-2020 Rich Felker, et al.<br>Copyright © 1993,2004 Sun Microsystems or</small></li>
+    <li><strong>dtoa</strong> 1.0.11 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>dtoa-short</strong> 0.3.5 <span>MPL-2.0</span><br><small>(c) under Patent Claims infringed by Covered Software in the absence of</small></li>
+    <li><strong>dunce</strong> 1.0.5 <span>CC0-1.0 OR MIT-0 OR Apache-2.0</span><br><small>Copyright (c) Kornel</small></li>
+    <li><strong>dyn-clone</strong> 1.0.20 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>encoding_rs</strong> 0.8.44 <span>(Apache-2.0 OR MIT) AND BSD-3-Clause</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright © WHATWG (Apple, Google, Mozilla, Microsoft).</small></li>
+    <li><strong>equivalent</strong> 1.0.3 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016--2023</small></li>
+    <li><strong>erased-serde</strong> 0.4.11 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>fastrand</strong> 2.5.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>fdeflate</strong> 0.3.7 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>flate2</strong> 1.1.11 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014-2026 Alex Crichton</small></li>
+    <li><strong>fnv</strong> 1.0.7 <span>Apache-2.0 / MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 Contributors</small></li>
+    <li><strong>foldhash</strong> 0.2.0 <span>Zlib</span><br><small>Copyright (c) 2024 Orson Peters</small></li>
+    <li><strong>form_urlencoded</strong> 1.2.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2013-2016 The rust-url developers</small></li>
+    <li><strong>futures-channel</strong> 0.3.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>futures-core</strong> 0.3.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>futures-io</strong> 0.3.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>futures-macro</strong> 0.3.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>futures-sink</strong> 0.3.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>futures-task</strong> 0.3.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>futures-util</strong> 0.3.34 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Alex Crichton<br>Copyright (c) 2017 The Tokio Authors</small></li>
+    <li><strong>generic-array</strong> 0.14.7 <span>MIT</span><br><small>Copyright (c) 2015 Bartłomiej Kamiński</small></li>
+    <li><strong>getrandom</strong> 0.2.17 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018-2024 The rust-random Project Developers<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>glob</strong> 0.3.4 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>global-hotkey</strong> 0.8.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2022-2022 Tauri Programme within The Commons Conservancy</small></li>
+    <li><strong>h2</strong> 0.4.20 <span>MIT</span><br><small>Copyright (c) 2017 h2 authors</small></li>
+    <li><strong>hashbrown</strong> 0.12.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Amanieu d'Antras</small></li>
+    <li><strong>heck</strong> 0.5.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015 The Rust Project Developers</small></li>
+    <li><strong>hex</strong> 0.4.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2013-2014 The Rust Project Developers.<br>Copyright (c) 2015-2020 The rust-hex Developers</small></li>
+    <li><strong>html5ever</strong> 0.39.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The html5ever Project Developers</small></li>
+    <li><strong>http</strong> 1.5.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2017 http-rs authors<br>Copyright (c) 2017 http-rs authors</small></li>
+    <li><strong>http-body</strong> 1.1.0 <span>MIT</span><br><small>Copyright (c) 2019-2026 Sean McArthur &amp; Hyper Contributors</small></li>
+    <li><strong>http-body-util</strong> 0.1.5 <span>MIT</span><br><small>Copyright (c) 2019-2026 Sean McArthur &amp; Hyper Contributors</small></li>
+    <li><strong>httparse</strong> 1.10.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015-2025 Sean McArthur</small></li>
+    <li><strong>httpdate</strong> 1.0.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Pyfisch</small></li>
+    <li><strong>hybrid-array</strong> 0.4.15 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2022-2026 The RustCrypto Project Developers</small></li>
+    <li><strong>hyper</strong> 1.12.0 <span>MIT</span><br><small>Copyright (c) 2014-2026 Sean McArthur</small></li>
+    <li><strong>hyper-rustls</strong> 0.27.10 <span>Apache-2.0 OR ISC OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016, Joseph Birr-Pixton &lt;jpixton@gmail.com&gt;<br>Copyright (c) 2016 Joseph Birr-Pixton &lt;jpixton@gmail.com&gt;</small></li>
+    <li><strong>hyper-util</strong> 0.1.21 <span>MIT</span><br><small>Copyright (c) 2023-2025 Sean McArthur</small></li>
+    <li><strong>ico</strong> 0.6.0 <span>MIT</span><br><small>Copyright (c) 2018 Matthew D. Steele</small></li>
+    <li><strong>icu_collections</strong> 2.4.0 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>icu_locale_core</strong> 2.4.0 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>icu_normalizer</strong> 2.4.0 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>icu_normalizer_data</strong> 2.4.0 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>icu_properties</strong> 2.4.0 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>icu_properties_data</strong> 2.4.0 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>icu_provider</strong> 2.4.0 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>ident_case</strong> 1.0.1 <span>MIT/Apache-2.0</span><br><small>Copyright (c) Ted Driggs</small></li>
+    <li><strong>idna</strong> 1.1.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2013-2025 The rust-url developers</small></li>
+    <li><strong>idna_adapter</strong> 1.2.2 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) The rust-url developers</small></li>
+    <li><strong>indexmap</strong> 1.9.3 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016--2017</small></li>
+    <li><strong>infer</strong> 0.22.0 <span>MIT</span><br><small>Copyright (c) 2019 Bojan</small></li>
+    <li><strong>ipnet</strong> 2.12.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2017 Juniper Networks, Inc.</small></li>
+    <li><strong>itoa</strong> 1.0.19 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>jiff</strong> 0.2.46 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>jiff-core</strong> 0.1.8 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>jiff-tzdb</strong> 0.1.10 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>jiff-tzdb-platform</strong> 0.1.3 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>json-patch</strong> 4.2.0 <span>MIT/Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 Ivan Dubrov</small></li>
+    <li><strong>jsonptr</strong> 0.7.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2024 Chance Dinkins<br>Copyright (c) 2022 Chance Dinkins</small></li>
+    <li><strong>keyboard-types</strong> 0.7.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 Pyfisch</small></li>
+    <li><strong>libc</strong> 0.2.191 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) The Rust Project Developers</small></li>
+    <li><strong>litemap</strong> 0.8.3 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>lock_api</strong> 0.4.14 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 The Rust Project Developers</small></li>
+    <li><strong>log</strong> 0.4.35 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>lru-slab</strong> 0.1.3 <span>MIT OR Apache-2.0 OR Zlib</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2024 The lru-slab Developers</small></li>
+    <li><strong>markup5ever</strong> 0.39.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The html5ever Project Developers</small></li>
+    <li><strong>memchr</strong> 2.8.3 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>mime</strong> 0.3.18 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 Sean McArthur</small></li>
+    <li><strong>miniz_oxide</strong> 0.8.9 <span>MIT OR Zlib OR Apache-2.0</span><br><small>Copyright 2013-2014 RAD Game Tools and Valve Software<br>Copyright 2010-2014 Rich Geldreich and Tenacious Software LLC<br>Copyright (c) 2017 Frommi<br>Copyright (c) 2017-2024 oyvindln</small></li>
+    <li><strong>mio</strong> 1.2.5 <span>MIT</span><br><small>Copyright (c) 2014 Carl Lerche and other MIO contributors</small></li>
+    <li><strong>muda</strong> 0.20.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2022-2022 Tauri Programme within The Commons Conservancy</small></li>
+    <li><strong>multiversion_no_op</strong> 1.0.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>new_debug_unreachable</strong> 1.0.6 <span>MIT</span><br><small>Copyright (c) 2015 Jonathan Reem</small></li>
+    <li><strong>num-conv</strong> 0.2.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Jacob Pratt</small></li>
+    <li><strong>num-traits</strong> 0.2.19 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>once_cell</strong> 1.21.4 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>option-ext</strong> 0.2.0 <span>MPL-2.0</span><br><small>(c) under Patent Claims infringed by Covered Software in the absence of</small></li>
+    <li><strong>parking_lot</strong> 0.12.5 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 The Rust Project Developers</small></li>
+    <li><strong>parking_lot_core</strong> 0.9.12 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 The Rust Project Developers</small></li>
+    <li><strong>percent-encoding</strong> 2.3.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2013-2025 The rust-url developers</small></li>
+    <li><strong>phf</strong> 0.13.1 <span>MIT</span><br><small>Copyright (c) 2014-2022 Steven Fackler, Yuki Okushi</small></li>
+    <li><strong>phf_generator</strong> 0.13.1 <span>MIT</span><br><small>Copyright (c) 2014-2022 Steven Fackler, Yuki Okushi</small></li>
+    <li><strong>phf_macros</strong> 0.13.1 <span>MIT</span><br><small>Copyright (c) 2014-2022 Steven Fackler, Yuki Okushi</small></li>
+    <li><strong>phf_shared</strong> 0.13.1 <span>MIT</span><br><small>Copyright (c) 2014-2022 Steven Fackler, Yuki Okushi</small></li>
+    <li><strong>pin-project-lite</strong> 0.2.18 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>plist</strong> 1.10.4 <span>MIT</span><br><small>Copyright (c) 2015 Edward Barnard</small></li>
+    <li><strong>png</strong> 0.18.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015 nwin</small></li>
+    <li><strong>potential_utf</strong> 0.1.6 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>powerfmt</strong> 0.2.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2023 Jacob Pratt et al.<br>Copyright (c) 2023 Jacob Pratt et al.</small></li>
+    <li><strong>precomputed-hash</strong> 0.1.1 <span>MIT</span><br><small>Copyright (c) 2017 Emilio Cobos Álvarez</small></li>
+    <li><strong>proc-macro2</strong> 1.0.107 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>quick-xml</strong> 0.42.0 <span>MIT</span><br><small>Copyright (c) 2016 Johann Tuffe</small></li>
+    <li><strong>quinn</strong> 0.11.12 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 The quinn Developers</small></li>
+    <li><strong>quinn-proto</strong> 0.11.19 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 The quinn Developers</small></li>
+    <li><strong>quinn-udp</strong> 0.5.16 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 The quinn Developers</small></li>
+    <li><strong>quote</strong> 1.0.47 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>rand</strong> 0.10.4 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2018 Developers of the Rand project<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>rand_core</strong> 0.10.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018-2026 The Rand Project Developers</small></li>
+    <li><strong>rand_pcg</strong> 0.10.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014-2017 Melissa O'Neill and PCG Project contributors<br>Copyright 2018 Developers of the Rand project</small></li>
+    <li><strong>raw-window-handle</strong> 0.6.2 <span>MIT OR Apache-2.0 OR Zlib</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2019 Osspial<br>Copyright (c) 2020 Osspial</small></li>
+    <li><strong>ref-cast</strong> 1.0.27 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>ref-cast-impl</strong> 1.0.27 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>regex</strong> 1.13.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>regex-automata</strong> 0.4.19 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>regex-syntax</strong> 0.8.12 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers</small></li>
+    <li><strong>reqwest</strong> 0.12.28 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2016 Sean McArthur<br>Copyright (c) 2016-2025 Sean McArthur</small></li>
+    <li><strong>ring</strong> 0.17.14 <span>Apache-2.0 AND ISC</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2009 The Go Authors. All rights reserved.<br>Copyright 2015 The Chromium Authors. All rights reserved.<br>Copyright 2015-2025 Brian Smith.</small></li>
+    <li><strong>rustc-hash</strong> 2.1.3 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>rustls</strong> 0.23.46 <span>Apache-2.0 OR ISC OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016, Joseph Birr-Pixton &lt;jpixton@gmail.com&gt;<br>Copyright (c) 2016 Joseph Birr-Pixton &lt;jpixton@gmail.com&gt;</small></li>
+    <li><strong>rustls-pki-types</strong> 1.16.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2023 Dirkjan Ochtman<br>Copyright (c) 2023 Dirkjan Ochtman &lt;dirkjan@ochtman.nl&gt;</small></li>
+    <li><strong>rustls-webpki</strong> 0.103.17 <span>ISC</span><br><small>Copyright 2015 Brian Smith.</small></li>
+    <li><strong>ryu</strong> 1.0.23 <span>Apache-2.0 OR BSL-1.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>same-file</strong> 1.0.6 <span>Unlicense/MIT</span><br><small>Copyright (c) 2017 Andrew Gallant</small></li>
+    <li><strong>schemars</strong> 0.8.22 <span>MIT</span><br><small>Copyright (c) 2019 Graham Esau</small></li>
+    <li><strong>schemars_derive</strong> 0.8.22 <span>MIT</span><br><small>Copyright (c) 2019 Graham Esau</small></li>
+    <li><strong>scopeguard</strong> 1.2.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016-2019 Ulrik Sverdrup "bluss" and scopeguard developers</small></li>
+    <li><strong>selectors</strong> 0.38.0 <span>MPL-2.0</span><br><small>Copyright (c) The Servo Project Developers</small></li>
+    <li><strong>semver</strong> 1.0.28 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serde</strong> 1.0.229 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serde_core</strong> 1.0.229 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serde_derive</strong> 1.0.229 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serde_derive_internals</strong> 0.29.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serde_json</strong> 1.0.154 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serde_repr</strong> 0.1.21 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serde_spanned</strong> 1.1.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Individual contributors</small></li>
+    <li><strong>serde_urlencoded</strong> 0.7.1 <span>MIT/Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016 Anthony Ramine</small></li>
+    <li><strong>serde_with</strong> 3.25.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015</small></li>
+    <li><strong>serde_with_macros</strong> 3.25.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015</small></li>
+    <li><strong>serde-untagged</strong> 0.1.9 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>serialize-to-javascript</strong> 0.1.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2021 Chip Reed</small></li>
+    <li><strong>serialize-to-javascript-impl</strong> 0.1.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2021 Chip Reed</small></li>
+    <li><strong>servo_arc</strong> 0.4.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>sha1</strong> 0.10.7 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2006-2009 Graydon Hoare<br>Copyright (c) 2009-2013 Mozilla Foundation<br>Copyright (c) 2016 Artyom Pavlov</small></li>
+    <li><strong>sha2</strong> 0.11.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2016-2026 The RustCrypto Project Developers<br>Copyright (c) 2016 Artyom Pavlov<br>Copyright (c) 2009-2013 Mozilla Foundation</small></li>
+    <li><strong>simd-adler32</strong> 0.3.10 <span>MIT</span><br><small>Copyright (c) [2021] [Marvin Countryman]</small></li>
+    <li><strong>simdutf8</strong> 0.1.5 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>siphasher</strong> 1.0.4 <span>MIT OR Apache-2.0</span><br><small>Copyright 2012-2016 The Rust Project Developers.<br>Copyright 2016-2026 Frank Denis.<br>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>slab</strong> 0.4.12 <span>MIT</span><br><small>Copyright (c) 2019 Carl Lerche</small></li>
+    <li><strong>smallvec</strong> 1.16.6 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018 The Servo Project Developers</small></li>
+    <li><strong>socket2</strong> 0.6.5 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 Alex Crichton</small></li>
+    <li><strong>softbuffer</strong> 0.4.8 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2022 Kirill Chibisov</small></li>
+    <li><strong>stable_deref_trait</strong> 1.2.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 Robert Grosse</small></li>
+    <li><strong>string_cache</strong> 0.9.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2012-2013 Mozilla Foundation</small></li>
+    <li><strong>strsim</strong> 0.11.1 <span>MIT</span><br><small>Copyright (c) 2015 Danny Guo<br>Copyright (c) 2016 Titus Wormer &lt;tituswormer@gmail.com&gt;<br>Copyright (c) 2018 Akash Kurdekar</small></li>
+    <li><strong>subtle</strong> 2.6.1 <span>BSD-3-Clause</span><br><small>Copyright (c) 2016-2017 Isis Agora Lovecruft, Henry de Valence. All rights reserved.<br>Copyright (c) 2016-2024 Isis Agora Lovecruft. All rights reserved.</small></li>
+    <li><strong>syn</strong> 2.0.119 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>sync_wrapper</strong> 1.0.2 <span>Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>synstructure</strong> 0.14.0 <span>MIT</span><br><small>Copyright 2016 Nika Layzell</small></li>
+    <li><strong>tao</strong> 0.37.3 <span>Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>tauri</strong> 2.12.7 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present Tauri Apps Contributors</small></li>
+    <li><strong>tauri-codegen</strong> 2.7.6 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present Tauri Apps Contributors</small></li>
+    <li><strong>tauri-macros</strong> 2.7.6 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present Tauri Apps Contributors</small></li>
+    <li><strong>tauri-plugin-global-shortcut</strong> 2.4.1 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present Tauri Apps Contributors</small></li>
+    <li><strong>tauri-plugin-single-instance</strong> 2.5.5 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present The Tauri Programme in the Commons Conservancy</small></li>
+    <li><strong>tauri-runtime</strong> 2.12.4 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present Tauri Apps Contributors</small></li>
+    <li><strong>tauri-runtime-wry</strong> 2.12.5 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present Tauri Apps Contributors</small></li>
+    <li><strong>tauri-utils</strong> 2.10.4 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2017 - Present Tauri Apps Contributors</small></li>
+    <li><strong>tendril</strong> 0.5.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015 Keegan McAllister</small></li>
+    <li><strong>thiserror</strong> 2.0.21 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>thiserror-impl</strong> 2.0.21 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>time</strong> 0.3.55 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Jacob Pratt et al.</small></li>
+    <li><strong>time-core</strong> 0.1.9 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Jacob Pratt et al.</small></li>
+    <li><strong>time-macros</strong> 0.2.32 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Jacob Pratt et al.</small></li>
+    <li><strong>tiny_http</strong> 0.12.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014-2019 The tiny-http contributors</small></li>
+    <li><strong>tinystr</strong> 0.8.5 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>tinyvec</strong> 1.13.3 <span>Zlib OR Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2019 Daniel "Lokathor" Gee.</small></li>
+    <li><strong>tokio</strong> 1.54.1 <span>MIT</span><br><small>Copyright (c) Tokio Contributors</small></li>
+    <li><strong>tokio-rustls</strong> 0.26.6 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2017 quininer kel<br>Copyright (c) 2017 quininer kel</small></li>
+    <li><strong>tokio-util</strong> 0.7.20 <span>MIT</span><br><small>Copyright (c) Tokio Contributors</small></li>
+    <li><strong>toml</strong> 1.2.2+spec-1.1.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Individual contributors</small></li>
+    <li><strong>toml_datetime</strong> 1.1.3+spec-1.1.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Individual contributors</small></li>
+    <li><strong>toml_parser</strong> 1.1.6+spec-1.1.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Individual contributors</small></li>
+    <li><strong>toml_writer</strong> 1.2.0+spec-1.1.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Individual contributors</small></li>
+    <li><strong>tower</strong> 0.5.3 <span>MIT</span><br><small>Copyright (c) 2019 Tower Contributors</small></li>
+    <li><strong>tower-http</strong> 0.6.11 <span>MIT</span><br><small>Copyright (c) 2019-2021 Tower Contributors</small></li>
+    <li><strong>tower-layer</strong> 0.3.3 <span>MIT</span><br><small>Copyright (c) 2019 Tower Contributors</small></li>
+    <li><strong>tower-service</strong> 0.3.3 <span>MIT</span><br><small>Copyright (c) 2019 Tower Contributors</small></li>
+    <li><strong>tracing</strong> 0.1.44 <span>MIT</span><br><small>Copyright (c) 2019 Tokio Contributors</small></li>
+    <li><strong>tracing-attributes</strong> 0.1.31 <span>MIT</span><br><small>Copyright (c) 2019 Tokio Contributors</small></li>
+    <li><strong>tracing-core</strong> 0.1.36 <span>MIT</span><br><small>Copyright (c) 2019 Tokio Contributors</small></li>
+    <li><strong>tray-icon</strong> 0.25.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2022-2022 Tauri Programme within The Commons Conservancy</small></li>
+    <li><strong>try-lock</strong> 0.2.5 <span>MIT</span><br><small>Copyright (c) 2018-2023 Sean McArthur<br>Copyright (c) 2016 Alex Crichton</small></li>
+    <li><strong>typeid</strong> 1.0.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>typenum</strong> 1.20.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2014 Paho Lurie-Gregg<br>Copyright (c) 2014 Paho Lurie-Gregg</small></li>
+    <li><strong>unicode-ident</strong> 1.0.27 <span>(MIT OR Apache-2.0) AND Unicode-3.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright © 1991-2023 Unicode, Inc.</small></li>
+    <li><strong>unicode-segmentation</strong> 1.13.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2015 The Rust Project Developers</small></li>
+    <li><strong>untrusted</strong> 0.9.0 <span>ISC</span><br><small>Copyright (c) Brian Smith</small></li>
+    <li><strong>url</strong> 2.5.9 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2013-2025 The rust-url developers</small></li>
+    <li><strong>urlpattern</strong> 0.6.0 <span>MIT</span><br><small>Copyright (c) 2021 the Deno authors</small></li>
+    <li><strong>utf_types</strong> 1.0.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>utf8_iter</strong> 1.1.0 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works</small></li>
+    <li><strong>uuid</strong> 1.29.3 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The Rust Project Developers<br>Copyright (c) 2018 Ashley Mannix, Christopher Armstrong, Dylan DPC, Hunar Roop Kahlon</small></li>
+    <li><strong>walkdir</strong> 2.5.1 <span>Unlicense/MIT</span><br><small>Copyright (c) 2015 Andrew Gallant</small></li>
+    <li><strong>want</strong> 0.3.2 <span>MIT</span><br><small>Copyright (c) 2018-2019 Sean McArthur</small></li>
+    <li><strong>web_atoms</strong> 0.2.6 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2014 The html5ever Project Developers</small></li>
+    <li><strong>web-time</strong> 1.1.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright 2023 dAxpeDDa<br>Copyright (c) 2023 dAxpeDDa</small></li>
+    <li><strong>webpki-roots</strong> 1.0.12 <span>CDLA-Permissive-2.0</span></li>
+    <li><strong>webview2-com</strong> 0.39.1 <span>MIT</span></li>
+    <li><strong>webview2-com-macros</strong> 0.8.1 <span>MIT</span></li>
+    <li><strong>webview2-com-sys</strong> 0.39.1 <span>MIT</span></li>
+    <li><strong>winapi-util</strong> 0.1.11 <span>Unlicense OR MIT</span><br><small>Copyright (c) 2017 Andrew Gallant</small></li>
+    <li><strong>window-vibrancy</strong> 0.8.1 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2020-2022 Tauri Programme within The Commons Conservancy</small></li>
+    <li><strong>windows</strong> 0.62.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows_x86_64_msvc</strong> 0.52.6 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-collections</strong> 0.3.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-core</strong> 0.62.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-future</strong> 0.3.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-implement</strong> 0.60.2 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-interface</strong> 0.59.3 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-link</strong> 0.2.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-numerics</strong> 0.3.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-result</strong> 0.4.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-strings</strong> 0.5.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-sys</strong> 0.59.0 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-targets</strong> 0.52.6 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-threading</strong> 0.2.1 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>windows-version</strong> 0.1.7 <span>MIT OR Apache-2.0</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) Microsoft Corporation.</small></li>
+    <li><strong>winnow</strong> 1.0.5 <span>MIT</span></li>
+    <li><strong>writeable</strong> 0.6.4 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>wry</strong> 0.57.3 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2020-2023 Ngo Iok Ui &amp; Tauri Programme within The Commons Conservancy</small></li>
+    <li><strong>yoke</strong> 0.8.4 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>yoke-derive</strong> 0.8.4 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>zerofrom</strong> 0.1.8 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>zerofrom-derive</strong> 0.1.8 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>zeroize</strong> 1.9.2 <span>Apache-2.0 OR MIT</span><br><small>(c) You must retain, in the Source form of any Derivative Works<br>Copyright (c) 2018-2026 The RustCrypto Project Developers</small></li>
+    <li><strong>zerotrie</strong> 0.2.5 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>zerovec</strong> 0.11.9 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>zerovec-derive</strong> 0.11.7 <span>Unicode-3.0</span><br><small>Copyright © 2020-2024 Unicode, Inc.</small></li>
+    <li><strong>zlib-rs</strong> 0.6.8 <span>Zlib</span><br><small>(C) 2024 Trifecta Tech Foundation</small></li>
+    <li><strong>zmij</strong> 1.0.23 <span>MIT</span><br><small>Copyright (c) David Tolnay</small></li>
+  </ul>
+
+  <h2 id="texts">License texts</h2>
+  <details><summary>MIT License</summary><pre>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre></details>
+  <details><summary>ISC License</summary><pre>Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted, provided that the above copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.</pre></details>
+  <details><summary>BSD 2-Clause and 3-Clause Licenses</summary><pre>Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission. (This third condition is not part of the BSD 2-Clause License.)
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre></details>
+  <details><summary>Apache License 2.0</summary><pre>Apache License
+                        Version 2.0, January 2004
+                     https://www.apache.org/licenses/LICENSE-2.0
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. Definitions.
+
+   "License" shall mean the terms and conditions for use, reproduction,
+   and distribution as defined by Sections 1 through 9 of this document.
+
+   "Licensor" shall mean the copyright owner or entity authorized by
+   the copyright owner that is granting the License.
+
+   "Legal Entity" shall mean the union of the acting entity and all
+   other entities that control, are controlled by, or are under common
+   control with that entity. For the purposes of this definition,
+   "control" means (i) the power, direct or indirect, to cause the
+   direction or management of such entity, whether by contract or
+   otherwise, or (ii) ownership of fifty percent (50%) or more of the
+   outstanding shares, or (iii) beneficial ownership of such entity.
+
+   "You" (or "Your") shall mean an individual or Legal Entity
+   exercising permissions granted by this License.
+
+   "Source" form shall mean the preferred form for making modifications,
+   including but not limited to software source code, documentation
+   source, and configuration files.
+
+   "Object" form shall mean any form resulting from mechanical
+   transformation or translation of a Source form, including but
+   not limited to compiled object code, generated documentation,
+   and conversions to other media types.
+
+   "Work" shall mean the work of authorship, whether in Source or
+   Object form, made available under the License, as indicated by a
+   copyright notice that is included in or attached to the work
+   (an example is provided in the Appendix below).
+
+   "Derivative Works" shall mean any work, whether in Source or Object
+   form, that is based on (or derived from) the Work and for which the
+   editorial revisions, annotations, elaborations, or other modifications
+   represent, as a whole, an original work of authorship. For the purposes
+   of this License, Derivative Works shall not include works that remain
+   separable from, or merely link (or bind by name) to the interfaces of,
+   the Work and Derivative Works thereof.
+
+   "Contribution" shall mean any work of authorship, including
+   the original version of the Work and any modifications or additions
+   to that Work or Derivative Works thereof, that is intentionally
+   submitted to Licensor for inclusion in the Work by the copyright owner
+   or by an individual or Legal Entity authorized to submit on behalf of
+   the copyright owner. For the purposes of this definition, "submitted"
+   means any form of electronic, verbal, or written communication sent
+   to the Licensor or its representatives, including but not limited to
+   communication on electronic mailing lists, source code control systems,
+   and issue tracking systems that are managed by, or on behalf of, the
+   Licensor for the purpose of discussing and improving the Work, but
+   excluding communication that is conspicuously marked or otherwise
+   designated in writing by the copyright owner as "Not a Contribution."
+
+   "Contributor" shall mean Licensor and any individual or Legal Entity
+   on behalf of whom a Contribution has been received by Licensor and
+   subsequently incorporated within the Work.
+
+2. Grant of Copyright License. Subject to the terms and conditions of
+   this License, each Contributor hereby grants to You a perpetual,
+   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+   copyright license to reproduce, prepare Derivative Works of,
+   publicly display, publicly perform, sublicense, and distribute the
+   Work and such Derivative Works in Source or Object form.
+
+3. Grant of Patent License. Subject to the terms and conditions of
+   this License, each Contributor hereby grants to You a perpetual,
+   worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+   (except as stated in this section) patent license to make, have made,
+   use, offer to sell, sell, import, and otherwise transfer the Work,
+   where such license applies only to those patent claims licensable
+   by such Contributor that are necessarily infringed by their
+   Contribution(s) alone or by combination of their Contribution(s)
+   with the Work to which such Contribution(s) was submitted. If You
+   institute patent litigation against any entity (including a
+   cross-claim or counterclaim in a lawsuit) alleging that the Work
+   or a Contribution incorporated within the Work constitutes direct
+   or contributory patent infringement, then any patent licenses
+   granted to You under this License for that Work shall terminate
+   as of the date such litigation is filed.
+
+4. Redistribution. You may reproduce and distribute copies of the
+   Work or Derivative Works thereof in any medium, with or without
+   modifications, and in Source or Object form, provided that You
+   meet the following conditions:
+
+   (a) You must give any other recipients of the Work or
+       Derivative Works a copy of this License; and
+
+   (b) You must cause any modified files to carry prominent notices
+       stating that You changed the files; and
+
+   (c) You must retain, in the Source form of any Derivative Works
+       that You distribute, all copyright, patent, trademark, and
+       attribution notices from the Source form of the Work,
+       excluding those notices that do not pertain to any part of
+       the Derivative Works; and
+
+   (d) If the Work includes a "NOTICE" text file as part of its
+       distribution, then any Derivative Works that You distribute must
+       include a readable copy of the attribution notices contained
+       within such NOTICE file, excluding those notices that do not
+       pertain to any part of the Derivative Works, in at least one
+       of the following places: within a NOTICE text file distributed
+       as part of the Derivative Works; within the Source form or
+       documentation, if provided along with the Derivative Works; or,
+       within a display generated by the Derivative Works, if and
+       wherever such third-party notices normally appear. The contents
+       of the NOTICE file are for informational purposes only and
+       do not modify the License. You may add Your own attribution
+       notices within Derivative Works that You distribute, alongside
+       or as an addendum to the NOTICE text from the Work, provided
+       that such additional attribution notices cannot be construed
+       as modifying the License.
+
+   You may add Your own copyright statement to Your modifications and
+   may provide additional or different license terms and conditions
+   for use, reproduction, or distribution of Your modifications, or
+   for any such Derivative Works as a whole, provided Your use,
+   reproduction, and distribution of the Work otherwise complies with
+   the conditions stated in this License.
+
+5. Submission of Contributions. Unless You explicitly state otherwise,
+   any Contribution intentionally submitted for inclusion in the Work
+   by You to the Licensor shall be under the terms and conditions of
+   this License, without any additional terms or conditions.
+   Notwithstanding the above, nothing herein shall supersede or modify
+   the terms of any separate license agreement you may have executed
+   with Licensor regarding such Contributions.
+
+6. Trademarks. This License does not grant permission to use the trade
+   names, trademarks, service marks, or product names of the Licensor,
+   except as required for reasonable and customary use in describing the
+   origin of the Work and reproducing the content of the NOTICE file.
+
+7. Disclaimer of Warranty. Unless required by applicable law or
+   agreed to in writing, Licensor provides the Work (and each
+   Contributor provides its Contributions) on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+   implied, including, without limitation, any warranties or conditions
+   of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+   PARTICULAR PURPOSE. You are solely responsible for determining the
+   appropriateness of using or redistributing the Work and assume any
+   risks associated with Your exercise of permissions under this License.
+
+8. Limitation of Liability. In no event and under no legal theory,
+   whether in tort (including negligence), contract, or otherwise,
+   unless required by applicable law (such as deliberate and grossly
+   negligent acts) or agreed to in writing, shall any Contributor be
+   liable to You for damages, including any direct, indirect, special,
+   incidental, or consequential damages of any character arising as a
+   result of this License or out of the use or inability to use the
+   Work (including but not limited to damages for loss of goodwill,
+   work stoppage, computer failure or malfunction, or any and all
+   other commercial damages or losses), even if such Contributor
+   has been advised of the possibility of such damages.
+
+9. Accepting Warranty or Additional Liability. While redistributing
+   the Work or Derivative Works thereof, You may choose to offer,
+   and charge a fee for, acceptance of support, warranty, indemnity,
+   or other liability obligations and/or rights consistent with this
+   License. However, in accepting such obligations, You may act only
+   on Your own behalf and on Your sole responsibility, not on behalf
+   of any other Contributor, and only if You agree to indemnify,
+   defend, and hold each Contributor harmless for any liability
+   incurred by, or claims asserted against, such Contributor by reason
+   of your accepting any such warranty or additional liability.
+
+END OF TERMS AND CONDITIONS
+
+APPENDIX: How to apply the Apache License to your work.
+
+   To apply the Apache License to your work, attach the following
+   boilerplate notice, with the fields enclosed by brackets "[]"
+   replaced with your own identifying information. (Don't include
+   the brackets!)  The text should be enclosed in the appropriate
+   comment syntax for the file format. We also recommend that a
+   file or class name and description of purpose be included on the
+   same "printed page" as the copyright notice for easier
+   identification within third-party archives.
+
+Copyright [yyyy] [name of copyright owner]
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+	https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.</pre></details>
+  <p class="muted">Other licenses named above: <a href="https://www.mozilla.org/MPL/2.0/">MPL 2.0</a>, <a href="https://blueoakcouncil.org/license/1.0.0">Blue Oak 1.0.0</a>, <a href="https://www.unicode.org/license.txt">Unicode 3.0</a>, <a href="https://opensource.org/license/zlib">zlib</a>, <a href="https://unlicense.org/">Unlicense</a> and <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. The source of each package is on npm or crates.io, under its name.</p>
+
+  <footer><a href="/duotone/privacy">← Privacy &amp; Terms</a></footer>
+</main>
+</body>
+</html>

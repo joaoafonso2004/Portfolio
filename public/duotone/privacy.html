@@ -36,8 +36,8 @@
 <main>
   <p class="eyebrow">Duotone</p>
   <h1>Privacy &amp; Terms</h1>
-  <p class="lead">Duotone is a free music app for iPhone and Windows, made by one person as a personal project. It isn't on the App Store, has no ads and sells nothing. This page explains what it stores, who can see it, and the rules for using it.</p>
-  <p class="muted">Last updated: 15 November 2026</p>
+  <p class="lead">Duotone is a free music app for iPhone and Windows, made by one person as a personal project. It isn't on the App Store, has no ads and sells nothing; donations are optional and unlock nothing. This page explains what it stores, who can see it, and the rules for using it.</p>
+  <p class="muted">Last updated: 23 December 2026</p>
   <nav class="toc"><a href="#privacy">Privacy</a><a href="#delete">Delete your account</a><a href="#rights">Your rights</a><a href="#terms">Terms</a><a href="#contact">Contact</a></nav>
 
   <h2 id="privacy">Privacy</h2>
@@ -49,16 +49,19 @@
   <p>When you have an account, these are kept in Duotone's database (hosted by Supabase):</p>
   <ul>
     <li><strong>Your account:</strong> email, username, display name, profile picture and profile look, and when you joined. Your password is stored only as a secure hash, never in readable form.</li>
-    <li><strong>Your music:</strong> Liked Songs, saved albums, playlists (including shared ones and the ones you import), what you play and when, play counts, settings per song, equaliser presets, preferences, recent searches and feedback on recommendations. This is what follows you from your iPhone to your PC.</li>
+    <li><strong>Your music:</strong> Liked Songs, saved albums, playlists (including shared ones and the ones you import), what you play and when, play counts, settings per song, equaliser presets, preferences, recent searches and feedback on recommendations. If you connect Spotify, also the artists you listen to most there and your recent plays, to recommend music from day one. If you use podcasts, the shows you follow and where you stopped in each episode. This is what follows you from your iPhone to your PC.</li>
     <li><strong>Social:</strong> friends, the messages and songs you send in chats and groups, reactions and read receipts, what you're listening to and when you were last online, and the listening sessions (Jams) you join.</li>
     <li><strong>Your devices:</strong> a random device ID, the device's name and type, and what's playing on it (song, queue, position), so you can continue on another device.</li>
-    <li><strong>Diagnostics:</strong> when the app opens and when something breaks (errors, crashes, a song that won't play), with the app version and platform. Kept for 30 days.</li>
+    <li><strong>Diagnostics:</strong> when the app opens and when something breaks (errors, crashes, a song that won't play), with the app version and platform. On iPhone this includes the crash summaries iOS gives the app. Kept for 30 days.</li>
     <li><strong>Problem reports:</strong> when you use <em>Report a problem</em>, what you write and, if you choose to include it, the playback report (app version, device, what the player did recently, the songs involved and the errors). Kept for 90 days.</li>
     <li><strong>Sign-in protection:</strong> a count of failed sign-in attempts, to slow down password guessing.</li>
   </ul>
   <p><strong>Server logs.</strong> Like any website, Duotone's server records each request it receives, with your IP address, your device type and the time. These logs are used to keep the service running and to stop abuse, and are kept for about a day.</p>
-  <p><strong>Only on your device:</strong> downloaded songs, caches, the copy of your library that lets the app open without internet, and some settings.</p>
-  <p>There are no ads, no advertising or analytics trackers, and your data is never sold.</p>
+  <p><strong>Only on your device:</strong> downloaded songs, caches, the copy of your library that lets the app open without internet, your ListenBrainz token if you connect one, and some settings.</p>
+  <p>There are no ads, no advertising or analytics trackers, and your data is never sold. The apps and this page don't use cookies.</p>
+
+  <h3>The microphone (iPhone)</h3>
+  <p>Duotone only listens when you tap <em>What's playing?</em>, for about 12 seconds, and only after you allow it in iOS. The recording never leaves your iPhone and isn't saved: the app turns it into a fingerprint of the sound and sends only that to Shazam's service, to find the song. Your account and your location aren't sent. You can turn the microphone off at any time in iOS Settings › Duotone.</p>
 
   <h3>Who can see what</h3>
   <ul>
@@ -66,6 +69,7 @@
     <li><strong>People in a Jam</strong> you start or join see what's playing and who's in it, while it lasts.</li>
     <li><strong>Other people</strong> see your name and picture and, unless you hide them in Edit profile › Privacy, how much you've listened, how many songs, your last listen and since when you use Duotone. Never what you listen to.</li>
     <li><strong>Collaborators</strong> on a playlist see that playlist.</li>
+    <li><strong>Your 2026</strong> shows each person their place among an artist's listeners on Duotone. Those are counts: nobody's name or account is shown.</li>
   </ul>
   <p>Turn on <strong>Private listening</strong> and your friends (and Discord, if you use it) don't see what you're playing.</p>
 
@@ -75,17 +79,28 @@
     <li><strong>Supabase:</strong> accounts, the database and live updates.</li>
     <li><strong>YouTube:</strong> the music catalogue, playback, artwork and some lyrics. Music plays from YouTube's servers, so Google receives your IP address and device information, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
     <li><strong>Deezer:</strong> public artist information used to recommend similar music, and the Deezer playlist links you import. Duotone sends artist and song names, never your account.</li>
-    <li><strong>Spotify and Apple Music:</strong> only when you import a playlist link or connect your Spotify account. Spotify sign-in happens on Spotify's own page; Duotone reads your playlists and Liked Songs to import them and never sees your Spotify password.</li>
+    <li><strong>Spotify and Apple Music:</strong> only when you import a playlist link or connect your Spotify account. Spotify sign-in happens on Spotify's own page; Duotone reads your playlists, Liked Songs, most played artists and recent plays, and never sees your Spotify password.</li>
+    <li><strong>Lyra:</strong> only when you import a Lyra playlist link.</li>
     <li><strong>LRCLIB:</strong> lyrics, by song name and artist.</li>
+    <li><strong>SponsorBlock:</strong> where the music starts and ends in a video. Duotone sends only the first 4 characters of a scrambled code, so the service can't tell which song it is. You can turn this off in Settings.</li>
+    <li><strong>TheAudioDB:</strong> artist photos, by artist name.</li>
+    <li><strong>Unsplash:</strong> the starter profile pictures.</li>
+    <li><strong>Shazam</strong> (iPhone): only when you use <em>What's playing?</em>, as explained above.</li>
+    <li><strong>Apple Podcasts:</strong> only when you search for podcasts, with the words you type. Episodes play from each podcast's own server, which receives your IP address.</li>
+    <li><strong>ArtistGrid:</strong> the community lists behind <em>Unreleased songs from your artists</em>. Duotone asks for an artist's list, never with your account.</li>
+    <li><strong>ListenBrainz:</strong> only if you connect it, to send the songs you listen to to your ListenBrainz account. Private listening stops it.</li>
+    <li><strong>Apple</strong> (iPhone): a small test page, to know if there's internet.</li>
     <li><strong>GitHub and this site:</strong> checking for and downloading updates.</li>
-    <li><strong>Discord</strong> (Windows): only if you turn on the Discord option, to show what you're playing on your Discord profile.</li>
-    <li><strong>QR Server:</strong> only when you show a playlist's QR code.</li>
+    <li><strong>Discord</strong> (Windows): only if you turn on the Discord option, to show what you're playing on your Discord profile and let friends join your Jam.</li>
+    <li><strong>Ko-fi:</strong> only if you open <em>Support Duotone</em>. Payments happen on Ko-fi's page, and Duotone never sees your card. João sees what Ko-fi shows to creators, like the name and message you leave.</li>
+    <li><strong>Fontshare:</strong> the font on this web page (not in the apps).</li>
   </ul>
   <p>Some of these companies are outside the European Economic Area (Google and GitHub, for example, are in the United States). Those transfers rely on the EU–US Data Privacy Framework or on the Standard Contractual Clauses those companies offer.</p>
 
   <h3>Why</h3>
   <ul>
     <li><strong>To give you the app you asked for</strong> (performing our agreement with you): your account, your music, syncing between devices, and the social features.</li>
+    <li><strong>Because you chose to</strong> (your consent, which you can take back at any time): the microphone, and connecting Spotify, Discord or ListenBrainz.</li>
     <li><strong>In Duotone's legitimate interest:</strong> keeping the service secure, stopping abuse, and finding and fixing what breaks (diagnostics, problem reports, server logs).</li>
   </ul>
 
@@ -118,7 +133,8 @@
     <li><strong>Be decent.</strong> No spam, harassment or illegal content in chats, profiles or playlists. Accounts that break this can be removed.</li>
     <li><strong>Your account.</strong> Keep your password safe; you're responsible for what's done with your account.</li>
     <li><strong>Removal requests.</strong> If you own rights to something and want it removed, write to the email below and it will be handled promptly.</li>
-    <li><strong>Not affiliated.</strong> Duotone isn't affiliated with or endorsed by YouTube, Google, Spotify, Deezer, Apple or Discord.</li>
+    <li><strong>Not affiliated.</strong> Duotone isn't affiliated with or endorsed by YouTube, Google, Spotify, Deezer, Apple, Shazam or Discord.</li>
+    <li><strong>Open source.</strong> The apps include software and data other people share. See the <a href="/duotone/licenses">open source licenses</a>.</li>
   </ul>
   <p>If these terms change, this page is updated and the date at the top changes.</p>
 

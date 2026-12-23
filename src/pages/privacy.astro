@@ -1,0 +1,54 @@
+---
+/**
+ * A privacidade do site (23/12/2026). A da app Duotone é outra página: `public/duotone/privacy.html`.
+ * O que aqui se diz é o que o código faz: o formulário (`Layout.astro`, Web3Forms), as fontes
+ * por link, a Vercel e a estrela do Duotone (`EstrelaDoProjeto.astro`). Mudar um é mudar isto.
+ */
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Privacy — João Afonso" description="What this website does with your data: very little.">
+  <Navbar />
+  <main class="section-x pb-[var(--section-y)] pt-40 md:pt-52">
+    <div class="privacidade mx-auto max-w-[720px]">
+      <span class="eyebrow">Last updated — 23 December 2026</span>
+      <h1 class="mt-6 font-display text-5xl font-semibold uppercase leading-[1] tracking-[-0.02em] md:text-7xl">Privacy</h1>
+      <p class="mt-8 text-lg leading-relaxed text-paper">
+        This is the website of João Afonso, in Viana do Castelo, Portugal. It has no ads, no analytics and no tracking cookies, so there is no cookie banner to accept.
+      </p>
+
+      <h2>When you write to me</h2>
+      <p>
+        The contact form asks for your name, your email and your message. The company and the budget are optional. It is delivered to my inbox by <a href="https://web3forms.com/privacy" target="_blank" rel="noopener noreferrer">Web3Forms</a>. I use it to reply to you and to prepare the work you asked about, and I delete it when you ask me to. If you write by email or WhatsApp instead, those services handle the message under their own policies.
+      </p>
+
+      <h2>When you visit</h2>
+      <ul>
+        <li><strong>Vercel</strong> hosts the site and, like any server, sees your IP address and browser in order to send you the page.</li>
+        <li><strong>Google Fonts and Fontshare</strong> provide the fonts, and receive your IP address when your browser downloads them.</li>
+        <li><strong>GitHub</strong> serves the app downloads, only when you press download.</li>
+        <li><strong>The star on the Duotone page</strong> only saves something if you press it: a random number, kept in your browser and next to the star, so that you can take it back. To stop abuse, a scrambled version of your connection is kept for one day. Your IP address is never stored.</li>
+      </ul>
+
+      <h2>Your rights</h2>
+      <p>
+        You can ask what I have about you, and ask me to correct it, send you a copy or delete it: <a href="mailto:joaorsafonsoapple@gmail.com">joaorsafonsoapple@gmail.com</a>. You will get an answer within one month. You can also complain to the Portuguese data protection authority, the <a href="https://www.cnpd.pt/" target="_blank" rel="noopener noreferrer">CNPD</a>.
+      </p>
+
+      <h2>The Duotone app</h2>
+      <p>The app has accounts and works differently. It has its own page: <a href="/duotone/privacy" data-astro-reload>Duotone, Privacy &amp; Terms</a>.</p>
+    </div>
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .privacidade h2 { margin-top: 3.5rem; font-size: 1.5rem; line-height: 1.3; font-weight: 600; }
+  .privacidade p:not(:first-of-type), .privacidade li { color: #cfccc5; line-height: 1.7; }
+  .privacidade h2 + p, .privacidade h2 + ul { margin-top: 0.75rem; }
+  .privacidade ul { list-style: disc; padding-left: 1.25rem; }
+  .privacidade li { margin-top: 0.6rem; }
+  .privacidade a { color: #c8a96b; text-decoration: underline; text-underline-offset: 4px; }
+</style>

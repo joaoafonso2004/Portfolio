@@ -162,6 +162,7 @@ const app = APPS.find((a) => a.projectSlug === project.slug);
         <>
           <video
             data-hero-video
+            aria-label={`${project.title}: video preview`}
             src={project.video}
             autoplay
             muted
