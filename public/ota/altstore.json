@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.2.3",
+          "date": "2026-12-23T23:33:10Z",
+          "localizedDescription": "Duotone for iPhone 9.2.3\n\nNew\n- Clean versions already in your playlists and Liked Songs are swapped for the explicit ones, in the same place, with \"Undo\". This is off if you don't allow explicit content.\n\nFixed\n- Home could scroll slowly near the top.\n- AutoMix could cut the sound for a moment between two songs.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.2...ios-v9.2.3",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa",
+          "size": 29415589,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.2.2",
           "date": "2026-12-23T14:46:51Z",
           "localizedDescription": "Duotone for iPhone 9.2.2\n\nNew\n- The silk from your profile now moves on artist pages, playlists, Home and the mini player.\n- \"New\" on Home has many more songs to discover.\n- Send buttons in chats are now metal, and your messages show up the moment you tap. If one doesn't go through, you can try again.\n\nImproved\n- In the car you see the real album and every artist.\n- The library opens without internet, and errors say what went wrong, with \"Try again\".\n- Better with VoiceOver, larger text and French.\n- \"Clear cache\" asks before removing anything.\n\nFixed\n- Music could pause at the end of every song on a HomePod or AirPlay speaker.\n- \"Add songs\" could empty a playlist if you tapped \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.1...ios-v9.2.2",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
           "size": 21944090,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.8.0",
-          "date": "2026-12-19T18:31:07Z",
-          "localizedDescription": "Cleaner tabs in Library and Home, pictures for more artists, and the scroll bar no longer picks a song.\n\nDuotone for iPhone 8.8.0\n\nImproved\n- Library and Home sections are now simple text tabs instead of pills, with a line that slides to the one you pick.\n- Artists without a photo show their official profile picture instead of a song cover.\n- About this song shows a picture for the artist instead of an empty one.\n\nFixed\n- Dragging the scroll bar on the right no longer selects or plays the song under your finger.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.7.0...ios-v8.8.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.8.0/Duotone.ipa",
-          "size": 21940874,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.2.2",
-      "versionDate": "2026-12-23T14:46:51Z",
-      "versionDescription": "Duotone for iPhone 9.2.2\n\nNew\n- The silk from your profile now moves on artist pages, playlists, Home and the mini player.\n- \"New\" on Home has many more songs to discover.\n- Send buttons in chats are now metal, and your messages show up the moment you tap. If one doesn't go through, you can try again.\n\nImproved\n- In the car you see the real album and every artist.\n- The library opens without internet, and errors say what went wrong, with \"Try again\".\n- Better with VoiceOver, larger text and French.\n- \"Clear cache\" asks before removing anything.\n\nFixed\n- Music could pause at the end of every song on a HomePod or AirPlay speaker.\n- \"Add songs\" could empty a playlist if you tapped \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.1...ios-v9.2.2",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa",
-      "size": 29397238
+      "version": "9.2.3",
+      "versionDate": "2026-12-23T23:33:10Z",
+      "versionDescription": "Duotone for iPhone 9.2.3\n\nNew\n- Clean versions already in your playlists and Liked Songs are swapped for the explicit ones, in the same place, with \"Undo\". This is off if you don't allow explicit content.\n\nFixed\n- Home could scroll slowly near the top.\n- AutoMix could cut the sound for a moment between two songs.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.2...ios-v9.2.3",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa",
+      "size": 29415589
     }
   ],
   "news": []

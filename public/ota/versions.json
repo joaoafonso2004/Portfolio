@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-23T23:23:57.477Z",
+  "generatedAt": "2026-12-23T23:34:53.299Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.2.2",
-        "tag": "ios-v9.2.2",
-        "notes": "Duotone for iPhone 9.2.2\n\nNew\n- The silk from your profile now moves on artist pages, playlists, Home and the mini player.\n- \"New\" on Home has many more songs to discover.\n- Send buttons in chats are now metal, and your messages show up the moment you tap. If one doesn't go through, you can try again.\n\nImproved\n- In the car you see the real album and every artist.\n- The library opens without internet, and errors say what went wrong, with \"Try again\".\n- Better with VoiceOver, larger text and French.\n- \"Clear cache\" asks before removing anything.\n\nFixed\n- Music could pause at the end of every song on a HomePod or AirPlay speaker.\n- \"Add songs\" could empty a playlist if you tapped \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.1...ios-v9.2.2",
-        "publishedAt": "2026-12-23T14:46:51Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.2.2",
+        "version": "9.2.3",
+        "tag": "ios-v9.2.3",
+        "notes": "Duotone for iPhone 9.2.3\n\nNew\n- Clean versions already in your playlists and Liked Songs are swapped for the explicit ones, in the same place, with \"Undo\". This is off if you don't allow explicit content.\n\nFixed\n- Home could scroll slowly near the top.\n- AutoMix could cut the sound for a moment between two songs.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.2...ios-v9.2.3",
+        "publishedAt": "2026-12-23T23:33:10Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.2.3",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29397238,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa",
-          "downloads": 23
+          "size": 29415589,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa"
       },
       "windows": {
         "version": "9.2.3",
