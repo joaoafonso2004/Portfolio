@@ -18,9 +18,65 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.2.1",
+          "date": "2026-12-22T17:57:37Z",
+          "localizedDescription": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
+          "size": 29339297,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "9.2.0",
+          "date": "2026-12-22T07:22:55Z",
+          "localizedDescription": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for iPhone 9.2.0\n\nNew\n- Profiles with a background photo are now made of fabric: the photo rolls up as you scroll, ripples when you touch it, and unrolls when you pull down.\n- Buttons are cut from silk, in the colours of the cover or of the profile you're on.\n- New metal play buttons, with three finishes to choose from in Customise.\n\nImproved\n- Now Playing, Search, Home, Discover, Liked Songs, Social and the other pages have a cleaner layout.\n- \"Your 2026\" moved from Home to your profile.\n- The song on a profile can now be paused, and picks up where it stopped.\n- Switches that are on are easier to see.\n- Icons and text sit in the centre of their buttons.\n\nFixed\n- Music could pause by itself a few seconds into a song.\n- The player could open without the 3D cover.\n- The Dynamic Island shows the Duotone symbol.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.1...ios-v9.2.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa",
+          "size": 29241225,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "9.1.1",
+          "date": "2026-12-21T07:39:46Z",
+          "localizedDescription": "Required update: versions before 9.1.0 stop working at the same time as announced with 9.1.0.\n\nDuotone for iPhone 9.1.1\n\nImproved\n- The 3D cover now builds up while the song gets ready, and finishes as the sound starts.\n- On an artist's page, Play, Shuffle and Mix sit together, and Mix shows its name.\n- An artist's page opens with one picture, instead of switching through several.\n\nFixed\n- With \"Keep original pitch\" off, changing the speed changes the pitch again, and switching it takes effect right away.\n\nMinimum version: 9.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.0...ios-v9.1.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.1/Duotone.ipa",
+          "size": 21984486,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "9.1.0",
+          "date": "2026-12-21T06:52:28Z",
+          "localizedDescription": "Required update: versions before 9.1.0 stop working 10 hours after it's out.\n\nDuotone for iPhone 9.1.0\n\nFixed\n- A song you start right before locking your iPhone now plays while it's locked, even when it still has to download.\n- Some songs showed the wrong artist.\n\nMinimum version: 9.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.2...ios-v9.1.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.0/Duotone.ipa",
+          "size": 21982735,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "9.0.2",
+          "date": "2026-12-21T04:48:55Z",
+          "localizedDescription": "Duotone for iPhone 9.0.2\n\nFixed\n- A song you started right before locking your iPhone only began once you opened the app again.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.1...ios-v9.0.2",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa",
+          "size": 21980229,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "9.0.1",
+          "date": "2026-12-21T03:26:37Z",
+          "localizedDescription": "Duotone for iPhone 9.0.1\n\nImproved\n- Songs that aren't downloaded yet start faster: the beginning loads first and the rest downloads in the background, faster than before.\n\nFixed\n- A song could jump to the next one halfway through, without you touching anything.\n- A song could stop on its own with the speed changed or during an AutoMix transition.\n- Some songs took a long time to start.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.0...ios-v9.0.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.1/Duotone.ipa",
+          "size": 21978088,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "9.0.0",
+          "date": "2026-12-20T20:30:48Z",
+          "localizedDescription": "Duotone for iPhone 9.0.0\r\n\r\nNew\r\n- Keep original pitch: in Settings, change the speed without changing the pitch.\r\n- 15-second skips both ways: in episodes, in songs (with the option on) and on the lock screen.\r\n- What your PC is playing opens in a player of its own, with the cover in two tones. The mini player shows a disc with the progress and the artist.\r\n\r\nImproved\r\n- Songs and episodes start sooner: playback begins once the first seconds have loaded.\r\n- Search: the field opens where the title is, and your recent searches sit at the top.\r\n- A more consistent look: one set of text sizes and corners across the app.\r\n- Metal play buttons only on what plays music, with a light tap when you press them.\r\n- The \"Playing on PC\" card tucks into the corner after 4 seconds. Tap the tab to bring it back.\r\n- A friend's profile: Message and Add friend are outlined, Stats shows once, and Recently played shows the song names.\r\n- Songs look the same on your iPhone and your PC: same cover, title and artist.\r\n\r\nFixed\r\n- Text was cut off at the top or bottom in some places.\r\n- The \"Playing on PC\" card was see-through over your chats.\r\n\r\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.9.0...ios-v9.0.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.0/Duotone.ipa",
+          "size": 21969635,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "8.9.0",
           "date": "2026-12-19T20:50:14Z",
-          "localizedDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
+          "localizedDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
           "size": 21944090,
           "minOSVersion": "16.4"
@@ -40,69 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.7.0/Duotone.ipa",
           "size": 21936456,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.6.1",
-          "date": "2026-12-15T12:11:52Z",
-          "localizedDescription": "Smart Shuffle keeps Up next full, and more artists show their own photo.\n\nDuotone for iPhone 8.6.1\n\nImproved\n- More artists show their own photo instead of the cover of one of their songs.\n\nFixed\n- Smart Shuffle: playing a single song no longer leaves Up next saying \"Queue is empty\".\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.6.0...ios-v8.6.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.1/Duotone.ipa",
-          "size": 21925568,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.6.0",
-          "date": "2026-12-15T03:36:59Z",
-          "localizedDescription": "Your 2026 ends with a card made to share, as an image or a video.\n\nDuotone for iPhone 8.6.0\n\nNew\n- Your 2026 ends with a share card: your #1 artist's photo, your top artists and songs, your minutes and your genre. Share it as an image or as an 8-second video.\n\nImproved\n- Artist photos now show the artist you actually listen to, not someone with the same name.\n- Your 2026 shows clean song titles and artist names.\n- Podcasts: hold an episode in Continue listening to go to its podcast or remove it.\n\nFixed\n- Your 2026 top artists: the bars now follow the ranking.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.1...ios-v8.6.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.6.0/Duotone.ipa",
-          "size": 21925816,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.5.1",
-          "date": "2026-12-14T19:17:22Z",
-          "localizedDescription": "Remove a podcast from your library, and no more \"JWT expired\" in Social.\n\nDuotone for iPhone 8.5.1\n\nNew\n- Hold a podcast in your library to open it or remove it, with Undo.\n\nImproved\n- Social and Home load with fewer requests.\n\nFixed\n- \"JWT expired\" in Social when the device's clock is a few minutes behind.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.5.0...ios-v8.5.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.1/Duotone.ipa",
-          "size": 21902370,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.5.0",
-          "date": "2026-12-14T03:04:46Z",
-          "localizedDescription": "Podcasts play on iPhone, with a new page for every show.\n\nDuotone for iPhone 8.5.0\n\nNew\n- A new podcast page: the latest episode up front, and the others with their artwork and where you stopped. Filter by Unplayed or In progress.\n- Search finds podcasts by name or host, right next to artists, once you follow or play one.\n- Send podcast episodes to friends in the chat.\n- The player has Share and Notes for episodes, instead of the heart and Lyrics.\n\nImproved\n- On the Lock Screen, an episode skips back and forward instead of changing track.\n- Times show hours on long episodes.\n\nFixed\n- Podcast episodes got stuck at 0:00.\n- Episodes pick up where you stopped after pausing, switching or playing from the queue.\n- Discover's New tab no longer suggests songs you've already saved.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.4.0...ios-v8.5.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.5.0/Duotone.ipa",
-          "size": 21898761,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.4.0",
-          "date": "2026-12-11T06:32:14Z",
-          "localizedDescription": "See who's listening with you, and a steadier Up next in the car.\n\nDuotone for iPhone 8.4.0\n\nNew\n- See who's listening with you: their faces appear next to Queue in the player. Tap to see who's there and send them a message.\n\nFixed\n- In CarPlay and on the Lock Screen, Up next no longer gets stuck at 0:00 with crossfade or AutoMix, and the countdown ends when the next song starts.\n- Long podcast episodes no longer get stuck at 0:00.\n- Songs from an artist's official channel show the same artist on every device.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.3.0...ios-v8.4.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.4.0/Duotone.ipa",
-          "size": 21879395,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.3.0",
-          "date": "2026-12-10T05:23:38Z",
-          "localizedDescription": "A Home that learns what you like.\n\nDuotone for iPhone 8.3.0\n\nNew\n- Made for you has a Daily mix for each way you listen: artists you play together get a mix of their own.\n- New on Home: Picked for today, More like your artists, Start listening, Albums with songs you like and Artists you might like.\n- Home learns the order of its sections from what you play.\n- Discover has songs you've never heard from the artists you play most.\n\nImproved\n- Radios show the artists' faces, and mixes have a cover with their name.\n- Your styles, genres and artist playlists are together in Your mixes.\n- Your friends' favourites show who loves each song.\n- Discover daily has its own cover, and new releases are marked.\n- Discover follows what you've been playing lately.\n- In Discover, the background colour follows your finger and the song starts as soon as you let go.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.1...ios-v8.3.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.3.0/Duotone.ipa",
-          "size": 21868265,
-          "minOSVersion": "16.4"
-        },
-        {
-          "version": "8.2.1",
-          "date": "2026-12-09T23:31:39Z",
-          "localizedDescription": "Something new every time you open the app, and smoother podcasts.\n\nDuotone for iPhone 8.2.1\n\nImproved\n- New to you and Discover change every time you open the app. Songs you've already seen move to the back, and once you've seen almost all of today's discoveries, new ones come in.\n- Your friends' favourites and Forgotten favourites come in a different order each time.\n- Less empty space between your friends and New to you on Home.\n\nFixed\n- Podcasts with thousands of episodes no longer freeze the app while they load.\n- In Discover, scrolling while a song plays no longer starts the next card's preview over it. Tap a cover to hear its chorus.\n\nMinimum version: 8.0.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.2.0...ios-v8.2.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.2.1/Duotone.ipa",
-          "size": 21830697,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "8.9.0",
-      "versionDate": "2026-12-19T20:50:14Z",
-      "versionDescription": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
-      "size": 21944090
+      "version": "9.2.1",
+      "versionDate": "2026-12-22T17:57:37Z",
+      "versionDescription": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
+      "size": 29339297
     }
   ],
   "news": []

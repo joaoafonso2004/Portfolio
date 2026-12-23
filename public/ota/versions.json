@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-19T22:33:36.550Z",
+  "generatedAt": "2026-12-23T12:57:17.279Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "8.9.0",
-        "tag": "ios-v8.9.0",
-        "notes": "Required update: versions before 8.9.0 stop working 5 hours after it's out.\n\nDuotone for iPhone 8.9.0\n\nImproved\n- When an update is about to become required, the update notice shows a countdown of the time you have left.\n\nMinimum version: 8.9.0 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v8.8.0...ios-v8.9.0",
-        "publishedAt": "2026-12-19T20:50:14Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v8.9.0",
+        "version": "9.2.1",
+        "tag": "ios-v9.2.1",
+        "notes": "Duotone for iPhone 9.2.1\n\nNew\n- Edit your profile right on your profile: the photo, name, bio, song and playlists change where they are.\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Smart Shuffle has a new look, with loose threads in the fabric.\n- Discover shows when a song is loading.\n- Opening the app takes you back to where you were, not to Now Playing.\n\nFixed\n- The cover on the Lock Screen sometimes had black bars.\n- An artist could show a song's cover instead of their photo.\n- A sudden colour change under the name on some profiles.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.0...ios-v9.2.1",
+        "publishedAt": "2026-12-22T17:57:37Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.2.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 21944090,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa",
-          "downloads": 8
+          "size": 29339297,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
+          "downloads": 58
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v8.9.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa"
       },
       "windows": {
-        "version": "8.9.2",
-        "tag": "win-v8.9.2",
-        "notes": "Deleted playlists clear their pin, and artist pages open with one stable image.\n\nDuotone for Windows 8.9.2\n\nFixed\n- Deleted playlists are removed from Pinned, including playlists deleted on another device. A failed connection leaves valid pins in place.\n- The artist page waits for a verified portrait. On a slow connection, it keeps the best image available after 1.5 seconds. Play counts appear once their source is ready.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v8.9.1...win-v8.9.2",
-        "publishedAt": "2026-12-19T22:32:05Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v8.9.2",
+        "version": "9.2.1",
+        "tag": "win-v9.2.1",
+        "notes": "Duotone for Windows 9.2.1\n\nNew\n- \"Your 2026\" shows your top 5 artists with your place among each one's listeners, and has a new ending.\n- Artists without a photo get one from their own videos, and you can choose another on their page.\n\nImproved\n- Much lighter while you play: when a game or another window covers Duotone, it stops drawing. Your music keeps going.\n\nFixed\n- The top of Home could slide under \"Made for you today\" while scrolling.\n- Some new releases showed an empty square instead of the cover.\n- An artist could show a song's cover instead of their photo.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.0...win-v9.2.1",
+        "publishedAt": "2026-12-22T17:58:24Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8807690,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe",
-          "downloads": 0
+          "size": 8825521,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.1/Duotone-Setup.exe",
+          "downloads": 35
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v8.9.2/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.1/Duotone-Setup.exe"
       },
       "windowsPreview": {
         "version": "0.2.0",
