@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:02:29.530Z",
+  "generatedAt": "2026-12-24T16:36:22.865Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 29415589,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa",
-          "downloads": 32
+          "downloads": 38
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa"
       },
       "windows": {
-        "version": "9.2.3",
-        "tag": "win-v9.2.3",
-        "notes": "Duotone for Windows 9.2.3\n\nNew\n- Clean versions already in your playlists and Liked Songs are swapped for the explicit ones, in the same place, with \"Undo\". This is off if you don't allow explicit content.\n\nImproved\n- The silk behind the app moves slowly and smoothly, and no longer jumps with the beat.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.2...win-v9.2.3",
-        "publishedAt": "2026-12-23T23:22:21Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.2.3",
+        "version": "9.3.0",
+        "tag": "win-v9.3.0",
+        "notes": "Duotone for Windows 9.3.0\n\nImproved\n- A Jam nobody joins ends on its own after 30 minutes, and your music keeps playing.\n\nFixed\n- A circle stayed around the heart for a moment after you liked a song.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.2.3...win-v9.3.0",
+        "publishedAt": "2026-12-24T16:34:45Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.3.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8844553,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.3/Duotone-Setup.exe",
-          "downloads": 23
+          "size": 8833205,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.3.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.2.3/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.3.0/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
