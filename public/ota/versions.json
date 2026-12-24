@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-24T16:36:22.865Z",
+  "generatedAt": "2026-12-24T16:42:19.623Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.2.3",
-        "tag": "ios-v9.2.3",
-        "notes": "Duotone for iPhone 9.2.3\n\nNew\n- Clean versions already in your playlists and Liked Songs are swapped for the explicit ones, in the same place, with \"Undo\". This is off if you don't allow explicit content.\n\nFixed\n- Home could scroll slowly near the top.\n- AutoMix could cut the sound for a moment between two songs.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.2...ios-v9.2.3",
-        "publishedAt": "2026-12-23T23:33:10Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.2.3",
+        "version": "9.3.0",
+        "tag": "ios-v9.3.0",
+        "notes": "Duotone for iPhone 9.3.0\n\nNew\n- The song you tap lights up in the list, and its cover flies from there into the player.\n- While a song loads, an edge runs around the 3D cover until the music starts.\n- Discover cards are made of silk, and show part of the music video when there is one.\n- Select songs in any playlist, from its menu.\n- Search your downloads.\n- Glass buttons at the top of every page, which follow your glass settings.\n\nImproved\n- The player opens faster and more smoothly.\n- A sharper heart, with sparks, and the vibration comes the moment you tap.\n- Chats use less battery.\n- Starting a Jam from a chat can be undone, and a Jam nobody joins ends on its own after 30 minutes.\n- You can hide a friend's Jam in Social.\n\nFixed\n- Select did nothing in Liked Songs.\n- The colour of a song stayed on the page after you closed it.\n- A playlist's cover showed up before its silk came down.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.3...ios-v9.3.0",
+        "publishedAt": "2026-12-24T16:40:29Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.3.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29415589,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa",
-          "downloads": 38
+          "size": 29544783,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.0/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.0/Duotone.ipa"
       },
       "windows": {
         "version": "9.3.0",
