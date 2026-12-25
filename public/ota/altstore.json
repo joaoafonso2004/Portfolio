@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.3.2",
+          "date": "2026-12-25T00:39:07Z",
+          "localizedDescription": "Duotone for iPhone 9.3.2\n\nImproved\n- Smart shuffle keeps suggesting songs all the way through your list. Skip a suggestion early and you hear less of that artist.\n- Jams and Listen along keep playing through bad connections, and a Jam's queue fills up before it runs out.\n- Downloads that stopped halfway pick up again on Wi-Fi, and Download Liked Songs starts when you open the app.\n- The buttons at the top of the player are glass from the moment it opens.\n\nFixed\n- Leaving Smart shuffle left its suggestions in your queue, so normal shuffle played songs from outside the playlist.\n- Radio and Autoplay could stop at the end of the queue.\n- Home, Daily mix, search, playlists, podcasts and friend requests now try again after a connection problem.\n- A playlist you just created or imported could take a while to show up, or end up empty.\n\nMinimum version: 9.3.1 in 9.5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.1...ios-v9.3.2",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.2/Duotone.ipa",
+          "size": 29682046,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.3.1",
           "date": "2026-12-24T19:21:44Z",
           "localizedDescription": "Duotone for iPhone 9.3.1\n\nImproved\n- The ring around profile photos is now metal, matching the play button. It follows the metal you pick in Customise.\n- The player opens much sooner after you tap a song.\n- While a song loads, the edge of the 3D cover keeps moving instead of looking stuck.\n\nFixed\n- The cover turned see-through for a moment when you closed the player.\n- The round buttons at the top of the player blinked as it opened.\n- Opening the app showed 99+ new messages for a moment.\n\nMinimum version: 9.3.1 in 15 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.0...ios-v9.3.1",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa",
           "size": 21980229,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.0.1",
-          "date": "2026-12-21T03:26:37Z",
-          "localizedDescription": "Duotone for iPhone 9.0.1\n\nImproved\n- Songs that aren't downloaded yet start faster: the beginning loads first and the rest downloads in the background, faster than before.\n\nFixed\n- A song could jump to the next one halfway through, without you touching anything.\n- A song could stop on its own with the speed changed or during an AutoMix transition.\n- Some songs took a long time to start.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.0...ios-v9.0.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.1/Duotone.ipa",
-          "size": 21978088,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.3.1",
-      "versionDate": "2026-12-24T19:21:44Z",
-      "versionDescription": "Duotone for iPhone 9.3.1\n\nImproved\n- The ring around profile photos is now metal, matching the play button. It follows the metal you pick in Customise.\n- The player opens much sooner after you tap a song.\n- While a song loads, the edge of the 3D cover keeps moving instead of looking stuck.\n\nFixed\n- The cover turned see-through for a moment when you closed the player.\n- The round buttons at the top of the player blinked as it opened.\n- Opening the app showed 99+ new messages for a moment.\n\nMinimum version: 9.3.1 in 15 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.0...ios-v9.3.1",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.1/Duotone.ipa",
-      "size": 29654305
+      "version": "9.3.2",
+      "versionDate": "2026-12-25T00:39:07Z",
+      "versionDescription": "Duotone for iPhone 9.3.2\n\nImproved\n- Smart shuffle keeps suggesting songs all the way through your list. Skip a suggestion early and you hear less of that artist.\n- Jams and Listen along keep playing through bad connections, and a Jam's queue fills up before it runs out.\n- Downloads that stopped halfway pick up again on Wi-Fi, and Download Liked Songs starts when you open the app.\n- The buttons at the top of the player are glass from the moment it opens.\n\nFixed\n- Leaving Smart shuffle left its suggestions in your queue, so normal shuffle played songs from outside the playlist.\n- Radio and Autoplay could stop at the end of the queue.\n- Home, Daily mix, search, playlists, podcasts and friend requests now try again after a connection problem.\n- A playlist you just created or imported could take a while to show up, or end up empty.\n\nMinimum version: 9.3.1 in 9.5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.1...ios-v9.3.2",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.2/Duotone.ipa",
+      "size": 29682046
     }
   ],
   "news": []
