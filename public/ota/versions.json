@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T14:12:37.428Z",
+  "generatedAt": "2026-12-25T14:54:38.797Z",
   "apps": {
     "duotone": {
       "ios": {
         "version": "9.4.2",
         "tag": "ios-v9.4.2",
-        "notes": "Required update: versions before 9.4.2 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.2 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
+        "notes": "Required update: versions before 9.4.1 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.1 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
         "publishedAt": "2026-12-25T14:11:17Z",
         "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.4.2",
         "prerelease": false,
@@ -13,7 +13,7 @@
           "name": "Duotone.ipa",
           "size": 29697054,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa",
-          "downloads": 0
+          "downloads": 3
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa"
       },
@@ -28,7 +28,7 @@
           "name": "Duotone-Setup.exe",
           "size": 8848064,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.2/Duotone-Setup.exe",
-          "downloads": 0
+          "downloads": 11
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.2/Duotone-Setup.exe"
       },

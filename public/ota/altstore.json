@@ -20,7 +20,7 @@
         {
           "version": "9.4.2",
           "date": "2026-12-25T14:11:17Z",
-          "localizedDescription": "Required update: versions before 9.4.2 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.2 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
+          "localizedDescription": "Required update: versions before 9.4.1 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.1 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa",
           "size": 29697054,
           "minOSVersion": "16.4"
@@ -100,7 +100,7 @@
       ],
       "version": "9.4.2",
       "versionDate": "2026-12-25T14:11:17Z",
-      "versionDescription": "Required update: versions before 9.4.2 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.2 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
+      "versionDescription": "Required update: versions before 9.4.1 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.1 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
       "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa",
       "size": 29697054
     }
