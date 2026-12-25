@@ -7,5 +7,6 @@ import vercel from '@astrojs/vercel/serverless';
 export default defineConfig({
   output: 'hybrid',
   adapter: vercel(),
-  integrations: [tailwind()],
+  // O `global.css` ja traz a base do Tailwind; injetada em todas as paginas, mexia na inicial.
+  integrations: [tailwind({ applyBaseStyles: false })],
 });
