@@ -28,7 +28,7 @@
         {
           "version": "9.3.1",
           "date": "2026-12-24T19:21:44Z",
-          "localizedDescription": "Duotone for iPhone 9.3.1\n\nImproved\n- The ring around profile photos is now metal, matching the play button. It follows the metal you pick in Customise.\n- The player opens much sooner after you tap a song.\n- While a song loads, the edge of the 3D cover keeps moving instead of looking stuck.\n\nFixed\n- The cover turned see-through for a moment when you closed the player.\n- The round buttons at the top of the player blinked as it opened.\n- Opening the app showed 99+ new messages for a moment.\n\nMinimum version: 9.3.1 in 15 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.0...ios-v9.3.1",
+          "localizedDescription": "Duotone for iPhone 9.3.1\n\nImproved\n- The ring around profile photos is now metal, matching the play button. It follows the metal you pick in Customise.\n- The player opens much sooner after you tap a song.\n- While a song loads, the edge of the 3D cover keeps moving instead of looking stuck.\n\nFixed\n- The cover turned see-through for a moment when you closed the player.\n- The round buttons at the top of the player blinked as it opened.\n- Opening the app showed 99+ new messages for a moment.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.0...ios-v9.3.1",
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.1/Duotone.ipa",
           "size": 29654305,
           "minOSVersion": "16.4"
