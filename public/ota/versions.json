@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T10:08:33.069Z",
+  "generatedAt": "2026-12-25T10:10:38.282Z",
   "apps": {
     "duotone": {
       "ios": {
         "version": "9.3.2",
         "tag": "ios-v9.3.2",
-        "notes": "Duotone for iPhone 9.3.2\n\nImproved\n- Smart shuffle keeps suggesting songs all the way through your list. Skip a suggestion early and you hear less of that artist.\n- Jams and Listen along keep playing through bad connections, and a Jam's queue fills up before it runs out.\n- Downloads that stopped halfway pick up again on Wi-Fi, and Download Liked Songs starts when you open the app.\n- The buttons at the top of the player are glass from the moment it opens.\n\nFixed\n- Leaving Smart shuffle left its suggestions in your queue, so normal shuffle played songs from outside the playlist.\n- Radio and Autoplay could stop at the end of the queue.\n- Home, Daily mix, search, playlists, podcasts and friend requests now try again after a connection problem.\n- A playlist you just created or imported could take a while to show up, or end up empty.\n\nMinimum version: 9.3.1 in 9.5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.1...ios-v9.3.2",
+        "notes": "Duotone for iPhone 9.3.2\n\nImproved\n- Smart shuffle keeps suggesting songs all the way through your list. Skip a suggestion early and you hear less of that artist.\n- Jams and Listen along keep playing through bad connections, and a Jam's queue fills up before it runs out.\n- Downloads that stopped halfway pick up again on Wi-Fi, and Download Liked Songs starts when you open the app.\n- The buttons at the top of the player are glass from the moment it opens.\n\nFixed\n- Leaving Smart shuffle left its suggestions in your queue, so normal shuffle played songs from outside the playlist.\n- Radio and Autoplay could stop at the end of the queue.\n- Home, Daily mix, search, playlists, podcasts and friend requests now try again after a connection problem.\n- A playlist you just created or imported could take a while to show up, or end up empty.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.1...ios-v9.3.2",
         "publishedAt": "2026-12-25T00:39:07Z",
         "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.3.2",
         "prerelease": false,
