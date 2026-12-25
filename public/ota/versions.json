@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:21:46.795Z",
+  "generatedAt": "2026-12-25T13:49:20.177Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 29693365,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.1/Duotone.ipa",
-          "downloads": 0
+          "downloads": 4
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.1/Duotone.ipa"
       },
       "windows": {
-        "version": "9.3.2",
-        "tag": "win-v9.3.2",
-        "notes": "Duotone for Windows 9.3.2\n\nImproved\n- Smart shuffle keeps suggesting songs all the way through your list. Skip a suggestion early and you hear less of that artist.\n- Jams and Listen along keep playing through bad connections, and a Jam's queue fills up before it runs out.\n\nFixed\n- Leaving Smart shuffle left its suggestions in your queue, so normal shuffle played songs from outside the playlist.\n- Radio and Autoplay could stop at the end of the queue.\n- Home and Daily mix stayed on yesterday's picks if you left the app open.\n- Search, playlists, podcasts and friend requests now try again after a connection problem.\n- A playlist you just created or imported could take a while to show up, or end up empty.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.3.1...win-v9.3.2",
-        "publishedAt": "2026-12-25T00:36:52Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.3.2",
+        "version": "9.4.1",
+        "tag": "win-v9.4.1",
+        "notes": "Duotone for Windows 9.4.1\n\nImproved\n- Problem reports now say when the music stopped without anyone asking.\n\nFixed\n- Discover said \"No new songs right now\" on every refresh, even with new songs waiting.\n- Skipping 10 seconds forward while a song was still loading could take it back to the start.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.3.2...win-v9.4.1",
+        "publishedAt": "2026-12-25T13:47:48Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.4.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8844870,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.3.2/Duotone-Setup.exe",
-          "downloads": 18
+          "size": 8846964,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.1/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.3.2/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.1/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
