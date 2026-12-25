@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-25T13:49:20.177Z",
+  "generatedAt": "2026-12-25T14:12:37.428Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.4.1",
-        "tag": "ios-v9.4.1",
-        "notes": "Duotone for iPhone 9.4.1\n\nNew\n- Discover gets the next song's video ready while you listen to the current one, so it's already moving when you swipe.\n\nImproved\n- Play and pause follow every tap, however fast you tap, in the player, the mini player and car mode.\n- Messages that failed to send go out on their own when you're back online.\n- Problem reports now say when the music stopped without anyone asking.\n\nFixed\n- Discover could show a video with the album cover stuck on top of it. Those now show just the cover.\n- Tapping play and then pause quickly could start the song again on its own.\n- The \"End of song\" timer didn't stop the music with repeat, crossfade or AutoMix on.\n- Repeating one song could leave a Jam stuck on it.\n- Car mode could show the wrong next song.\n- Discover said \"No new songs right now\" on every refresh, even with new songs waiting.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.2...ios-v9.4.1",
-        "publishedAt": "2026-12-25T13:20:07Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.4.1",
+        "version": "9.4.2",
+        "tag": "ios-v9.4.2",
+        "notes": "Required update: versions before 9.4.2 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.2 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
+        "publishedAt": "2026-12-25T14:11:17Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.4.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29693365,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.1/Duotone.ipa",
-          "downloads": 4
+          "size": 29697054,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.1/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa"
       },
       "windows": {
-        "version": "9.4.1",
-        "tag": "win-v9.4.1",
-        "notes": "Duotone for Windows 9.4.1\n\nImproved\n- Problem reports now say when the music stopped without anyone asking.\n\nFixed\n- Discover said \"No new songs right now\" on every refresh, even with new songs waiting.\n- Skipping 10 seconds forward while a song was still loading could take it back to the start.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.3.2...win-v9.4.1",
-        "publishedAt": "2026-12-25T13:47:48Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.4.1",
+        "version": "9.4.2",
+        "tag": "win-v9.4.2",
+        "notes": "Required update: versions before 9.4.2 stop working 5 hours after it's out.\n\nDuotone for Windows 9.4.2\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.2 in 5 hours\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.4.1...win-v9.4.2",
+        "publishedAt": "2026-12-25T14:11:00Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.4.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8846964,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.1/Duotone-Setup.exe",
+          "size": 8848064,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.2/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.4.2/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
