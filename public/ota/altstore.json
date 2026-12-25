@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.4.1",
+          "date": "2026-12-25T13:20:07Z",
+          "localizedDescription": "Duotone for iPhone 9.4.1\n\nNew\n- Discover gets the next song's video ready while you listen to the current one, so it's already moving when you swipe.\n\nImproved\n- Play and pause follow every tap, however fast you tap, in the player, the mini player and car mode.\n- Messages that failed to send go out on their own when you're back online.\n- Problem reports now say when the music stopped without anyone asking.\n\nFixed\n- Discover could show a video with the album cover stuck on top of it. Those now show just the cover.\n- Tapping play and then pause quickly could start the song again on its own.\n- The \"End of song\" timer didn't stop the music with repeat, crossfade or AutoMix on.\n- Repeating one song could leave a Jam stuck on it.\n- Car mode could show the wrong next song.\n- Discover said \"No new songs right now\" on every refresh, even with new songs waiting.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.2...ios-v9.4.1",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.1/Duotone.ipa",
+          "size": 29693365,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.3.2",
           "date": "2026-12-25T00:39:07Z",
           "localizedDescription": "Duotone for iPhone 9.3.2\n\nImproved\n- Smart shuffle keeps suggesting songs all the way through your list. Skip a suggestion early and you hear less of that artist.\n- Jams and Listen along keep playing through bad connections, and a Jam's queue fills up before it runs out.\n- Downloads that stopped halfway pick up again on Wi-Fi, and Download Liked Songs starts when you open the app.\n- The buttons at the top of the player are glass from the moment it opens.\n\nFixed\n- Leaving Smart shuffle left its suggestions in your queue, so normal shuffle played songs from outside the playlist.\n- Radio and Autoplay could stop at the end of the queue.\n- Home, Daily mix, search, playlists, podcasts and friend requests now try again after a connection problem.\n- A playlist you just created or imported could take a while to show up, or end up empty.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.1...ios-v9.3.2",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.0/Duotone.ipa",
           "size": 21982735,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.0.2",
-          "date": "2026-12-21T04:48:55Z",
-          "localizedDescription": "Duotone for iPhone 9.0.2\n\nFixed\n- A song you started right before locking your iPhone only began once you opened the app again.\n\nMinimum version: 8.9.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.0.1...ios-v9.0.2",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.0.2/Duotone.ipa",
-          "size": 21980229,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.3.2",
-      "versionDate": "2026-12-25T00:39:07Z",
-      "versionDescription": "Duotone for iPhone 9.3.2\n\nImproved\n- Smart shuffle keeps suggesting songs all the way through your list. Skip a suggestion early and you hear less of that artist.\n- Jams and Listen along keep playing through bad connections, and a Jam's queue fills up before it runs out.\n- Downloads that stopped halfway pick up again on Wi-Fi, and Download Liked Songs starts when you open the app.\n- The buttons at the top of the player are glass from the moment it opens.\n\nFixed\n- Leaving Smart shuffle left its suggestions in your queue, so normal shuffle played songs from outside the playlist.\n- Radio and Autoplay could stop at the end of the queue.\n- Home, Daily mix, search, playlists, podcasts and friend requests now try again after a connection problem.\n- A playlist you just created or imported could take a while to show up, or end up empty.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.1...ios-v9.3.2",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.2/Duotone.ipa",
-      "size": 29682046
+      "version": "9.4.1",
+      "versionDate": "2026-12-25T13:20:07Z",
+      "versionDescription": "Duotone for iPhone 9.4.1\n\nNew\n- Discover gets the next song's video ready while you listen to the current one, so it's already moving when you swipe.\n\nImproved\n- Play and pause follow every tap, however fast you tap, in the player, the mini player and car mode.\n- Messages that failed to send go out on their own when you're back online.\n- Problem reports now say when the music stopped without anyone asking.\n\nFixed\n- Discover could show a video with the album cover stuck on top of it. Those now show just the cover.\n- Tapping play and then pause quickly could start the song again on its own.\n- The \"End of song\" timer didn't stop the music with repeat, crossfade or AutoMix on.\n- Repeating one song could leave a Jam stuck on it.\n- Car mode could show the wrong next song.\n- Discover said \"No new songs right now\" on every refresh, even with new songs waiting.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.2...ios-v9.4.1",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.1/Duotone.ipa",
+      "size": 29693365
     }
   ],
   "news": []
