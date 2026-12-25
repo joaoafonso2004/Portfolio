@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.5.0",
+          "date": "2026-12-25T23:09:51Z",
+          "localizedDescription": "Duotone for iPhone 9.5.0\n\nNew\n- A leaderboard with your friends, at the top of Social: who listened the most this week, this month or of all time, and the artists you all play the most. Tap anyone to open their profile.\n- An Everyone list, only for people who choose to join. You decide who sees you in Edit profile.\n\nImproved\n- Search for an artist and they come first, in a card with their photo, with their songs right below. The ones you already have are at the top.\n- It also works with half a name, a small typo or a name in another alphabet.\n\nFixed\n- Your customisation (button colours, player, cover, Home) now comes back right away after you reinstall the app.\n- If the artist didn't load in Search, it now tries again by itself.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.2...ios-v9.5.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.5.0/Duotone.ipa",
+          "size": 29747496,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.4.2",
           "date": "2026-12-25T14:11:17Z",
           "localizedDescription": "Required update: versions before 9.4.1 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa",
           "size": 29241225,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.1.1",
-          "date": "2026-12-21T07:39:46Z",
-          "localizedDescription": "Required update: versions before 9.1.0 stop working at the same time as announced with 9.1.0.\n\nDuotone for iPhone 9.1.1\n\nImproved\n- The 3D cover now builds up while the song gets ready, and finishes as the sound starts.\n- On an artist's page, Play, Shuffle and Mix sit together, and Mix shows its name.\n- An artist's page opens with one picture, instead of switching through several.\n\nFixed\n- With \"Keep original pitch\" off, changing the speed changes the pitch again, and switching it takes effect right away.\n\nMinimum version: 9.1.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.0...ios-v9.1.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.1.1/Duotone.ipa",
-          "size": 21984486,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.4.2",
-      "versionDate": "2026-12-25T14:11:17Z",
-      "versionDescription": "Required update: versions before 9.4.1 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa",
-      "size": 29697054
+      "version": "9.5.0",
+      "versionDate": "2026-12-25T23:09:51Z",
+      "versionDescription": "Duotone for iPhone 9.5.0\n\nNew\n- A leaderboard with your friends, at the top of Social: who listened the most this week, this month or of all time, and the artists you all play the most. Tap anyone to open their profile.\n- An Everyone list, only for people who choose to join. You decide who sees you in Edit profile.\n\nImproved\n- Search for an artist and they come first, in a card with their photo, with their songs right below. The ones you already have are at the top.\n- It also works with half a name, a small typo or a name in another alphabet.\n\nFixed\n- Your customisation (button colours, player, cover, Home) now comes back right away after you reinstall the app.\n- If the artist didn't load in Search, it now tries again by itself.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.2...ios-v9.5.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.5.0/Duotone.ipa",
+      "size": 29747496
     }
   ],
   "news": []
