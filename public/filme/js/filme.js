@@ -95,7 +95,8 @@
   const resp=()=>new Promise(r=>setTimeout(r,24));
   for(const m of['terra','cabeca','latas','quartos','noite','fita']){await MUNDOS[m].cria();pa+=5;await resp()}
   K._w=innerWidth;K._h=innerHeight;K.mede();K.aberto=0;
-  for(const v of[2,11,15,24,33,43,50,59,66,z.lim+2,z.lim+8,z.lim+13,z.lim+15,z.sai+.6,z.folha+5,z.peli+3,z.radar+.8,z.noite+4,z.fim-4]){K.pinta(v,.016);pa=Math.min(100,pa+1);await resp()}
+  let ur=0;const pb=pa;await K.prepara([2,15,24,43,59,z.lim+2,z.lim+13,z.sai+.6,z.folha+5,z.noite+4],k=>{pa=Math.min(96,pb+k*14)});
+  for(const v of[2,11,15,24,33,43,50,59,66,z.lim+2,z.lim+8,z.lim+13,z.lim+15,z.sai+.6,z.folha+5,z.peli+3,z.radar+.8,z.noite+4,z.fim-4]){K.pinta(v,.016);pa=Math.min(100,pa+1);if(performance.now()-ur>30){await resp();ur=performance.now()}}
   pa=100;const falta=2600-(performance.now()-ini);if(falta>0)await new Promise(r=>setTimeout(r,falta));
   // fecham-se, e abrem ja atras das lentes dele
   le();t=alvo;K.pinta(t,.016);const cb=MUNDOS.cabeca;proj=t<1?cb.lentes.map(l=>{const v=new T.Vector3(l.ce.x,l.ce.y,l.z).project(cb.cam),u=new T.Vector3(l.ce.x+l.si.x/2,l.ce.y,l.z).project(cb.cam);return[(v.x+1)/2*innerWidth,(1-v.y)/2*innerHeight,Math.abs(u.x-v.x)*innerWidth/2,-15.5]}):null;

@@ -63,7 +63,7 @@ K.arranca=async(T,avisa)=>{
 
  // passes de ecra inteiro
  const quad=new T.Mesh(new T.BufferGeometry().setAttribute('position',new T.BufferAttribute(new Float32Array([-1,-1,0,3,-1,0,-1,3,0]),3)));quad.frustumCulled=false;const cq=new T.Camera(),sq=new T.Scene();sq.add(quad);
- K.passe=(frag,u={})=>new T.ShaderMaterial({uniforms:Object.fromEntries(Object.entries(u).map(([k,v])=>[k,{value:v}])),vertexShader:'varying vec2 v;void main(){v=position.xy*.5+.5;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'precision highp float;varying vec2 v;'+frag,depthTest:false,depthWrite:false});
+ const passes=[];K.passe=(...a)=>{const m=passe(...a);passes.push(m);return m};const passe=(frag,u={})=>new T.ShaderMaterial({uniforms:Object.fromEntries(Object.entries(u).map(([k,v])=>[k,{value:v}])),vertexShader:'varying vec2 v;void main(){v=position.xy*.5+.5;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'precision highp float;varying vec2 v;'+frag,depthTest:false,depthWrite:false});
  K.corre=(m,alvo)=>{quad.material=m;r.setRenderTarget(alvo||null);r.render(sq,cq)};
 
  // ambiente para os metais: um estudio de paineis de luz
@@ -129,6 +129,10 @@ K.arranca=async(T,avisa)=>{
  K.desenha=(n,T0,dt,alvo)=>{const m=MUNDOS[n];if(m.cam.view)m.cam.clearViewOffset();m.quadro(T0,dt);if(K.desl&&(alvo===A||alvo===B))m.cam.setViewOffset(K.W,K.H,K.desl[0]*K.W,K.desl[1]*K.H,K.W,K.H);m.antes?.(T0);r.setRenderTarget(alvo);r.render(m.cena,m.cam)};
  // que mundo esta no ecra em cada momento, e como se passa ao seguinte
  K.plano=t=>{const z=K.t;if(t>=z.lim&&t<z.lim+13.86)return['quartos'];if(t>=z.lim+13.86&&t<z.sai)return['quartos','fita',0,0,3];if(t>=z.sai&&t<z.radar)return['fita'];if(t>=z.radar&&t<z.radar+1.3)return['fita','noite',K.ss(z.radar,z.radar+1.3,t),1];if(t<z.dentro)return['cabeca'];if(t<z.botao)return['terra'];if(t<z.lata)return['terra','latas',K.lin(z.botao+.2,z.lata-.25,t),0,2];if(t<z.lim)return['latas'];if(t<z.casa)return['noite'];return['cabeca']};
+ // pede de uma vez todos os efeitos, para a placa os preparar em paralelo; um a um, a primeira visita esperava o dobro
+ K.prepara=async(ts,avisa)=>{K.tempo=K.tempo||0;const s=new T.Scene(),g=quad.geometry;for(const m of passes)s.add(new T.Mesh(g,m));r.setRenderTarget(A);r.compile(s,cq);
+  for(const t of ts)for(const n of K.plano(t).slice(0,2)){const m=MUNDOS[n];if(!m)continue;m.quadro(t,.016);r.setRenderTarget(A);r.compile(m.cena,m.cam)}
+  r.setRenderTarget(null);const P=r.info.programs,h=performance.now();for(;;){const k=P.filter(p=>p.isReady()).length;avisa(k/P.length);if(k===P.length||performance.now()-h>12000)break;await new Promise(o=>setTimeout(o,16))}};
  K.exp=n=>MUNDOS[n].exp??1;
  K.pinta=(t,dt)=>{K.tempo=(K.tempo||0)+dt;flui(Math.min(dt,.033));const[a,b,mx=0,zo=0,mo=0]=K.plano(t);
   K.desenha(a,t,dt,A);if(b)K.desenha(b,t,dt,B);
