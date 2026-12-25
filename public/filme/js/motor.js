@@ -31,6 +31,14 @@ float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(
 float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*vn(p);p=mat2(1.6,1.2,-1.2,1.6)*p+7.3;a*=.5;}return s;}
 `;
 
+// com o filme ja a andar, o trabalho de preparar as outras cenas faz-se aos bocadinhos, entre uma imagem e a seguinte
+// (se alguem esta parado a espera de uma cena, `urge`, trabalha-se de seguida)
+{let m=0,fatia=9;let c;const L=[],ja=()=>new Promise(r=>{if(!c){c=new MessageChannel();c.port1.onmessage=()=>L.shift()?.()}L.push(r);c.port2.postMessage(0)});
+ K.folga=async(todas)=>{const h=performance.now();if(K.urge||!K.pronto)return ja();if(todas!==1&&h-m<fatia)return;await Promise.race([new Promise(r=>requestAnimationFrame(()=>setTimeout(r,0))),new Promise(r=>setTimeout(r,120))]);m=performance.now();fatia=K.cl((m-h)*.6,9,36)};
+ K.respira=async()=>{if(!K.pronto||performance.now()-m<fatia)return;await K.folga(1);while(K.cede&&!K.urgeNoite)await new Promise(r=>setTimeout(r,30))}}
+
+// que cenas se veem em cada instante, e como passam de uma para a outra
+K.plano=t=>{const z=K.t;if(t>=z.lim&&t<z.lim+13.86)return['quartos'];if(t>=z.lim+13.86&&t<z.sai)return['quartos','fita',0,0,3];if(t>=z.sai&&t<z.radar)return['fita'];if(t>=z.radar&&t<z.radar+1.3)return['fita','noite',K.ss(z.radar,z.radar+1.3,t),1];if(t<z.dentro)return['cabeca'];if(t<z.botao)return['terra'];if(t<z.lata)return['terra','latas',K.lin(z.botao+.2,z.lata-.25,t),0,2];if(t<z.lim)return['latas'];if(t<z.casa)return['noite'];return['cabeca']};
 K.arranca=async(T,avisa)=>{
  K.T=T;const tela=document.getElementById('tela');
  const r=K.r=new T.WebGLRenderer({canvas:tela,antialias:false,powerPreference:'high-performance',alpha:false});
@@ -39,7 +47,7 @@ K.arranca=async(T,avisa)=>{
  const rt=(w,h,o={})=>new T.WebGLRenderTarget(w,h,{type:HF,minFilter:T.LinearFilter,magFilter:T.LinearFilter,depthBuffer:false,...o});
  K.rt=rt;
  // texturas a partir dos dados
- K.tex=(u,o={})=>new Promise((ok,ko)=>{const i=new Image();i.onload=()=>{const t=new T.Texture(i);t.colorSpace=o.dados?T.NoColorSpace:T.SRGBColorSpace;t.anisotropy=o.an??8;if(o.rep)t.wrapS=t.wrapT=T.RepeatWrapping;if(o.semMip){t.generateMipmaps=false;t.minFilter=T.LinearFilter}t.needsUpdate=true;r.initTexture(t);ok(t)};i.onerror=ko;i.src=u});
+ K.tex=(u,o={})=>new Promise((ok,ko)=>{const i=new Image();i.onload=async()=>{try{await i.decode()}catch{}if(K.pronto)await(K.vez=(K.vez||Promise.resolve()).then(K.folga));const t=new T.Texture(i);t.colorSpace=o.dados?T.NoColorSpace:T.SRGBColorSpace;t.anisotropy=o.an??8;if(o.rep)t.wrapS=t.wrapT=T.RepeatWrapping;if(o.semMip){t.generateMipmaps=false;t.minFilter=T.LinearFilter}t.needsUpdate=true;r.initTexture(t);ok(t)};i.onerror=ko;i.src=u});
  K.b64=(s,C)=>{const b=atob(s),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return new C(a.buffer)};
  K.geo=(g,mapa)=>{const p=K.b64(g.p,Uint16Array),n=K.b64(g.n,Int8Array),uv=K.b64(g.uv,Uint16Array),m=K.b64(g.m,Uint8Array),N=p.length/3,P=new Float32Array(N*3),M=new Float32Array(N);
   for(let i=0;i<N;i++){for(let j=0;j<3;j++)P[i*3+j]=g.lo[j]+g.s[j]*p[i*3+j]/65535;M[i]=mapa?mapa[m[i]]:m[i]}
@@ -120,7 +128,7 @@ K.arranca=async(T,avisa)=>{
  K.q=K.leve?.9:1;let W=0,H=0;
  K.mede=()=>{const w=innerWidth,h=innerHeight,d=Math.min(devicePixelRatio||1,K.leve?1.6:1.5)*K.q;W=Math.round(w*d);H=Math.round(h*d);r.setPixelRatio(1);r.setSize(W,H,false);K.asp=w/h;K.alto=K.cl((1.25-K.asp)/.8);K.W=W;K.H=H;
   [A,B,K.C,...ni,...nu].forEach(x=>x&&x.dispose());const o={samples:K.leve?2:4,depthBuffer:true};A=rt(W,H,o);B=rt(W,H,o);K.C=rt(W,H,o);ni=[];nu=[];let a=W>>1,b=H>>1;for(let i=0;i<6&&a>7&&b>7;i++){ni.push(rt(a,b));nu.push(rt(a,b));a>>=1;b>>=1}
-  for(const m of Object.values(MUNDOS))m.mede?.()};
+  for(const m of Object.values(MUNDOS))if(m.cena&&m.cam)m.feito&&m.mede?.()};
  // campo de visao: em ecras ao alto abre para nao cortar a cena
  K.fov=(cam,v,alto=1.35)=>{const a=K.asp;let f=v;if(a<1.3){const h=2*Math.atan(Math.tan(v*Math.PI/360)*1.3);f=Math.min(2*Math.atan(Math.tan(h/2)/a)*180/Math.PI,v*alto)}cam.fov=f;cam.aspect=a;cam.updateProjectionMatrix()};
 
@@ -128,11 +136,13 @@ K.arranca=async(T,avisa)=>{
  K.janela=(n,t,a)=>{const g=[K.W,K.H,K.asp,K.alto];K.W=a.width;K.H=a.height;K.asp=a.width/a.height;K.alto=K.cl((1.25-K.asp)/.8);K.desenha(n,t,.0001,a);[K.W,K.H,K.asp,K.alto]=g;return K.exp(n)};
  K.desenha=(n,T0,dt,alvo)=>{const m=MUNDOS[n];if(m.cam.view)m.cam.clearViewOffset();m.quadro(T0,dt);if(K.desl&&(alvo===A||alvo===B))m.cam.setViewOffset(K.W,K.H,K.desl[0]*K.W,K.desl[1]*K.H,K.W,K.H);m.antes?.(T0);r.setRenderTarget(alvo);r.render(m.cena,m.cam)};
  // que mundo esta no ecra em cada momento, e como se passa ao seguinte
- K.plano=t=>{const z=K.t;if(t>=z.lim&&t<z.lim+13.86)return['quartos'];if(t>=z.lim+13.86&&t<z.sai)return['quartos','fita',0,0,3];if(t>=z.sai&&t<z.radar)return['fita'];if(t>=z.radar&&t<z.radar+1.3)return['fita','noite',K.ss(z.radar,z.radar+1.3,t),1];if(t<z.dentro)return['cabeca'];if(t<z.botao)return['terra'];if(t<z.lata)return['terra','latas',K.lin(z.botao+.2,z.lata-.25,t),0,2];if(t<z.lim)return['latas'];if(t<z.casa)return['noite'];return['cabeca']};
- // pede de uma vez todos os efeitos, para a placa os preparar em paralelo; um a um, a primeira visita esperava o dobro
- K.prepara=async(ts,avisa)=>{K.tempo=K.tempo||0;const s=new T.Scene(),g=quad.geometry;for(const m of passes)s.add(new T.Mesh(g,m));r.setRenderTarget(A);r.compile(s,cq);
-  for(const t of ts)for(const n of K.plano(t).slice(0,2)){const m=MUNDOS[n];if(!m)continue;m.quadro(t,.016);r.setRenderTarget(A);r.compile(m.cena,m.cam)}
-  r.setRenderTarget(null);const P=r.info.programs,h=performance.now();for(;;){const k=P.filter(p=>p.isReady()).length;avisa(k/P.length);if(k===P.length||performance.now()-h>12000)break;await new Promise(o=>setTimeout(o,16))}};
+ // pede os efeitos de uma cena, objeto a objeto, e a placa vai-os preparando em paralelo por tras do filme
+ K.compila=async(n,ts,folga)=>{K.tempo=K.tempo||0;const pede=(o,c,cena)=>{const v=r.getRenderTarget();r.setRenderTarget(A);r.compile(o,c,cena);r.setRenderTarget(v)};
+  if(!n){const s=new T.Scene();for(const m of passes)s.add(new T.Mesh(quad.geometry,m));pede(s,cq,s);return}
+  const m=MUNDOS[n];for(const t of ts){m.quadro(t,.0001);for(const o of[...m.cena.children]){pede(o,m.cam,m.cena);if(folga)await folga()}}};
+ K.compilado=async(avisa,ms=16)=>{const P=r.info.programs,h=performance.now();for(;;){const k=P.filter(p=>p.isReady()).length;avisa?.(k/P.length);if(k===P.length||performance.now()-h>12000)return;await new Promise(o=>setTimeout(o,ms))}};
+ // primeiro desenho de uma cena, fora do ecra: e' aqui que as formas e as imagens sobem para a placa
+ K.aquece=async(n,t,aos)=>{if(aos){const m=MUNDOS[n];m.quadro(t,.0001);const V=m.cena.children.filter(o=>o.visible);for(const x of V){V.forEach(o=>o.visible=o===x);r.setRenderTarget(B);r.render(m.cena,m.cam);r.setRenderTarget(null);await K.folga()}V.forEach(o=>o.visible=true)}K.desenha(n,t,.0001,B);r.setRenderTarget(null)};
  K.exp=n=>MUNDOS[n].exp??1;
  K.pinta=(t,dt)=>{K.tempo=(K.tempo||0)+dt;flui(Math.min(dt,.033));const[a,b,mx=0,zo=0,mo=0]=K.plano(t);
   K.desenha(a,t,dt,A);if(b)K.desenha(b,t,dt,B);

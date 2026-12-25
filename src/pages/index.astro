@@ -36,7 +36,7 @@ const SITIO = {
     <meta name="theme-color" content="#000000" />
     <link rel="modulepreload" href="/filme/js/three.module.min.js" />
     <link rel="modulepreload" href="/filme/js/three.core.min.js" />
-    {['corredor', 'deserto', 'rui', 'quartos'].map((d) => <link rel="preload" as="script" href={`/filme/js/dados/${d}.js`} />)}
+    {['retrato', 'relevo', 'lentes'].map((d) => <link rel="preload" as="script" href={`/filme/js/dados/${d}.js`} />)}
     <link rel="canonical" href={SITE_URL} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:title" content={title} />
@@ -73,6 +73,7 @@ const SITIO = {
 
     <section id="credito" aria-live="off"><h2></h2><p></p><div></div></section>
     <p id="legenda" aria-hidden="true"><span></span></p>
+    <p id="aguarda" role="status"></p>
 
     <section id="pede" aria-label="Start">
       <p>Apps, games and websites. I build them.</p>

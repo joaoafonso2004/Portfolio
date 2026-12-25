@@ -30,6 +30,8 @@ a,button{color:inherit;font:inherit;background:none;border:0;text-decoration:non
 #legenda span::before{content:'';position:absolute;inset:-34px -70px;z-index:-1;background:radial-gradient(closest-side,#0006,#0000)}
 #legenda span{display:inline-block;position:relative;opacity:0;transition:opacity .22s}
 #legenda span.on{opacity:1}
+#aguarda{position:fixed;left:50%;bottom:calc(var(--faixa) + clamp(14px,3.4vh,34px));transform:translateX(-50%);z-index:7;pointer-events:none;font-size:17px;font-weight:560;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s;text-align:center;width:min(92vw,560px)}
+#aguarda.on{opacity:.85;visibility:visible;transition-delay:0s}
 
 #credito{position:fixed;left:var(--m);bottom:calc(var(--faixa) + clamp(14px,3.4vh,34px));z-index:6;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .45s,transform .7s var(--e),visibility 0s .45s;max-width:290px;text-shadow:0 1px 14px #000a}
 #credito.on{opacity:1;visibility:visible;transform:none;transition-delay:0s}

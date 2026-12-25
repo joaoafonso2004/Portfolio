@@ -48,7 +48,7 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
  mede(){const f=document.getElementById('fim');this.livre1=K.alto>.3?f.offsetTop/innerHeight:1;if(!this.ro){this.livre=this.livre1;this.ro=new ResizeObserver(()=>this.mede());this.ro.observe(f)}},
  // o que se ve nas lentes
  antes(t){const z=K.t,d=this.lentes[1].m.material.uniforms,e=this.lentes[0].m.material.uniforms;let n,tt;
-  if(t<z.dentro){const pr=K.ss(z.lente-.8,z.lente+.6,t);if(pr>0){n='terra';tt=Math.max(6,t)}else{[n,tt]=this.ordem[this.i];tt+=Math.sin(K.tempo*.35)*.5}}else{n='noite';tt=Math.min(t,z.volta)}
+  if(t<z.dentro){const pr=K.ss(z.lente-.8,z.lente+.6,t);if(pr>0){n='terra';tt=Math.max(6,t)}else{const o=this.ordem.find((x,i)=>i>=this.i&&MUNDOS[x[0]].feito)||this.ordem.find(x=>MUNDOS[x[0]].feito);if(!o)return;[n,tt]=o;tt+=Math.sin(K.tempo*.35)*.5}}else{n='noite';tt=Math.min(t,z.volta)}if(!MUNDOS[n].feito)return;
   K.desenha(n,tt,.016,K.C);this.u.tW.value=K.C.texture;const ex=K.exp(n);d.ex.value=e.ex.value=ex},
  quadro(t,dt){this.livre+=(this.livre1-this.livre)*(1-Math.exp(-dt*7));const T=K.T,z=K.t,ida=t<20,c=this.cam,al=K.alto;K.fov(c,27,1);
   const p=ida?K.lin(1.6,z.dentro,t):1-K.lin(z.casa,z.fim-4.5,t);const L=this.lentes[ida?1:0],f=Math.tan(c.fov*Math.PI/360);
@@ -65,7 +65,7 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
   for(const l of this.lentes){const u=l.m.material.uniforms;u.rs.value.set(K.W,K.H);u.mo.value.set(sx,sy);u.k.value=l===L?K.ss(.86,1,p):0;u.on.value=ent;u.lid.value=this.lid;u.dil.value=this.dil;u.ola.value.set(this.ox||0,this.oy||0)}
   // o olhar
   {const pi=!ida&&K.olhar?K.olhar:null,lx=pi?pi[0]:K.m.lx,ly=pi?pi[1]:K.m.ly;let ax_=K.cl((lx-(this.ex||0))*1.5,-1,1),ay_=K.cl((ly-(this.ey||0))*1.5,-1,1);const g=1-Math.exp(-dt*10);this.ox=K.mix(this.ox||0,ax_,g);this.oy=K.mix(this.oy||0,ay_,g);const v=new T.Vector3((this.lentes[0].ce.x+this.lentes[1].ce.x)/2,(this.lentes[0].ce.y+this.lentes[1].ce.y)/2,.6).project(c);this.ex=v.x;this.ey=v.y;const perto=Math.hypot((K.m.lx-v.x)*K.asp,K.m.ly-v.y)<.42&&K.rato;
-   const ol=ida?((K.aberto||0)<2.1||(perto&&p<.08)?0:1):(t>z.fim-3.2?0:1);const al_=p>.12&&ida?1:ol;this.dil+=(al_-this.dil)*(1-Math.exp(-dt*(al_?2.6:6)));if(p>.3)this.dil=Math.max(this.dil,K.ss(.3,.5,p))}
+   const ol=ida?((K.aberto||0)<2.1||(perto&&p<.08)?0:1):(t>z.fim-3.2?0:1);const ha=ida?this.ordem.some(x=>MUNDOS[x[0]].feito):MUNDOS.noite.feito,al_=!ha?0:p>.12&&ida?1:ol;this.dil+=(al_-this.dil)*(1-Math.exp(-dt*(al_?2.6:6)));if(p>.3)this.dil=Math.max(this.dil,K.ss(.3,.5,p))}
   this.u.tD.value=K.tinta();this.u.rs.value.set(K.W,K.H);this.u.tin.value=(1-K.ss(.05,.25,p))*(K.aberto>2?1:0);this.u.dia.value=dia;this.u.asp.value=K.asp;{const v=new T.Vector3(L.ce.x,L.ce.y,L.z).project(c);this.u.c0.value.set(v.x*.5+.5,v.y*.5+.5)}
   // piscar troca o reflexo
   if((K.aberto||0)<.05)this.lid=1;else if((ida&&t<z.lente-1)||(!ida&&t>z.fim-3)){this.des+=dt;if(this.des>(this.esp||2.6)&&this.tr===0)this.tr=.001;if(this.tr>0){const a=this.tr;this.tr=Math.min(1,this.tr+dt*3.4);if(a<.5&&this.tr>=.5&&this.dil>.5&&ida)this.i=(this.i+1)%this.ordem.length;if(this.tr>=1){this.tr=0;this.des=0;this.esp=Math.random()<.22?.12:2+Math.random()*1.8}}const l=this.tr>0?Math.pow(Math.sin(this.tr*Math.PI),.6):0;this.lid=Math.max(l,1-K.ss(.05,.5,K.aberto))}else{this.tr=0;this.lid*=Math.exp(-dt*14)}
