@@ -22,24 +22,24 @@
 </div>
 
 <style>
-  .estrela { position: relative; min-width: 104px; min-height: 44px; display: flex; justify-content: flex-end; }
+  .estrela { position: relative; min-width: 118px; min-height: 48px; display: flex; }
   button {
-    display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px;
-    border: 1px solid #ffffff24; border-radius: 99px; color: #f2efe8; background: #ffffff08;
-    font-family: 'JetBrains Mono', monospace; font-size: 12px; line-height: 1.5; cursor: pointer;
-    opacity: 0; visibility: hidden; transition: opacity 0.35s, visibility 0.35s, border-color 0.2s, background-color 0.2s, transform 0.16s;
+    display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px;
+    border: 0; box-shadow: inset 0 0 0 1.5px currentColor; border-radius: 99px; color: #f3efe8; background: #0000;
+    font: inherit; font-weight: 640; font-size: 17px; text-shadow: none; cursor: pointer;
+    opacity: 0; visibility: hidden; transition: opacity 0.35s, visibility 0.35s, color 0.3s, background-color 0.3s, transform 0.16s;
   }
   .pronta button { opacity: 1; visibility: visible; }
-  button:hover { border-color: #c4b5df80; background: #c4b5df14; }
+  @media (hover: hover) { button:hover { background: #ecc07c2e; } }
   button:active { transform: scale(0.96); }
-  button:focus-visible { outline: 2px solid #c4b5df; outline-offset: 3px; }
+  button:focus-visible { outline: 2px solid #ecc07c; outline-offset: 3px; }
   .marca { position: relative; display: grid; place-items: center; }
-  path { fill: transparent; stroke: #c4b5df; stroke-width: 1.6; stroke-linejoin: round; transition: fill 0.2s; }
-  .dada path { fill: #c4b5df; }
-  .conta { color: #a2a1ab; font-variant-numeric: tabular-nums; }
+  path { fill: transparent; stroke: #ecc07c; stroke-width: 1.6; stroke-linejoin: round; transition: fill 0.2s; }
+  .dada path { fill: #ecc07c; }
+  .conta { color: #f3efe8b8; font-variant-numeric: tabular-nums; }
   .conta:empty { display: none; }
-  .dada .conta { color: #c4b5df; }
-  .marca i { position: absolute; inset: -7px; border: 1.5px solid #c4b5df; border-radius: 50%; opacity: 0; pointer-events: none; }
+  .dada .conta { color: #ecc07c; }
+  .marca i { position: absolute; inset: -7px; border: 1.5px solid #ecc07c; border-radius: 50%; opacity: 0; pointer-events: none; }
   .festa svg { animation: estrela-salta 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
   .festa .marca i { animation: estrela-anel 0.55s ease-out; }
   @keyframes estrela-salta { 0% { transform: scale(0.6) rotate(-24deg); } 55% { transform: scale(1.18) rotate(5deg); } 100% { transform: none; } }
@@ -54,7 +54,7 @@
   const ler = (k: string) => { try { return localStorage.getItem(k); } catch { return null; } };
   const guardar = (k: string, v: string | null) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* modo privado */ } };
 
-  document.addEventListener('astro:page-load', () => {
+  const ligar = () => {
     const casa = document.querySelector<HTMLElement>('[data-estrela]');
     if (!casa || casa.dataset.ligada) return;
     casa.dataset.ligada = 'true';
@@ -112,5 +112,6 @@
       }
       aGuardar = false;
     });
-  });
+  };
+  ligar();
 </script>

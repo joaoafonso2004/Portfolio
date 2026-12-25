@@ -1,412 +1,132 @@
 ---
-import Layout from '../../layouts/Layout.astro';
-import { Image } from 'astro:assets';
-import { PROJECTS } from '../../data/projects';
-import Navbar from '../../components/Navbar.astro';
-import Footer from '../../components/Footer.astro';
-import AppDownloads from '../../components/AppDownloads.astro';
-import { APPS } from '../../data/apps';
-import DuotoneCaseStudy from '../../components/DuotoneCaseStudy.astro';
+/**
+ * A página de um projeto, com endereço próprio. É a mesma que abre dentro do filme (os textos
+ * e as secções vêm de `public/filme/js/ficha.js`), mas sem carregar o 3D: no topo, em vez da
+ * cena ao vivo, está um plano dela já filmado, em `public/filme/cena`.
+ */
+import { SITE_URL } from '../../data/apps';
+import { FICHAS, SITIO } from '../../lib/fichas';
+import EstrelaDoProjeto from '../../components/EstrelaDoProjeto.astro';
+import GravacoesDuotone from '../../components/GravacoesDuotone.astro';
 
-export async function getStaticPaths() {
-  return PROJECTS.map((project) => ({
-    params: { slug: project.slug },
-    props: { project },
-  }));
+export function getStaticPaths() {
+  return FICHAS.map((f, i) => ({ params: { slug: f.slug }, props: { i } }));
 }
 
-const { project } = Astro.props;
+const { i } = Astro.props;
+const f = FICHAS[i];
+const seguinte = FICHAS[(i + 1) % FICHAS.length];
+const duotone = f.id === 'duotone';
+const endereco = `${SITE_URL}/work/${f.slug}`;
+const titulo = `${f.name}, João Afonso`;
+const capa = `${SITE_URL}/filme/cena/${f.id}-og.jpg`;
 
-// Get 3 other random projects for "More to Discover"
-const otherProjects = PROJECTS.filter((p) => p.slug !== project.slug)
-  .sort(() => 0.5 - Math.random())
-  .slice(0, 3);
-
-const isDeviceGallery = project.galleryDevice === true;
-const tallHero = project.heroCrop === 'tall';
-const inDevelopment = project.status === 'in-development';
-// Uma app publicada ganha os botões de download aqui, e não só na homepage.
-const app = APPS.find((a) => a.projectSlug === project.slug);
+// Moradas da página antiga do Duotone: quem as guardou continua a chegar ao sítio certo.
+let corpo = f.html();
+let depois = '';
+if (duotone) {
+  const troca = (de: string, para: string) => {
+    if (corpo.split(de).length !== 2) throw new Error(`ficha.js mudou, já não encontro: ${de}`);
+    corpo = corpo.replace(de, para);
+  };
+  troca('<section class="film"', '<section class="film" id="duotone-film"');
+  troca('<section class="eq"', '<section class="eq" id="duotone-equalizer"');
+  troca('<section class="get"', '<section class="get" id="duotone-download"');
+  troca('data-get>', 'data-get id="get">');
+  troca('install yourself.</p>', 'install yourself. You can bring your playlists over from Spotify and YouTube.</p>');
+  // as gravações entram a seguir aos ecrãs
+  const corte = corpo.indexOf('</section>', corpo.indexOf('<section class="rail pin"')) + '</section>'.length;
+  depois = corpo.slice(corte);
+  corpo = corpo.slice(0, corte);
+}
+const plano = (id: string) => ({ h: `/filme/cena/${id}-h`, v: `/filme/cena/${id}-v` });
+const [p, q] = [plano(f.id), plano(seguinte.id)];
 ---
 
-<Layout title={`${project.title} — João Afonso`} description={project.description}>
-  <Navbar />
-
-  <main
-    class="section-x relative z-10 mx-auto min-h-screen max-w-7xl pb-20 pt-[calc(var(--nav-h)+var(--safe-t)+2.5rem)] md:pt-32"
-  >
-    {project.slug === 'duotone' ? <DuotoneCaseStudy project={project} app={app} /> : <>
-    <!-- Header -->
-    <header class="animate-fade-in mb-12 md:mb-20">
-      <a
-        href="/#work"
-        class="tap mb-7 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.18em] text-muted transition-colors duration-300 hover:text-accent md:mb-9"
-      >
-        <span aria-hidden="true">←</span> All work
-      </a>
-
-      <div class="flex flex-col justify-between gap-8 md:flex-row md:items-end md:gap-6">
-        <div>
-          <div class="mb-3 flex flex-wrap items-center gap-x-3 gap-y-2 md:mb-4">
-            <span class="block font-mono text-[10px] uppercase tracking-[0.18em] text-accent">
-              {project.category}
-            </span>
-            {inDevelopment && (
-              <span class="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 font-mono text-[9px] uppercase leading-none tracking-[0.16em] text-paper">
-                <span class="h-1 w-1 rounded-full bg-accent" aria-hidden="true" />
-                In development
-              </span>
-            )}
-          </div>
-          <h1
-            class="font-display text-[clamp(2.35rem,11vw,5.5rem)] font-semibold uppercase leading-[0.95] tracking-[-0.02em]"
-          >
-            {project.title}
-          </h1>
-        </div>
-
-        <div class="flex flex-col gap-6 md:w-1/3">
-          <p class="text-[0.95rem] leading-relaxed text-muted sm:text-base">
-            {project.description}
-          </p>
-
-          {project.stats && project.stats.length > 0 && (
-            <div
-              class="my-1 grid grid-cols-3 gap-3 border-y border-white/10 py-5 sm:gap-4 md:my-2 md:py-4"
-              data-stats
-              data-itch-id={project.itchGameId}
-            >
-              {project.stats.map((stat) => (
-                <div class="flex flex-col gap-1">
-                  <span
-                    class="stat-value font-display text-xl font-medium tracking-tight text-paper sm:text-2xl"
-                    data-value={stat.value}
-                    data-live={stat.live}
-                  >
-                    0
-                  </span>
-                  <span class="font-mono text-[9px] uppercase leading-relaxed tracking-[0.14em] text-muted">
-                    {stat.label}
-                  </span>
-                </div>
-              ))}
-            </div>
-          )}
-
-          {app && <AppDownloads app={app} />}
-
-          {/* Full width on a phone: two auto-width pills wrap into a ragged
-              stack, and each one ends up under the comfortable touch height. */}
-          {(project.live || project.github) && (
-          <div class="mt-1 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
-            {project.live && (
-              <a
-                href={project.live}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group inline-flex min-h-[2.75rem] items-center justify-center gap-2 rounded-full bg-paper px-6 py-3 font-mono text-[11px] font-medium uppercase tracking-[0.15em] text-ink transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-[0_8px_16px_-6px_rgba(255,255,255,0.15)] sm:w-fit sm:justify-start"
-              >
-                Visit Live
-                <svg class="h-3 w-3 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M1 13L13 1M13 1H4M13 1V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              </a>
-            )}
-            {project.github && (
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="group inline-flex min-h-[2.75rem] items-center justify-center gap-2 rounded-full border border-paper px-6 py-3 font-mono text-[11px] font-medium uppercase tracking-[0.15em] text-paper transition-all duration-300 hover:-translate-y-1 hover:bg-paper hover:text-ink hover:shadow-[0_8px_16px_-6px_rgba(255,255,255,0.15)] sm:w-fit sm:justify-start"
-              >
-                GitHub
-                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12C2 16.418 4.865 19.865 8.839 21.108C9.339 21.2 9.5 20.89 9.5 20.627C9.5 20.395 9.49 19.645 9.485 18.825C6.703 19.429 6.115 17.65 6.115 17.65C5.66 16.495 5.006 16.185 5.006 16.185C4.1 15.565 5.076 15.578 5.076 15.578C6.079 15.648 6.606 16.606 6.606 16.606C7.498 18.136 8.948 17.694 9.537 17.439C9.627 16.772 9.898 16.331 10.198 16.082C7.978 15.829 5.642 14.97 5.642 11.233C5.642 10.169 6.022 9.298 6.643 8.608C6.543 8.355 6.208 7.362 6.738 6.027C6.738 6.027 7.553 5.766 9.494 7.079C10.268 6.864 11.135 6.756 12 6.752C12.864 6.756 13.731 6.864 14.507 7.079C16.446 5.766 17.26 6.027 17.26 6.027C17.792 7.362 17.458 8.355 17.359 8.608C17.981 9.298 18.359 10.169 18.359 11.233C18.359 14.981 16.019 15.825 13.791 16.072C14.167 16.396 14.502 17.034 14.502 18.017C14.502 19.426 14.489 20.564 14.489 20.89C14.489 21.118 14.647 21.433 15.158 21.334C19.13 20.083 22 16.626 22 12.5C22 6.977 17.523 2.5 12 2.5V2Z"/>
-                </svg>
-              </a>
-            )}
-          </div>
-          )}
-        </div>
-      </div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <style is:inline>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }</style>
+    <title>{titulo}</title>
+    <meta name="description" content={f.what} />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href={endereco} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={f.what} />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content={endereco} />
+    <meta property="og:image" content={capa} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" />
+    <link rel="stylesheet" href="/filme/css/filme.css" />
+    <link rel="stylesheet" href="/filme/css/ficha.css" />
+    <link rel="stylesheet" href="/filme/css/pagina.css" />
+    <noscript><style is:inline>#b-ind, #b-som, .crack img, .bt[type="button"] { display: none } .crack figure, .crack figcaption, .deep p { opacity: 1 }</style></noscript>
+  </head>
+  <body class="pagina">
+    <header id="topo">
+      <a href="/" id="nome">João Afonso</a>
+      <nav><button type="button" id="b-som" aria-pressed="false">Sound</button><button type="button" id="b-ind" aria-expanded="false" aria-controls="indice">Work</button><a href="/">Back<i> to the film</i></a></nav>
     </header>
 
-    {/* Edge to edge on a phone: the gutter costs 40px of a 375px-wide poster
-        for no benefit, and the bleed is what makes it read as a hero. */}
-    <div
-      data-morph-target
-      class:list={[
-        'animate-fade-in animation-delay-200 relative mb-16 overflow-hidden bg-coal',
-        '-mx-[max(var(--gutter),var(--safe-l))] w-[calc(100%+2*max(var(--gutter),var(--safe-l)))]',
-        'sm:mx-0 sm:w-full sm:rounded-lg md:mb-20',
-        tallHero ? 'aspect-[4/5] sm:aspect-video' : project.poster ? 'aspect-[4/3] sm:aspect-video' : 'aspect-video',
-      ]}
-    >
-      {project.poster && (
-        <Image
-          src={project.poster}
-          alt={project.title}
-          widths={[480, 768, 1080]}
-          sizes="100vw"
-          class="absolute inset-0 h-full w-full object-cover sm:hidden"
-        />
-      )}
-      <Image
-        src={project.img}
-        alt={project.title}
-        widths={[480, 768, 1280, 1600]}
-        sizes="(max-width: 767px) 100vw, (max-width: 1280px) 92vw, 1200px"
-        class:list={['absolute inset-0 h-full w-full object-cover', project.poster && 'hidden sm:block']}
-      />
-      {project.video && (
-        <>
-          <video
-            data-hero-video
-            aria-label={`${project.title}: video preview`}
-            src={project.video}
-            autoplay
-            muted
-            loop
-            playsinline
-            class="absolute inset-0 h-full w-full object-cover"
-          />
-          <div class="pointer-events-none absolute inset-x-0 bottom-0 z-20 flex items-center justify-end gap-2 p-4 sm:p-6">
-            <button
-              type="button"
-              data-hero-sound-toggle
-              aria-label="Toggle sound"
-              class="tap pointer-events-auto inline-flex items-center gap-2 rounded-full border border-white/20 bg-ink/75 px-3.5 py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-paper shadow-lg backdrop-blur-md transition-all duration-300 hover:border-accent hover:text-accent hover:bg-ink/90"
-            >
-              <svg data-icon-muted class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                <line x1="23" y1="9" x2="17" y2="15" />
-                <line x1="17" y1="9" x2="23" y2="15" />
-              </svg>
-              <svg data-icon-unmuted class="hidden h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
-              </svg>
-              <span data-sound-label>Sound off</span>
-            </button>
-            <button
-              type="button"
-              data-hero-fullscreen
-              aria-label="Fullscreen"
-              class="tap pointer-events-auto hidden sm:inline-flex items-center justify-center rounded-full border border-white/20 bg-ink/75 p-2 text-paper shadow-lg backdrop-blur-md transition-all duration-300 hover:border-accent hover:text-accent hover:bg-ink/90"
-            >
-              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
-              </svg>
-            </button>
-          </div>
-        </>
-      )}
-    </div>
-
-
-    <!-- Gallery -->
-    {project.gallery && project.gallery.length > 0 && (
-      <section class="animate-fade-in animation-delay-400 mb-24 md:mb-32">
-        <div class="mb-8 flex items-baseline justify-between gap-4 border-b border-white/10 pb-4">
-          <h2 class="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Gallery</h2>
-          {isDeviceGallery && (
-            <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-muted md:hidden">
-              Swipe <span class="text-accent">→</span>
-            </span>
-          )}
+    <main id="ficha" data-projeto={f.id}>
+      <section class="fh cena">
+        <div class="plano" data-cena={f.id}>
+          <picture>
+            <source media="(max-aspect-ratio:1/1)" srcset={`${p.v}.webp`} />
+            <img src={`${p.h}.webp`} alt="" fetchpriority="high" />
+          </picture>
         </div>
-
-        {isDeviceGallery ? (
-          /* Uma rail com molduras no telemóvel, a mesma grelha de sempre no
-             desktop. Um único conjunto de imagens: o CSS é que troca de
-             composição, por isso nada é descarregado duas vezes. */
-          <>
-            <div class="rail md:!m-0 md:grid md:grid-cols-3 md:items-start md:gap-10 md:overflow-visible md:!p-0 md:[&::after]:content-none" data-rail="gallery">
-              {project.gallery.map((img, index) => (
-                <figure class="device group relative w-[min(66vw,270px)] md:w-auto md:overflow-hidden md:rounded-lg md:bg-coal">
-                  <div class="device-screen">
-                    <Image
-                      src={img}
-                      alt={`${project.title} — screen ${index + 1} of ${project.gallery.length}`}
-                      widths={[320, 480, 640, 900]}
-                      sizes="(max-width: 767px) 66vw, 30vw"
-                      class="block h-auto w-full transition-all duration-700 md:group-hover:scale-105 md:group-hover:brightness-110"
-                    />
-                  </div>
-                  <div class="pointer-events-none absolute inset-0 hidden bg-paper/5 opacity-0 transition-opacity duration-700 md:block md:group-hover:opacity-100" />
-                </figure>
-              ))}
-            </div>
-            <div class="rail-dots mt-7 md:hidden" data-rail-dots="gallery" aria-hidden="true">
-              {project.gallery.map(() => <span class="rail-dot" />)}
-            </div>
-          </>
-        ) : (
-          <div class={`grid grid-cols-1 gap-4 sm:gap-5 md:gap-10 items-start ${project.galleryLayout === 'grid-3' ? 'md:grid-cols-3' : 'md:grid-cols-2'}`}>
-            {project.gallery.map((img, index) => {
-              let colSpanClass = '';
-              if (project.galleryLayout !== 'grid-3') {
-                const isFullWidth = index === 0 || (index === project.gallery.length - 1 && index % 2 !== 0);
-                if (isFullWidth) colSpanClass = 'md:col-span-2';
-              }
-              return (
-                <div class={`group relative overflow-hidden rounded-lg bg-coal ${colSpanClass}`}>
-                  <Image
-                    src={img}
-                    alt={`${project.title} gallery image ${index + 1}`}
-                    widths={[480, 768, 1200]}
-                    sizes="(max-width: 767px) 100vw, 45vw"
-                    class="block h-auto w-full transition-all duration-700 group-hover:scale-105 group-hover:brightness-110"
-                  />
-                  <div class="pointer-events-none absolute inset-0 bg-paper/5 opacity-0 transition-opacity duration-700 group-hover:opacity-100"></div>
-                </div>
-              );
-            })}
-          </div>
-        )}
+        <div class="fh-t">
+          <h1>{f.name}</h1>
+          <div class="fa"><p>{f.what}</p>{f.made && <p class="mk"><b>Made with</b>{f.made}</p>}</div>
+          <div class="ls"><Fragment set:html={f.links} />{duotone && <EstrelaDoProjeto />}<a class="vivo" href={`/#${f.id}`}>See it live in 3D</a></div>
+        </div>
       </section>
-    )}
 
-    </>}
+      <Fragment set:html={corpo} />
+      {duotone && <GravacoesDuotone />}
+      <Fragment set:html={depois} />
 
-    <!-- More to Discover -->
-    <section class="border-t border-white/10 pb-10 pt-16 md:pt-20">
-      <h2 class="mb-9 text-center font-display text-[clamp(1.85rem,7vw,3rem)] font-semibold uppercase leading-none tracking-[-0.01em] md:mb-10">
-        More to Discover
-      </h2>
-      <div class="grid grid-cols-1 gap-7 sm:grid-cols-3 sm:gap-6">
-        {otherProjects.map((p) => (
-          <a href={`/work/${p.slug}`} class="group block cursor-pointer">
-            <div class="relative mb-4 aspect-[16/10] overflow-hidden rounded-lg bg-coal sm:aspect-[4/3]">
-              <div class="absolute inset-0 h-full w-full" data-parallax>
-                <Image
-                  src={p.poster ?? p.img}
-                  alt={p.title}
-                  widths={[320, 480, 768]}
-                  sizes="(max-width: 639px) 100vw, 32vw"
-                  class="h-full w-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105 group-hover:opacity-100"
-                />
-              </div>
-              <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
-            </div>
-            <h3 class="font-display text-lg font-medium uppercase tracking-tight transition-transform duration-500 group-hover:translate-x-2 sm:text-xl">
-              {p.title}
-            </h3>
-            <span class="mt-1 block font-mono text-[10px] uppercase leading-relaxed tracking-[0.15em] text-accent transition-transform delay-75 duration-500 group-hover:translate-x-2">
-              {p.category}{p.status === 'in-development' && ' · In development'}
-            </span>
-          </a>
-        ))}
-      </div>
-    </section>
-  </main>
+      <section class="fh nx cena">
+        <div class="plano" data-cena={seguinte.id}>
+          <picture>
+            <source media="(max-aspect-ratio:1/1)" srcset={`${q.v}.webp`} />
+            <img src={`${q.h}.webp`} alt="" loading="lazy" />
+          </picture>
+        </div>
+        <div class="fh-t">
+          <p class="nm">Next</p>
+          <h2>{seguinte.name}</h2>
+          <p class="ls"><a class="bt" href={`/work/${seguinte.slug}`} data-seguinte>See the project</a><button class="bt of" type="button" data-lista>All ten</button></p>
+        </div>
+      </section>
+    </main>
 
-  <Footer />
-</Layout>
+    <footer class="pe">
+      <a href="/#contact">Write to me</a>
+      <a href="mailto:joaorsafonsoapple@gmail.com">joaorsafonsoapple@gmail.com</a>
+      <a href="https://github.com/joaoafonso2004" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.instagram.com/joao.afonso31/" target="_blank" rel="noopener">Instagram</a>
+      <a href="/privacy">Privacy</a>
+    </footer>
 
-<script>
-  import { gsap } from 'gsap';
+    <nav id="indice" aria-label="Work" hidden>
+      <ol>{FICHAS.map((x) => <li><a href={`/work/${x.slug}`} aria-current={x.id === f.id ? 'page' : undefined}>{x.name}</a></li>)}</ol>
+    </nav>
 
-  /** Formata para o estilo do painel: 912, 1.2k, 3.4k. */
-  function format(v: number, forceK: boolean) {
-    if (forceK || v >= 1000) return (v / 1000).toFixed(1).replace('.0', '') + 'k';
-    return Math.round(v).toString();
-  }
-
-  /**
-   * Vai buscar as estatísticas ao vivo do itch.io, mas nunca faz a página
-   * esperar por elas: ao fim de 2,5 s desiste e deixa entrar os valores
-   * escritos à mão. Um itch.io lento deixaria os contadores a zero, que é pior
-   * do que um número de ontem.
-   */
-  async function fetchLive(gameId: string) {
-    try {
-      const res = await fetch(`/api/itch?id=${encodeURIComponent(gameId)}`, {
-        signal: AbortSignal.timeout(2500),
-      });
-      if (!res.ok) return null;
-      const data = await res.json();
-      return data && typeof data === 'object' && !data.error ? data : null;
-    } catch {
-      return null; // Falha em silêncio: os valores manuais chegam.
-    }
-  }
-
-  document.addEventListener('astro:page-load', async () => {
-    const heroVid = document.querySelector<HTMLVideoElement>('[data-hero-video]');
-    const soundToggle = document.querySelector<HTMLButtonElement>('[data-hero-sound-toggle]');
-    const fsToggle = document.querySelector<HTMLButtonElement>('[data-hero-fullscreen]');
-
-    if (heroVid && soundToggle) {
-      const mutedIcon = soundToggle.querySelector('[data-icon-muted]');
-      const unmutedIcon = soundToggle.querySelector('[data-icon-unmuted]');
-      const label = soundToggle.querySelector('[data-sound-label]');
-
-      soundToggle.addEventListener('click', () => {
-        heroVid.muted = !heroVid.muted;
-        if (heroVid.muted) {
-          mutedIcon?.classList.remove('hidden');
-          unmutedIcon?.classList.add('hidden');
-          if (label) label.textContent = 'Sound off';
-        } else {
-          mutedIcon?.classList.add('hidden');
-          unmutedIcon?.classList.remove('hidden');
-          if (label) label.textContent = 'Sound on';
-        }
-      });
-    }
-
-    if (heroVid && fsToggle) {
-      fsToggle.addEventListener('click', () => {
-        if (document.fullscreenElement) {
-          document.exitFullscreen().catch(() => {});
-        } else {
-          heroVid.requestFullscreen().catch(() => {});
-        }
-      });
-    }
-
-    const container = document.querySelector<HTMLElement>('[data-stats]');
-    if (!container) return;
-
-    const stats = Array.from(container.querySelectorAll<HTMLElement>('.stat-value'));
-    if (stats.length === 0) return;
-
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    const gameId = container.dataset.itchId;
-    const wantsLive = stats.some((el) => el.dataset.live);
-    const live = gameId && wantsLive ? await fetchLive(gameId) : null;
-
-    stats.forEach((el) => {
-      // O campo ao vivo ganha ao valor escrito à mão; sem ele, ou sem resposta
-      // da API, fica o último valor conhecido.
-      const key = el.dataset.live;
-      const liveValue = key && live ? live[key] : undefined;
-      const targetStr = typeof liveValue === 'number' ? String(liveValue) : el.dataset.value || '0';
-
-      const isK = targetStr.toLowerCase().includes('k');
-      let targetNum = parseFloat(targetStr.replace(/[^0-9.]/g, ''));
-
-      if (isNaN(targetNum)) return;
-      if (isK) targetNum *= 1000;
-
-      if (reduced) {
-        el.textContent = format(targetNum, isK);
-        return;
-      }
-
-      const obj = { v: 0 };
-      gsap.to(obj, {
-        v: targetNum,
-        duration: 2.5,
-        ease: 'power3.out',
-        delay: 0.3,
-        onUpdate: () => {
-          el.textContent = format(obj.v, isK);
-        },
-      });
-    });
-  });
-</script>
+    <script is:inline define:vars={{ SITIO }}>window.SITIO = SITIO;</script>
+    <script is:inline src="/filme/js/motor.js"></script>
+    <script is:inline src="/filme/js/som.js"></script>
+    <script is:inline src="/filme/js/gl.js"></script>
+    <script is:inline src="/filme/js/ficha.js"></script>
+    <script is:inline src="/filme/js/pagina.js"></script>
+  </body>
+</html>

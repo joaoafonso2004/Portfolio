@@ -1,0 +1,24 @@
+---
+/** As gravações reais da app no iPhone. Os ficheiros e os cartazes estão em `duotone-demos.ts`. */
+import { duotoneDemos as d } from '../data/duotone-demos';
+
+const lista = [
+  { demo: d.hero, t: 'The cover', p: 'It floats while the song plays and lends its colour to the screen.' },
+  { demo: d.player, t: 'Lyrics on the back', p: 'Turn the cover over and the words are there.' },
+  { demo: d.equalizer, t: 'Your sound', p: 'Presets, ten bands, and a speed from 0.5× to 2×.' },
+  { demo: d.artist, t: 'One artist, all of it', p: 'New releases, songs, albums and collaborations.' },
+  { demo: d.social, t: 'Send it to someone', p: 'The names and photos are blurred for this recording.' },
+];
+---
+
+<section class="grav" id="duotone-player" style="background:#08080a;color:#efefec">
+  <div class="wrap"><h2>Recorded on an iPhone</h2></div>
+  <div class="gr">
+    {lista.map(({ demo, t, p }) => demo && (
+      <figure>
+        <div class="ph"><video class="v" src={demo.src} poster={demo.poster} width="384" height="848" muted loop playsinline preload="none" aria-label={`${t}, recorded in Duotone for iPhone`}></video></div>
+        <figcaption><b>{t}</b>{p}</figcaption>
+      </figure>
+    ))}
+  </div>
+</section>

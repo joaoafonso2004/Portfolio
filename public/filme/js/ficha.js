@@ -7,7 +7,7 @@ const el=$('#ficha'),F=()=>el.getBoundingClientRect().top,VH=()=>el.clientHeight
 const pin=e=>{const r=e.getBoundingClientRect();return cl(-(r.top-F())/Math.max(1,r.height-VH()))},near=e=>{const r=e.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
 const G='https://github.com/joaoafonso2004/',ST=window.SITIO,ext='target="_blank" rel="noopener"';
 const btn=(t,u,o)=>`<a class="bt${o?' of':''}" href="${u}" ${u[0]==='#'?'data-ir':ext}>${t}</a>`;
-const vid=(n,l)=>`<video class="v" src="/work/${n}.mp4" muted loop playsinline preload="metadata" aria-label="${l}"></video>`;
+const vid=(n,l)=>`<video class="v" src="/work/${n}.mp4" poster="/filme/img/v-${n}.webp" muted loop playsinline preload="metadata" aria-label="${l}"></video>`;
 const sec=(c,bg,fg,h)=>`<section class="${c}" style="background:${bg};color:${fg}">${h}</section>`;
 const two=(h,ps)=>`<div class="wrap tx"><h2>${h}</h2><div>${ps.map(p=>`<p>${p}</p>`).join('')}</div></div>`;
 const img=(s,w,h,a)=>`<div class="wrap"><img class="shot" width="${w}" height="${h}" src="/filme/img/${s}.webp" alt="${a}" loading="lazy"></div>`;
@@ -58,7 +58,7 @@ const P={
  +sec('',...NIGHT,two('Start it on the phone. Finish it on the PC.',['Both apps know what the other is playing. Pick the PC from your phone and the music moves over, queue and position included.','The Windows app has the same library, a mini player that stays on top, and lyrics on the back of the cover.'])+`<div class="wrap duo"><img class="shot" width="1800" height="1102" src="/filme/img/d-win2.webp" alt="An album in Duotone for Windows" loading="lazy"><img class="shot" width="1800" height="964" src="/filme/img/d-win.webp" alt="Now playing in Duotone for Windows" loading="lazy"></div>`+two('Music with people in it.',['Send a song and it opens on their side. See what friends are playing, or start a session and listen to the same thing at the same time.','Prefer to be left alone? Private listening hides it from everyone.']))
  +sec('get',...PAPER,`<div class="wrap" data-get><h2>Get Duotone</h2><p class="big">Free, no ads. It isn't on the App Store, so the iPhone version is a file you install yourself.</p><p class="ls">${btn(`iPhone ${ST.ios.v}, ${ST.ios.mb} MB`,ST.ios.url)}${btn(`Windows ${ST.windows.v}, ${ST.windows.mb} MB`,ST.windows.url)}${btn('All versions',G+'duotone/releases',1)}</p></div>`+num([[ST.ouvintes+'+','listeners'],['100K+','page views']])),
  mount(e){
-  const fv=$('.film video',e),fb=$('.film button',e);fb.onclick=()=>{const liga=fv.muted||fv.paused;if(liga){const q=document.querySelector('#b-som');if(q.getAttribute('aria-pressed')==='true')q.click();fv.muted=false;fv.currentTime=0;fv.play().catch(()=>{})}else{fv.muted=true;if(calm)fv.pause()}fb.setAttribute('aria-pressed',liga);fb.textContent=liga?'Turn the sound off':calm?'Play it with sound':'Turn the sound on'};
+  const fv=$('.film video',e),fb=$('.film button',e);for(const n of['play','pause','volumechange'])fv.addEventListener(n,()=>SOM.cala(!fv.muted&&!fv.paused));fb.onclick=()=>{const liga=fv.muted||fv.paused;if(liga){fv.muted=false;fv.currentTime=0;fv.play().catch(()=>{})}else{fv.muted=true;if(calm)fv.pause()}fb.setAttribute('aria-pressed',liga);fb.textContent=liga?'Turn the sound off':calm?'Play it with sound':'Turn the sound on'};
   const COV=[[[.10,.05,.36],[.93,.20,.32],[.30,.36,1.]],[[.04,.09,.12],[.36,.55,.63],[.95,.72,.32]],[[.20,.42,.60],[.60,.83,.93],[1.,.80,.36]]];let c=COV.map(x=>[...x])[0].map(x=>[...x]),to=COV[0];const g=EQ.map(()=>0),gt=EQ.map(()=>0);
   const silk=quad($('.silk',e),`uniform float g[10];uniform vec3 a,b,c;
    float H(vec2 p){float w=p.x*1.25+p.y*.62;w+=.34*sin(p.y*1.7+t*.17)+.20*sin(p.x*2.3-t*.13+p.y);float s=0.,f=1.15;for(int i=0;i<10;i++){float A=pow(f,-1.18)*exp(g[i]*.115);s+=A*sin(w*f*2.+float(i)*2.4+t*(.10+.03*float(i))+.8*sin(p.y*(1.+.35*float(i))+float(i)*1.7));f*=1.62;}return s;}
@@ -87,7 +87,7 @@ const P={
   bt.onclick=()=>{try{ac??=new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch{}on=true;end=0;place();ea.classList.add('go');n.textContent='0 of 5'};
   const mv=ev=>{const r=cv.getBoundingClientRect();pt=[(ev.clientX-r.left)/r.width,(ev.clientY-r.top)/r.height]};cv.addEventListener('pointermove',mv);cv.addEventListener('pointerdown',mv);
   cv.addEventListener('click',()=>{if(end===1&&Math.hypot(pt[0]-.5,(pt[1]-.5)*.6)<.12){end=2;n.textContent='The exit is open.';tick(0,0,110);tick(0,0,164)}});
-  const f=(dt,now)=>{if(near(s)){const p=pin(s)*2.99;I.forEach((m,i)=>{const k=p-i,z=i===2&&k>0?1+k*.22:Math.exp(k*2.5),o=i?ss(-.62,-.30,k):1;m.style.transform=`scale(${Math.max(.02,i?z*1.0:1+k*.9)})`;m.style.opacity=o*(i<2?1-ss(.86,1,k):1);T[i].style.opacity=ss(-.05,.12,k)*(1-(i<2?ss(.42,.6,k):0))})}
+  let ouve=false;const f=(dt,now)=>{if(ouve!==(on&&near(ea)))SOM.cala(ouve=!ouve);if(near(s)){const p=pin(s)*2.99;I.forEach((m,i)=>{const k=p-i,z=i===2&&k>0?1+k*.22:Math.exp(k*2.5),o=i?ss(-.62,-.30,k):1;m.style.transform=`scale(${Math.max(.02,i?z*1.0:1+k*.9)})`;m.style.opacity=o*(i<2?1-ss(.86,1,k):1);T[i].style.opacity=ss(-.05,.12,k)*(1-(i<2?ss(.42,.6,k):0))})}
    if(!near(ea))return;const d=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==Math.round(w*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}x.setTransform(d,0,0,d,0,0);x.fillStyle='#0a0a07';x.fillRect(0,0,w,h);
    const X=pt[0]*w,Y=pt[1]*h;if(on&&!end){let b=null,bd=9;for(const c of cans)if(!c.f){const k=Math.hypot((c[0]-pt[0])*w,(c[1]-pt[1])*h)/Math.max(w,h);if(k<bd){bd=k;b=c}}
     const c=cl(bd/.42);if(now>nx){nx=now+110+950*c**1.15;R.push([X,Y,0,1-c]);tick(c,(b[0]-pt[0])*3)}
@@ -96,7 +96,7 @@ const P={
    for(const c of cans)if(c.f){const a=c[0]*w,b=c[1]*h;x.fillStyle='#8d8747';x.beginPath();x.ellipse(a,b+7,24,13,0,0,7);x.fill();x.fillStyle='#e8e2a0';x.beginPath();x.ellipse(a,b,24,13,0,0,7);x.fill();x.strokeStyle='#0a0a07';x.lineWidth=1.5;x.beginPath();x.ellipse(a,b,17,8.5,0,0,7);x.stroke()}
    if(end){const g=x.createRadialGradient(w/2,h/2,0,w/2,h/2,120);g.addColorStop(0,end===2?'#5dff8bbb':'#ff2a1fcc');g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,0,w,h);x.fillStyle=end===2?'#7dffa4':'#ff3b30';x.beginPath();x.arc(w/2,h/2,34+3*Math.sin(now/200),0,7);x.fill()}
    else if(on){x.fillStyle='#e8e2a0';x.beginPath();x.arc(X,Y,3.5,0,7);x.fill()}};
-  f.off=()=>{ac?.close?.();ac=null};return f}},
+  f.off=()=>{ac?.close?.();ac=null;SOM.cala(false)};return f}},
 'jarvis':{name:'JARVIS',fi:quadro(0),fita:1,
  what:'A voice assistant that lives on my Windows PC. It listens for its name, does the job and answers out loud.',made:'Tauri, React, TypeScript, Node, Whisper, Piper, Ollama, Claude',links:btn('Code',G+'JARVIS'),
  html:()=>sec('jv','#05090b','#e2f5ef',`<div class="wrap"><h2>Ask it something.</h2><p class="big">These are its real routing rules, running in your browser. They decide who answers, and say why. It won't open your Spotify, I promise.</p>

@@ -36,7 +36,7 @@
  const para=()=>{if(!play)return;play=false;$('#b-play').setAttribute('aria-pressed',false);$('#b-play').textContent='Play'};
  $('#b-play').onclick=()=>{if(play)return para();fecha();if(t>FIM-1){vai(0);return setTimeout(()=>$('#b-play').click(),700)}play=true;$('#b-play').setAttribute('aria-pressed',true);$('#b-play').textContent='Pause'};
  ['wheel','touchstart'].forEach(e=>addEventListener(e,x=>{if(!x.target.closest?.('#topo'))para()},{passive:true}));
- $('#b-som').onclick=()=>{$('#b-som').setAttribute('aria-pressed',SOM.troca())};
+ SOM.botao($('#b-som'));
  const fecha=()=>{if(ind.hidden)return;ind.hidden=true;esp=null;$('#b-ind').setAttribute('aria-expanded',false);$('#b-ind').textContent='Work'};
  $('#b-ind').onclick=()=>{if(!ind.hidden)return fecha();para();ind.hidden=false;ind.scrollTop=0;$('#b-ind').setAttribute('aria-expanded',true);$('#b-ind').textContent='Close'};
  addEventListener('keydown',e=>{if(e.key==='Escape'){if(!ind.hidden)fecha();else if(FICHA.aberta)ir('')}if(FICHA.aberta)return;if(e.target.closest?.('input,textarea,select,button,a'))return;if(e.key===' '){e.preventDefault();$('#b-play').click()}if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const d=e.key==='ArrowRight'?1:-1,i=K.cl(cp+d,0,CAP.length-1);vai(CAP[i][2])}});
@@ -88,7 +88,7 @@
   olh.forEach((o,i)=>{const e=58*oa,c=`M-96 0Q0 ${-e*1.75} 96 0Q0 ${e*1.75} -96 0Z`;o.a.setAttribute('d',c);o.b.setAttribute('d',c);o.p.setAttribute('d',c);o.g.children[0].setAttribute('transform',`translate(${px} ${py})`);o.g.children[1].setAttribute('transform',`translate(${px+13} ${py-13})`);const x0=w/2+(i?1:-1)*lw*.86,y0=h/2,P=proj?.[i]||[x0,y0,1,0],k=cor;o.s.style.transform=`translate(${K.mix(x0,P[0],k)-lw/2}px,${K.mix(y0,P[1],k)-lw*.35}px) scale(${K.mix(1,P[2]*2/lw,k)}) rotate(${P[3]*k}deg)`})};requestAnimationFrame(olhos);
  const js=u=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>ko(Error(u));document.head.append(s)});
  (async()=>{try{const ini=performance.now();if('scrollRestoration'in history)history.scrollRestoration='manual';scrollTo(0,0);
-  const D=['retrato','relevo','lentes','corredor','deserto','areia0','rui','quartos',...['player','home','library','discover','eq'].map(k=>'d-'+k),...['blue','red','yellow','green','lime','orange'].map(k=>'lata-'+k),...['jarvis','mog','pizza','3d','radar'].map(k=>'p-'+k)];let n=0;
+  const D=['retrato','relevo','lentes','corredor','deserto','areia0','rui','quartos','clark',...['player','home','library','discover','eq'].map(k=>'d-'+k),...['blue','red','yellow','green','lime','orange'].map(k=>'lata-'+k),...['jarvis','mog','pizza','3d','radar'].map(k=>'p-'+k)];let n=0;
   const mais=p=>p.then(x=>{n++;pa=n/(D.length+1)*62;return x});
   const [T]=await Promise.all([mais(import('/filme/js/three.module.min.js')),...D.map(k=>mais(js(`/filme/js/dados/${k}.js`))),Promise.all([300,500,650,700,800].map(p=>document.fonts.load(p+' 100px Archivo'))).catch(()=>{})]);
   try{await K.arranca(T)}catch(e){console.error(e);$('#falha').hidden=false;return}

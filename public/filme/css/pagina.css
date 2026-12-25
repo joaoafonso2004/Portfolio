@@ -1,0 +1,37 @@
+/* as paginas /work/*, fora do filme: a mesma ficha, mas quem rola e' a pagina */
+::view-transition-group(*){animation-duration:.55s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+html{overflow-x:clip;scrollbar-width:thin;scrollbar-color:#5a564e #000;scroll-padding-top:var(--faixa)}html::-webkit-scrollbar{display:block;width:10px}html.preso{overflow:hidden}
+body.pagina{overflow:visible}
+.regua{position:absolute;top:0;left:-9px;width:1px;height:calc(100svh - var(--faixa));visibility:hidden}
+.pagina #topo{background:#000}
+.pagina #topo a:not(#nome){padding:12px 10px;min-height:44px;position:relative}.pagina #topo a:not(#nome)::after{content:"";position:absolute;left:10px;right:10px;bottom:9px;height:1.5px;background:var(--ouro);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--e)}
+@media(hover:hover){.pagina #topo a:hover::after{transform:none}}
+.pagina #topo i{font-style:normal}
+.pagina #ficha{position:relative;inset:auto;z-index:auto;overflow:visible;padding-top:var(--faixa)}
+.pagina .stage{top:var(--faixa)}
+.pagina .fh{touch-action:auto;user-select:auto;-webkit-user-select:auto;isolation:isolate}
+/* a mesma janela do filme: a cena ocupa o ecra todo e a barra tapa-lhe o topo */
+.plano{position:absolute;inset:calc(var(--faixa)*-1) 0 0;z-index:-1;overflow:hidden;background:#000}
+.fh:not(.nx) .plano{view-transition-name:plano}
+.plano picture,.plano video{position:absolute;inset:0;width:100%;height:100%;display:block}.plano img,.plano video{width:100%;height:100%;object-fit:cover;display:block}
+.plano video{opacity:0;transition:opacity .6s}.plano video.on{opacity:1}
+.nx .plano{inset:0}
+.vivo{align-self:center;padding:12px 4px;margin-left:8px;font-weight:600;font-size:17px;text-decoration:underline;text-decoration-color:var(--ouro);text-decoration-thickness:2px;text-underline-offset:6px}
+@media(hover:hover){.vivo:hover{color:var(--ouro)}}
+.som{margin-top:20px}
+.pe{display:flex;flex-wrap:wrap;gap:0 26px;align-items:center;min-height:var(--faixa);padding:10px var(--m);background:#000}.pe a{padding:11px 0;min-height:44px}.pe a:first-child{font-weight:640}.pe a:last-child{margin-left:auto}
+@media(hover:hover){.pe a:hover{color:var(--ouro)}}
+.pagina #indice{inset:var(--faixa) 0 0;z-index:8;background:#000c;overflow-y:auto}
+#indice a{display:inline-block;font-size:min(clamp(26px,4.4vw,66px),7.1vh);line-height:1.12;font-weight:640;font-stretch:112%;letter-spacing:-.035em;transition:opacity .3s,transform .5s var(--e);padding:.03em 0}#indice [aria-current]{color:var(--ouro)}
+@media(hover:hover){#indice ol:hover a{opacity:.55}#indice ol a:hover{opacity:1;transform:translateX(12px)}}
+.gr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(20px,3vw,56px);max-width:1480px;margin:clamp(40px,7vh,80px) auto 0;padding:0 calc(var(--m) + 8px)}
+.gr .ph{width:100%;height:auto;aspect-ratio:384/848;border-radius:clamp(18px,2.2vw,38px)}.gr .v{height:100%;aspect-ratio:auto;border-radius:0}
+.gr figcaption{font-size:16px;line-height:1.4;margin-top:26px}.gr b{display:block;font-weight:640;font-size:clamp(19px,1.5vw,25px);letter-spacing:-.025em;line-height:1.15;margin-bottom:6px}
+@media(max-width:820px){.gr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:var(--m);scrollbar-width:none;padding:10px calc(var(--m) + 8px)}.gr figure{flex:none;width:min(62vw,280px);scroll-snap-align:start}.gr .ph{border-radius:min(8.5vw,38px)}
+ .vivo{margin-left:0;font-size:16px}.pe a:last-child{margin-left:0}}
+@media(max-width:480px){.pagina #topo i{display:none}}
+.pagina :is(.eq,.ear) .stage{top:auto}
+@media(max-width:820px){.pagina .rail .stage{top:auto}}
+/* o grao do filme fica fora do video, que assim pesa um sexto */
+.plano::after{content:"";position:absolute;inset:-192px;background:url(/filme/img/grao.png);mix-blend-mode:overlay;opacity:.16;animation:grao .5s steps(1) infinite;pointer-events:none}
+@keyframes grao{0%{transform:none}20%{transform:translate(-71px,53px)}40%{transform:translate(88px,-97px)}60%{transform:translate(-120px,-34px)}80%{transform:translate(37px,121px)}}
