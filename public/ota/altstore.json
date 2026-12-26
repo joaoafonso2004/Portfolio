@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.6.0",
+          "date": "2026-12-26T16:56:13Z",
+          "localizedDescription": "Duotone for iPhone 9.6.0\n\nNew\n- The Everyone leaderboard now shows the whole Duotone community. Prefer not to be listed? Turn it off in Edit profile.\n- With Liquid Glass on, the search field is glass too, with the silk behind it.\n\nImproved\n- Songs you haven't downloaded start much faster.\n- Artist pages open faster, and right away the next time you visit.\n- Slow searches now finish instead of giving up.\n- Smoother scrolling and player.\n\nFixed\n- Search no longer shows \"Something went wrong\" for some searches.\n- Searching for some artists by a nickname (like \"ye\") now finds the right one.\n- With crossfade on, songs fade out even when the next one isn't ready.\n- AirPlay to an Apple TV now sends audio only, so songs should no longer stop before the end.\n- Your 2026 no longer comes back after you reinstall the app.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.5.0...ios-v9.6.0",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.0/Duotone.ipa",
+          "size": 29787402,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.5.0",
           "date": "2026-12-25T23:09:51Z",
           "localizedDescription": "Duotone for iPhone 9.5.0\n\nNew\n- A leaderboard with your friends, at the top of Social: who listened the most this week, this month or of all time, and the artists you all play the most. Tap anyone to open their profile.\n- An Everyone list, only for people who choose to join. You decide who sees you in Edit profile.\n\nImproved\n- Search for an artist and they come first, in a card with their photo, with their songs right below. The ones you already have are at the top.\n- It also works with half a name, a small typo or a name in another alphabet.\n\nFixed\n- Your customisation (button colours, player, cover, Home) now comes back right away after you reinstall the app.\n- If the artist didn't load in Search, it now tries again by itself.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.2...ios-v9.5.0",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.1/Duotone.ipa",
           "size": 29339297,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.2.0",
-          "date": "2026-12-22T07:22:55Z",
-          "localizedDescription": "Required update: versions before 9.2.0 stop working 6 hours after it's out.\n\nDuotone for iPhone 9.2.0\n\nNew\n- Profiles with a background photo are now made of fabric: the photo rolls up as you scroll, ripples when you touch it, and unrolls when you pull down.\n- Buttons are cut from silk, in the colours of the cover or of the profile you're on.\n- New metal play buttons, with three finishes to choose from in Customise.\n\nImproved\n- Now Playing, Search, Home, Discover, Liked Songs, Social and the other pages have a cleaner layout.\n- \"Your 2026\" moved from Home to your profile.\n- The song on a profile can now be paused, and picks up where it stopped.\n- Switches that are on are easier to see.\n- Icons and text sit in the centre of their buttons.\n\nFixed\n- Music could pause by itself a few seconds into a song.\n- The player could open without the 3D cover.\n- The Dynamic Island shows the Duotone symbol.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.1.1...ios-v9.2.0",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.0/Duotone.ipa",
-          "size": 29241225,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.5.0",
-      "versionDate": "2026-12-25T23:09:51Z",
-      "versionDescription": "Duotone for iPhone 9.5.0\n\nNew\n- A leaderboard with your friends, at the top of Social: who listened the most this week, this month or of all time, and the artists you all play the most. Tap anyone to open their profile.\n- An Everyone list, only for people who choose to join. You decide who sees you in Edit profile.\n\nImproved\n- Search for an artist and they come first, in a card with their photo, with their songs right below. The ones you already have are at the top.\n- It also works with half a name, a small typo or a name in another alphabet.\n\nFixed\n- Your customisation (button colours, player, cover, Home) now comes back right away after you reinstall the app.\n- If the artist didn't load in Search, it now tries again by itself.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.2...ios-v9.5.0",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.5.0/Duotone.ipa",
-      "size": 29747496
+      "version": "9.6.0",
+      "versionDate": "2026-12-26T16:56:13Z",
+      "versionDescription": "Duotone for iPhone 9.6.0\n\nNew\n- The Everyone leaderboard now shows the whole Duotone community. Prefer not to be listed? Turn it off in Edit profile.\n- With Liquid Glass on, the search field is glass too, with the silk behind it.\n\nImproved\n- Songs you haven't downloaded start much faster.\n- Artist pages open faster, and right away the next time you visit.\n- Slow searches now finish instead of giving up.\n- Smoother scrolling and player.\n\nFixed\n- Search no longer shows \"Something went wrong\" for some searches.\n- Searching for some artists by a nickname (like \"ye\") now finds the right one.\n- With crossfade on, songs fade out even when the next one isn't ready.\n- AirPlay to an Apple TV now sends audio only, so songs should no longer stop before the end.\n- Your 2026 no longer comes back after you reinstall the app.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.5.0...ios-v9.6.0",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.0/Duotone.ipa",
+      "size": 29787402
     }
   ],
   "news": []
