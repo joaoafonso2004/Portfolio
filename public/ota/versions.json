@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:14:05.433Z",
+  "generatedAt": "2026-12-26T16:48:44.167Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 29747496,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.5.0/Duotone.ipa",
-          "downloads": 41
+          "downloads": 48
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.5.0/Duotone.ipa"
       },
       "windows": {
-        "version": "9.5.0",
-        "tag": "win-v9.5.0",
-        "notes": "Duotone for Windows 9.5.0\n\nNew\n- The iPhone app has a leaderboard with your friends. Edit profile now lets you choose who sees you there.\n\nImproved\n- Search for an artist and they come first, in a card with their photo, with their songs right below. The ones you already have are at the top.\n- It also works with half a name, a small typo or a name in another alphabet.\n\nFixed\n- Your settings now come back right away after you reinstall the app or sign in on a new PC.\n- If the artist didn't load in Search, it now tries again by itself.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.4.2...win-v9.5.0",
-        "publishedAt": "2026-12-25T23:02:00Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.5.0",
+        "version": "9.6.0",
+        "tag": "win-v9.6.0",
+        "notes": "Duotone for Windows 9.6.0\n\nNew\n- The Everyone leaderboard in the iPhone app now shows the whole Duotone community. Prefer not to be listed? Turn it off in Edit profile.\n\nImproved\n- Artist pages open faster, and right away the next time you visit.\n- Slow searches now finish instead of giving up.\n\nFixed\n- You can reply and react to messages again: the buttons no longer disappear when you reach for them.\n- Search no longer shows an error for some searches.\n- Searching for some artists by a nickname (like \"ye\") now finds the right one.\n- Your 2026 no longer comes back after you reinstall the app.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.5.0...win-v9.6.0",
+        "publishedAt": "2026-12-26T16:47:10Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8844263,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.5.0/Duotone-Setup.exe",
-          "downloads": 27
+          "size": 8856232,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.0/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.5.0/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.0/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
