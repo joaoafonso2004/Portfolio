@@ -50,7 +50,7 @@ const P={
  what:'A music app for iPhone and Windows. Your library, your queue and your equaliser follow you from one to the other.',made:'React Native, Expo, Tauri, Supabase',links:btn('Get it','#get')+btn('Code',G+'duotone',1),
  html:()=>sec('film',...NIGHT,`<picture><source media="(max-width:820px)" srcset="/filme/img/duotone-seda-v-1440.webp 1440w,/filme/img/duotone-seda-v-2160.webp 2160w" sizes="100vw"><img srcset="/filme/img/duotone-seda-h-2560.webp 2560w,/filme/img/duotone-seda-h-3840.webp 3840w" sizes="106vw" src="/filme/img/duotone-seda-h-2560.webp" alt=""></picture><div class="fi-t"><h2>The film</h2><button class="bt" type="button" aria-pressed="false">${calm?'Play it with sound':'Turn the sound on'}</button></div><video class="v" src="/filme/video/duotone-promo.mp4" poster="/filme/img/duotone-promo-capa.jpg" width="1080" height="1920" muted loop playsinline preload="none" aria-label="Duotone in 16 seconds: the player, the library and the equaliser on a phone"></video>`)
  +sec('eq',...NIGHT,`<div class="stage"><canvas class="silk" role="img" aria-label="Silk in the colours of the cover, folded by the equaliser"></canvas>
-  <div class="eq-h"><h2>Every song keeps its own sound.</h2><p>The app cuts its buttons from silk and dyes them with the cover. Here each band is a fold: move Sub and the big ones swell, move Air and it ripples.</p></div>
+  <div class="eq-h"><h2>Every song keeps its own sound.</h2><p>The app cuts its buttons from silk and dyes them with the cover. Here each band is a fold, and the sound of this page goes through it: move Sub and it gets deeper, move Air and it opens up.</p></div>
   <div class="eq-p"><div class="covers" role="group" aria-label="Cover">${[1,2,3].map(i=>`<button type="button" data-c="${i-1}" aria-pressed="${i===1}" aria-label="Cover ${i}"><img src="/filme/img/capa${i}.webp" alt=""></button>`).join('')}</div>
    <div class="bands">${EQ.map(([f,n],i)=>`<label><output>0</output><input type="range" min="-12" max="12" step=".5" value="0" data-i="${i}" aria-label="${f} ${n}"><b>${f}</b><span>${n}</span></label>`).join('')}</div>
    <div class="pre" role="group" aria-label="Preset">${Object.keys(PRE).map(k=>`<button type="button" data-p="${k}" aria-pressed="false">${k}</button>`).join('')}</div></div></div>`)
@@ -66,13 +66,14 @@ const P={
     float k=.5+.5*sin(p.x*1.1-p.y*.8+h*.7);vec3 m=mix(b,c,smoothstep(.25,.85,k)*.75);vec3 o3=mix(a*.35,m,pow(d,2.1))+m*r*.55+vec3(1.)*pow(r,5.)*.22;float sh=smoothstep(-1.5,.7,h);o3*=.35+.75*sh;o3*=mix(.30,1.,smoothstep(1.02,.35,v.y))*mix(.62,1.,smoothstep(.0,.55,v.x));o=vec4(o3,1.);}`,[],1);
   const set=(i,v)=>{gt[i]=v;const n=$(`[data-i="${i}"]`,e);n.value=v;n.previousElementSibling.textContent=v>0?'+'+v:v};
   const mark=k=>$$('.pre button',e).forEach(x=>x.setAttribute('aria-pressed',x.dataset.p===k));
-  $$('.bands input',e).forEach(n=>n.oninput=()=>{set(+n.dataset.i,+n.value);mark()});
-  $$('.pre button',e).forEach(x=>x.onclick=()=>{PRE[x.dataset.p].forEach((v,i)=>set(i,v));mark(x.dataset.p)});
+  $$('.bands input',e).forEach(n=>n.oninput=()=>{set(+n.dataset.i,+n.value);mark();SOM.eq(gt,1)});
+  $$('.pre button',e).forEach(x=>x.onclick=()=>{PRE[x.dataset.p].forEach((v,i)=>set(i,v));mark(x.dataset.p);SOM.eq(gt,1)});
   $$('.covers button',e).forEach(x=>x.onclick=()=>{to=COV[x.dataset.c];$$('.covers button',e).forEach(y=>y.setAttribute('aria-pressed',y===x))});
-  PRE['Bass boost'].forEach((v,i)=>set(i,v));mark('Bass boost');
+  // quem ja lhe mexeu encontra-o como o deixou
+  {const g0=SOM.eq()||PRE['Bass boost'];g0.forEach((v,i)=>set(i,v));mark(Object.keys(PRE).find(k=>PRE[k].every((v,i)=>v===g0[i])));SOM.eq(gt)}
   const rl=$('.rl',e),rs=$('.rail',e),es=$('.eq',e);
-  return dt=>{if(silk&&near(es)){const k=1-Math.exp(-dt*7);for(let i=0;i<10;i++)g[i]=mix(g[i],gt[i],k);c.forEach((x,i)=>x.forEach((_,j)=>x[j]=mix(x[j],to[i][j],k*.5)));silk.draw((G,u)=>{G.uniform1fv(u('g[0]'),g);['a','b','c'].forEach((n,i)=>G.uniform3fv(u(n),c[i]))})}
-   if(!small()&&near(rs)){const p=pin(rs);rl.style.transform=`translateX(${-p*(rl.scrollWidth-innerWidth)}px)`}else if(small())rl.style.transform=''}}},
+  const f=dt=>{{const r=es.getBoundingClientRect(),m=innerHeight/2;SOM.sala(r.top<m&&r.bottom>m)}if(silk&&near(es)){const k=1-Math.exp(-dt*7);for(let i=0;i<10;i++)g[i]=mix(g[i],gt[i],k);c.forEach((x,i)=>x.forEach((_,j)=>x[j]=mix(x[j],to[i][j],k*.5)));silk.draw((G,u)=>{G.uniform1fv(u('g[0]'),g);['a','b','c'].forEach((n,i)=>G.uniform3fv(u(n),c[i]))})}
+   if(!small()&&near(rs)){const p=pin(rs);rl.style.transform=`translateX(${-p*(rl.scrollWidth-innerWidth)}px)`}else if(small())rl.style.transform=''};f.off=()=>SOM.sala(false);return f}},
 'red-bull-editions':{name:'Red Bull Editions',fi:66.32,dx:0,dy:0,dica:'Drag the can to spin it',ops:['Blue','Red','Yellow','Green','Lime'].map((n,i)=>[n,64.6+1.72*i+.0001]),
  what:'A brand concept with one can per flavour. The page takes the colour of the can in front of you.',made:'Astro, JavaScript',links:btn('Open the site','https://redbullja.vercel.app/')+btn('Code',G+'RedBull-Website',1),
  html:()=>sec('','#0b1740','#ffffff',`<div class="wrap">${vid('RedBull','A walk through the Red Bull Editions site')}</div>`+two('One shelf, one gesture.',['Everything on the page is driven by one number: the can you are on. Colour, name and background all read from it.','It is a concept. Red Bull didn\'t ask for it.']))},
