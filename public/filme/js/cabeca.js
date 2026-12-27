@@ -2,7 +2,7 @@
 MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this.cam=new T.PerspectiveCamera(27,1,.02,80);s.background=null;s.environment=K.amb;
  const S=100,ZE=.55,X=x=>(x-384)/S,Y=y=>-(y-512)/S,Z=z=>z*ZE/S;
  const[tR,tZ]=await Promise.all([K.tex(D.retrato,{an:16}),K.tex(D.relevo,{dados:1,semMip:1})]);
- const U=this.u={tR:{value:tR},tZ:{value:tZ},luz:{value:new T.Vector3(-4,3,6)},t:{value:0},rim:{value:1},cor:{value:new T.Color(1,.95,.88)},amb:{value:.2},tW:{value:null},tD:{value:null},rs:{value:new T.Vector2},dia:{value:0},c0:{value:new T.Vector2(.5,.5)},asp:{value:1},tin:{value:0}};
+ const U=this.u={tR:{value:tR},tZ:{value:tZ},luz:{value:new T.Vector3(-4,3,6)},t:{value:0},rim:{value:1},cor:{value:new T.Color(1,.95,.88)},amb:{value:.2},tW:{value:null},tF:{value:null},exF:{value:1},pas:{value:1},lado:{value:1},eixo:{value:new T.Vector3},cal:{value:K.calmo?1:0},tD:{value:null},rs:{value:new T.Vector2},dia:{value:0},c0:{value:new T.Vector2(.5,.5)},asp:{value:1},tin:{value:0}};
  const fun=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:U,vertexShader:'varying vec2 v;void main(){v=position.xy*.5+.5;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'uniform float dia,asp;uniform vec2 c0;varying vec2 v;void main(){float d=length((v-c0)*vec2(asp,1.)),R=dia*dia*(asp+.6);float m=smoothstep(R,R-.02-R*.25,d);vec3 c=vec3(5.2,5.1,4.95)*m+vec3(8.,6.,3.8)*exp(-pow((d-R)*6.,2.))*smoothstep(0.,.22,dia)*(1.-dia);gl_FragColor=vec4(c,1.);}'}));fun.frustumCulled=false;fun.renderOrder=-5;s.add(fun);
  const ret=new T.Mesh(new T.PlaneGeometry(7.68,10.24,220,292),new T.ShaderMaterial({uniforms:U,transparent:true,
   vertexShader:`uniform sampler2D tZ;varying vec2 u;varying vec3 p;void main(){u=uv;vec3 q=position;q.z=texture2D(tZ,uv).r*2.2513*${ZE};p=q;gl_Position=projectionMatrix*modelViewMatrix*vec4(q,1.);}`,
@@ -28,17 +28,23 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
   const pl=(x,y)=>a*x+b*y+c+dz+.10,V=P.map(p=>new T.Vector3(X(p[0]),Y(p[1]),pl(X(p[0]),Y(p[1])))),cur=fio(V,.021,true),Q=cur.getSpacedPoints(160);
   const sh=new T.Shape(Q.slice(0,-1).map(p=>new T.Vector2(p.x,p.y))),g=new T.ShapeGeometry(sh);const pos=g.attributes.position;for(let i=0;i<pos.count;i++)pos.setZ(i,pl(pos.getX(i),pos.getY(i)));
   const bb=new T.Box2().setFromPoints(Q.map(p=>new T.Vector2(p.x,p.y))),ce=bb.getCenter(new T.Vector2),si=bb.getSize(new T.Vector2);
-  const m=new T.Mesh(g,new T.ShaderMaterial({uniforms:{tW:U.tW,c:{value:ce},s:{value:si},k:{value:0},rs:{value:new T.Vector2},mo:{value:new T.Vector2},ex:{value:1},on:{value:1},t:U.t,var_:{value:0},lid:{value:0},dil:{value:0},ola:{value:new T.Vector2}},side:T.DoubleSide,transparent:true,
+  const m=new T.Mesh(g,new T.ShaderMaterial({uniforms:{tW:U.tW,tF:U.tF,exF:U.exF,pas:U.pas,lado:U.lado,eixo:U.eixo,cal:U.cal,c:{value:ce},s:{value:si},k:{value:0},rs:{value:new T.Vector2},mo:{value:new T.Vector2},ex:{value:1},on:{value:1},t:U.t,var_:{value:0},lid:{value:0},dil:{value:0},ola:{value:new T.Vector2}},side:T.DoubleSide,transparent:true,
    vertexShader:'varying vec2 p;void main(){p=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-   fragmentShader:K.ruido+`uniform sampler2D tW;uniform vec2 c,s,rs,mo;uniform float k,ex,on,t,var_,lid,dil;uniform vec2 ola;varying vec2 p;
+   fragmentShader:K.ruido+`uniform sampler2D tW,tF;uniform vec3 eixo;uniform float exF,pas,lado,cal;uniform vec2 c,s,rs,mo;uniform float k,ex,on,t,var_,lid,dil;uniform vec2 ola;varying vec2 p;
    void main(){vec2 q=(p-c)/s*2.;float a=-.27;q=mat2(cos(a),sin(a),-sin(a),cos(a))*q;float r=dot(q,q);vec2 u=.5+q*(.36+.075*r)+mo*.045;vec2 w=gl_FragCoord.xy/rs;u=mix(u,w,k);float h=(1.-k)*.0035*(.4+r);
-    vec3 b=vec3(texture2D(tW,u+vec2(h,0)).r,texture2D(tW,u).g,texture2D(tW,u-vec2(h,0)).b)*ex*on;
+    // a caminho da lente: um reflexo atravessa os dois vidros e deixa atras o mundo onde se vai entrar
+    float a1=1.,lz=0.;if(pas<1.){float e=mix(-.20,1.20,pas),x=dot(p,eixo.xy)+eixo.z-e;a1=mix(smoothstep(.17,-.17,x),pas,cal);lz=(exp(-x*x*420.)+.13*exp(-x*x*40.))*(1.-cal);u+=normalize(eixo.xy)*.022*lz*(1.-k);}
+    vec3 b=vec3(texture2D(tW,u+vec2(h,0)).r,texture2D(tW,u).g,texture2D(tW,u-vec2(h,0)).b)*ex;
+    if(pas<1.)b=mix(vec3(texture2D(tF,u+vec2(h,0)).r,texture2D(tF,u).g,texture2D(tF,u-vec2(h,0)).b)*exF,b,mix(1.-a1,a1,lado));b*=on;
     float v=1.-smoothstep(.55,1.75,r)*.75;vec3 z=b*v*1.15;
     // o olho: a pupila dilata ate a lente inteira ser o mundo la dentro
-    vec2 pp=ola*.40*(1.-dil);float pd=length((q-pp)*vec2(1.,.94)),rp=mix(.47,2.4,dil*dil);vec3 bra=vec3(2.6,2.5,2.35)*(1.-.45*smoothstep(.5,1.5,r))*(1.-.35*smoothstep(.2,1.,q.y));vec3 pu=mix(vec3(.004),z,smoothstep(.02,.35,dil));z=mix(pu,bra,smoothstep(rp-.025,rp+.025,pd));z+=vec3(5.)*smoothstep(.13,.09,length(q-pp-vec2(.17,.19)))*(1.-smoothstep(.0,.3,dil));float br=smoothstep(.0,.6,q.y*.8+q.x*.25-.32)*.05+pow(max(0.,1.-abs(q.x*.9+q.y*.5-.75+mo.x*.4)*7.),2.)*.10;z+=vec3(1.,.86,.68)*br*(.6+.4*on);
+    vec2 pp=ola*.40*(1.-dil);float pd=length((q-pp)*vec2(1.,.94)),rp=mix(.47,2.4,dil*dil);vec3 bra=vec3(2.6,2.5,2.35)*(1.-.45*smoothstep(.5,1.5,r))*(1.-.35*smoothstep(.2,1.,q.y));vec3 pu=mix(vec3(.004),z,smoothstep(.02,.35,dil));z=mix(pu,bra,smoothstep(rp-.025,rp+.025,pd));z+=vec3(5.)*smoothstep(.13,.09,length(q-pp-vec2(.17,.19)))*(1.-smoothstep(.0,.3,dil));float br=smoothstep(.0,.6,q.y*.8+q.x*.25-.32)*.05+pow(max(0.,1.-abs(q.x*.9+q.y*.5-.75+mo.x*.4)*7.),2.)*.10;z+=vec3(1.,.86,.68)*br*(.6+.4*on)+vec3(1.,.88,.70)*lz*.55*on;
     // palpebra
     float ho=(1.-lid)*1.45*(1.-.16*q.x*q.x*lid),yy=abs(q.y+.12*lid);float ab=smoothstep(ho,ho-.03,yy);z=mix(vec3(.010,.008,.006)+vec3(.10,.07,.035)*smoothstep(1.6,.0,yy)*lid,z,ab)+vec3(1.,.74,.42)*.9*smoothstep(.035,.0,abs(yy-ho))*smoothstep(.0,.2,lid);
     gl_FragColor=vec4(mix(z,b,k),1.);}`}));m.renderOrder=3;if(!ix)m.onBeforeRender=q=>q.clearDepth();grupo.add(m);return{m,ce,z:pl(ce.x,ce.y),si}});
+ // por onde corre o reflexo: 0 na ponta da lente esquerda, 1 na ponta da direita
+ {const q=['e','d'].flatMap(k=>D.lentes[k].map(p=>X(p[0])*.93-Y(p[1])*.37)),lo=Math.min(...q),g=1/(Math.max(...q)-lo);U.eixo.value.set(.93*g,-.37*g,-lo*g)}
+ this.copia=K.passe('uniform sampler2D t;void main(){gl_FragColor=texture2D(t,v);}',{t:null});
  const zf=(x,y,k)=>new T.Vector3(X(x),Y(y),k);const ze=this.lentes[0].z,zd=this.lentes[1].z,zm=(ze+zd)/2+.02;
  fio([[229,472.5,ze+.0],[250,464,zm],[272,455,zm+.03],[292,447.5,zm+.02],[312,440.5,zd],[326,436.5,zd]].map(p=>zf(...p)),.014,false);
  fio([[268.5,483,ze],[277,478.5,zm+.03],[288,475,zm+.03],[298.5,473.5,zd]].map(p=>zf(...p)),.013,false);
@@ -47,10 +53,21 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
  },
  mede(){const f=document.getElementById('fim');this.livre1=K.alto>.3?f.offsetTop/innerHeight:1;if(!this.ro){this.livre=this.livre1;this.ro=new ResizeObserver(()=>this.mede());this.ro.observe(f)}},
  // o que se ve nas lentes
- antes(t){const z=K.t,d=this.lentes[1].m.material.uniforms,e=this.lentes[0].m.material.uniforms;let n,tt;
-  if(t<z.dentro){const pr=K.ss(z.lente-.8,z.lente+.6,t);if(pr>0){n='terra';tt=Math.max(6,t)}else{const o=this.ordem.find((x,i)=>i>=this.i&&MUNDOS[x[0]].feito)||this.ordem.find(x=>MUNDOS[x[0]].feito);if(!o)return;[n,tt]=o;tt+=Math.sin(K.tempo*.35)*.5}}else{n='noite';tt=Math.min(t,z.volta)}if(!MUNDOS[n].feito)return;
-  K.desenha(n,tt,.016,K.C);this.u.tW.value=K.C.texture;const ex=K.exp(n);d.ex.value=e.ex.value=ex},
- quadro(t,dt){this.livre+=(this.livre1-this.livre)*(1-Math.exp(-dt*7));const T=K.T,z=K.t,ida=t<20,c=this.cam,al=K.alto;K.fov(c,27,1);
+ antes(t){const z=K.t,U=this.u,d=this.lentes[1].m.material.uniforms,e=this.lentes[0].m.material.uniforms;let n,tt,lado=1;
+  if(t<z.dentro){if(t>z.lente-.8&&MUNDOS.terra.feito){n='terra';tt=Math.max(6,t)}else{lado=0;
+    // o que se ve so muda com o olho fechado, mesmo que entretanto chegue outra cena
+    const o=this.vista??=this.ordem.find((x,i)=>i>=this.i&&MUNDOS[x[0]].feito)||this.ordem.find(x=>MUNDOS[x[0]].feito);if(!o)return;[n,tt]=o;tt+=Math.sin(K.tempo*.35)*.5}}else{n='noite';tt=Math.min(t,z.volta)}if(!MUNDOS[n].feito)return;
+  this.passa(lado,t);K.desenha(n,tt,.016,K.C);U.tW.value=K.C.texture;d.ex.value=e.ex.value=K.exp(n)},
+ // passar de uma vista a outra: guarda-se a ultima imagem da que sai, e so a que entra continua viva
+ passa(lado,t){const U=this.u,C=K.C;if(this.dt<.001)return;
+  const segue=this.alvoC===C&&K.tempo-this.visto<.3&&this.lado!==undefined;this.visto=K.tempo;this.alvoC=C;
+  if(!segue){this.lado=lado;this.an=lado}
+  else if(lado!==this.lado){const F=this.F;if(!F||F.width!==C.width||F.height!==C.height){F?.dispose();this.F=K.rt(C.width,C.height)}
+   this.copia.uniforms.t.value=C.texture;K.corre(this.copia,this.F);U.tF.value=this.F.texture;U.exF.value=this.lentes[0].m.material.uniforms.ex.value;this.lado=lado}
+  const v=this.dt/.95;this.an=lado?Math.max(Math.min(1,this.an+v),K.lin(4.8,6.4,t)):Math.max(0,this.an-v);
+  // sem nada a passar, `pas` fica em 1 e a lente so le a vista viva
+  const fim=this.an===lado;U.lado.value=fim?1:lado;U.pas.value=fim?1:Math.min(.9999,K.ss(0,1,this.an))},
+ quadro(t,dt){this.dt=dt;this.livre+=(this.livre1-this.livre)*(1-Math.exp(-dt*7));const T=K.T,z=K.t,ida=t<20,c=this.cam,al=K.alto;K.fov(c,27,1);
   const p=ida?K.lin(1.6,z.dentro,t):1-K.lin(z.casa,z.fim-4.5,t);const L=this.lentes[ida?1:0],f=Math.tan(c.fov*Math.PI/360);
   // enquadramento de repouso: cabeca a direita, titulo a esquerda (ao alto: cabeca em cima)
   const dia=ida?0:K.ss(z.volta+.6,z.volta+4.2,t);this.dia=dia;const visH=al>.3?(ida?9.6:11):(ida?8.3:7.9),dist=visH/2/f,visW=visH*K.asp;const rx=al>.3?(ida?-.15:Math.min(-.15,3.76-visW/2)):(ida?-.25-visW*.165:Math.min(-1.6,2.95-visW/2)),ry=al>.3?(ida?-.75:-.35-Math.max(0,.55-(this.livre||1))*11*K.ss(z.volta,z.fim-4,t)):(ida?-.02:-.6);
@@ -68,7 +85,7 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
    const ol=ida?((K.aberto||0)<2.1||(perto&&p<.08)?0:1):(t>z.fim-3.2?0:1);const ha=ida?this.ordem.some(x=>MUNDOS[x[0]].feito):MUNDOS.noite.feito,al_=!ha?0:p>.12&&ida?1:ol;this.dil+=(al_-this.dil)*(1-Math.exp(-dt*(al_?2.6:6)));if(p>.3)this.dil=Math.max(this.dil,K.ss(.3,.5,p))}
   this.u.tD.value=K.tinta();this.u.rs.value.set(K.W,K.H);this.u.tin.value=(1-K.ss(.05,.25,p))*(K.aberto>2?1:0);this.u.dia.value=dia;this.u.asp.value=K.asp;{const v=new T.Vector3(L.ce.x,L.ce.y,L.z).project(c);this.u.c0.value.set(v.x*.5+.5,v.y*.5+.5)}
   // piscar troca o reflexo
-  if((K.aberto||0)<.05)this.lid=1;else if((ida&&t<z.lente-1)||(!ida&&t>z.fim-3)){this.des+=dt;if(this.des>(this.esp||2.6)&&this.tr===0)this.tr=.001;if(this.tr>0){const a=this.tr;this.tr=Math.min(1,this.tr+dt*3.4);if(a<.5&&this.tr>=.5&&this.dil>.5&&ida)this.i=(this.i+1)%this.ordem.length;if(this.tr>=1){this.tr=0;this.des=0;this.esp=Math.random()<.22?.12:2+Math.random()*1.8}}const l=this.tr>0?Math.pow(Math.sin(this.tr*Math.PI),.6):0;this.lid=Math.max(l,1-K.ss(.05,.5,K.aberto))}else{this.tr=0;this.lid*=Math.exp(-dt*14)}
+  if((K.aberto||0)<.05)this.lid=1;else if((ida&&t<z.lente-1)||(!ida&&t>z.fim-3)){this.des+=dt;if(this.des>(this.esp||2.6)&&this.tr===0)this.tr=.001;if(this.tr>0){const a=this.tr;this.tr=Math.min(1,this.tr+dt*3.4);if(a<.5&&this.tr>=.5&&this.dil>.5&&ida){this.i=(this.i+1)%this.ordem.length;this.vista=null}if(this.tr>=1){this.tr=0;this.des=0;this.esp=Math.random()<.22?.12:2+Math.random()*1.8}}const l=this.tr>0?Math.pow(Math.sin(this.tr*Math.PI),.6):0;this.lid=Math.max(l,1-K.ss(.05,.5,K.aberto))}else{this.tr=0;this.lid*=Math.exp(-dt*14)}
   // titulos
   this.tit.forEach((m,i)=>{const lig=i?(ida?0:K.ss(z.fim-4.9,z.fim-2.4,t)):(ida?1:0),u=m.material.uniforms;m.visible=lig>0&&p<.75&&!(i&&(al>.3||innerHeight<520));if(!m.visible)return;u.tk.value=i?1:0;u.w.value=i?lig:K.cl((K.aberto-.5)/1.9);u.o.value=i?1:1-K.ss(.12,.5,p);
    const zz=al>.3?2.6:-.25,vh=2*f*(dist-zz),vw=vh*K.asp,larg=al>.3?vw*.88:vw*(innerHeight<520?(i?.40:.46):i?Math.min(.47,innerHeight*.72/innerWidth):.565);m.scale.set(larg,larg/m.raz,1);m.renderOrder=al>.3?5:1;
