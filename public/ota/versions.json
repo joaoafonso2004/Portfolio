@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-27T00:48:55.702Z",
+  "generatedAt": "2026-12-27T00:57:07.255Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.6.0",
-        "tag": "ios-v9.6.0",
-        "notes": "Duotone for iPhone 9.6.0\n\nNew\n- The Everyone leaderboard now shows the whole Duotone community. Prefer not to be listed? Turn it off in Edit profile.\n- With Liquid Glass on, the search field is glass too, with the silk behind it.\n\nImproved\n- Songs you haven't downloaded start much faster.\n- Artist pages open faster, and right away the next time you visit.\n- Slow searches now finish instead of giving up.\n- Smoother scrolling and player.\n\nFixed\n- Search no longer shows \"Something went wrong\" for some searches.\n- Searching for some artists by a nickname (like \"ye\") now finds the right one.\n- With crossfade on, songs fade out even when the next one isn't ready.\n- AirPlay to an Apple TV now sends audio only, so songs should no longer stop before the end.\n- Your 2026 no longer comes back after you reinstall the app.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.5.0...ios-v9.6.0",
-        "publishedAt": "2026-12-26T16:56:13Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.0",
+        "version": "9.6.1",
+        "tag": "ios-v9.6.1",
+        "notes": "Duotone for iPhone 9.6.1\n\nNew\n- A new opening animation: the logo appears like an eclipse, and the app opens through it.\n\nImproved\n- The cover finishes loading right as the song starts, and its edge keeps moving while you wait.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.0...ios-v9.6.1",
+        "publishedAt": "2026-12-27T00:55:19Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.1",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29787402,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.0/Duotone.ipa",
-          "downloads": 20
+          "size": 29391465,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.1/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.0/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.1/Duotone.ipa"
       },
       "windows": {
         "version": "9.6.1",
