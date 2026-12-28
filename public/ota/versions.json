@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:28:29.400Z",
+  "generatedAt": "2026-12-28T04:51:30.044Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 29391465,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.1/Duotone.ipa",
-          "downloads": 28
+          "downloads": 59
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.1/Duotone.ipa"
       },
       "windows": {
-        "version": "9.6.1",
-        "tag": "win-v9.6.1",
-        "notes": "Duotone for Windows 9.6.1\n\nNew\n- A new opening animation: the logo appears like an eclipse, and the app opens through it.\n\nImproved\n- Profiles have one continuous background, like the other pages.\n\nFixed\n- The app no longer freezes for a moment while it opens.\n- Your name and photo show in the sidebar right away, even on a slow connection.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.0...win-v9.6.1",
-        "publishedAt": "2026-12-27T00:47:21Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.1",
+        "version": "9.6.2",
+        "tag": "win-v9.6.2",
+        "notes": "Duotone for Windows 9.6.2\n\nImproved\n- The app opens faster: the opening animation is shorter.\n- Search ignores punctuation and accents: \"dont\" finds \"Don't\", and \"jayz\" finds \"JAY-Z\".\n\nFixed\n- Playing a song you searched for inside a playlist, Liked Songs or Your files now continues with the rest of that list. The music used to stop after it.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.1...win-v9.6.2",
+        "publishedAt": "2026-12-28T04:49:56Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8422810,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.1/Duotone-Setup.exe",
-          "downloads": 23
+          "size": 8425952,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.2/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.1/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.2/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
