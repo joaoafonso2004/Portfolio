@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-28T04:51:30.044Z",
+  "generatedAt": "2026-12-28T05:00:15.403Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.6.1",
-        "tag": "ios-v9.6.1",
-        "notes": "Duotone for iPhone 9.6.1\n\nNew\n- A new opening animation: the logo appears like an eclipse, and the app opens through it.\n\nImproved\n- The cover finishes loading right as the song starts, and its edge keeps moving while you wait.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.0...ios-v9.6.1",
-        "publishedAt": "2026-12-27T00:55:19Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.1",
+        "version": "9.6.2",
+        "tag": "ios-v9.6.2",
+        "notes": "Duotone for iPhone 9.6.2\n\nImproved\n- The app opens faster: the opening animation is shorter.\n- The first song you play after opening the app opens the player right away.\n- Search ignores punctuation and accents: \"dont\" finds \"Don't\", and \"jayz\" finds \"JAY-Z\".\n- The app does far less work behind the player on every song change, to keep the phone cooler.\n\nFixed\n- Playing a song you searched for inside a playlist, Liked Songs or Your files now continues with the rest of that list. The music used to stop after it.\n- Playing a song from a chat with the keyboard open no longer leaves the keyboard over the player.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.1...ios-v9.6.2",
+        "publishedAt": "2026-12-28T04:58:29Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.2",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29391465,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.1/Duotone.ipa",
-          "downloads": 59
+          "size": 29396882,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.2/Duotone.ipa",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.1/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.2/Duotone.ipa"
       },
       "windows": {
         "version": "9.6.2",

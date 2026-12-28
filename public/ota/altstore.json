@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.6.2",
+          "date": "2026-12-28T04:58:29Z",
+          "localizedDescription": "Duotone for iPhone 9.6.2\n\nImproved\n- The app opens faster: the opening animation is shorter.\n- The first song you play after opening the app opens the player right away.\n- Search ignores punctuation and accents: \"dont\" finds \"Don't\", and \"jayz\" finds \"JAY-Z\".\n- The app does far less work behind the player on every song change, to keep the phone cooler.\n\nFixed\n- Playing a song you searched for inside a playlist, Liked Songs or Your files now continues with the rest of that list. The music used to stop after it.\n- Playing a song from a chat with the keyboard open no longer leaves the keyboard over the player.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.1...ios-v9.6.2",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.2/Duotone.ipa",
+          "size": 29396882,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.6.1",
           "date": "2026-12-27T00:55:19Z",
           "localizedDescription": "Duotone for iPhone 9.6.1\n\nNew\n- A new opening animation: the logo appears like an eclipse, and the app opens through it.\n\nImproved\n- The cover finishes loading right as the song starts, and its edge keeps moving while you wait.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.0...ios-v9.6.1",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa",
           "size": 29415589,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.2.2",
-          "date": "2026-12-23T14:46:51Z",
-          "localizedDescription": "Duotone for iPhone 9.2.2\n\nNew\n- The silk from your profile now moves on artist pages, playlists, Home and the mini player.\n- \"New\" on Home has many more songs to discover.\n- Send buttons in chats are now metal, and your messages show up the moment you tap. If one doesn't go through, you can try again.\n\nImproved\n- In the car you see the real album and every artist.\n- The library opens without internet, and errors say what went wrong, with \"Try again\".\n- Better with VoiceOver, larger text and French.\n- \"Clear cache\" asks before removing anything.\n\nFixed\n- Music could pause at the end of every song on a HomePod or AirPlay speaker.\n- \"Add songs\" could empty a playlist if you tapped \"Done\" too early.\n- Signing in without internet no longer says your password is wrong.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.1...ios-v9.2.2",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.2/Duotone.ipa",
-          "size": 29397238,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.6.1",
-      "versionDate": "2026-12-27T00:55:19Z",
-      "versionDescription": "Duotone for iPhone 9.6.1\n\nNew\n- A new opening animation: the logo appears like an eclipse, and the app opens through it.\n\nImproved\n- The cover finishes loading right as the song starts, and its edge keeps moving while you wait.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.0...ios-v9.6.1",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.1/Duotone.ipa",
-      "size": 29391465
+      "version": "9.6.2",
+      "versionDate": "2026-12-28T04:58:29Z",
+      "versionDescription": "Duotone for iPhone 9.6.2\n\nImproved\n- The app opens faster: the opening animation is shorter.\n- The first song you play after opening the app opens the player right away.\n- Search ignores punctuation and accents: \"dont\" finds \"Don't\", and \"jayz\" finds \"JAY-Z\".\n- The app does far less work behind the player on every song change, to keep the phone cooler.\n\nFixed\n- Playing a song you searched for inside a playlist, Liked Songs or Your files now continues with the rest of that list. The music used to stop after it.\n- Playing a song from a chat with the keyboard open no longer leaves the keyboard over the player.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.1...ios-v9.6.2",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.2/Duotone.ipa",
+      "size": 29396882
     }
   ],
   "news": []
