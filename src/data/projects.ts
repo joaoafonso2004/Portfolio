@@ -20,6 +20,7 @@ import quietHours2 from '../assets/images/quiethours2.png';
 import quietHours3 from '../assets/images/quiethours3.png';
 import qhCorredor from '../assets/images/quiet-hours/02_corredor_rui_ao_fundo.png';
 import qhVaranda from '../assets/images/quiet-hours/05_varanda_cidade.png';
+import e320Img from '../assets/images/work_e320.jpg';
 import qhPorta from '../assets/images/quiet-hours/08_porta_3B.png';
 
 export interface Project {
@@ -196,5 +197,17 @@ export const PROJECTS: Project[] = [
     github: 'https://github.com/joaoafonso2004/Google-Maps-Scraper',
     img: radarImg,
     gallery: [],
+  },
+  {
+    slug: 'mercedes-e320',
+    title: 'Mercedes E 320 CDI',
+    category: 'Car Showcase — Scroll-driven Film',
+    description:
+      'A site about my own car, rebuilt in Blender from photos. The page scrolls through a pre-rendered film and draws the frames in between as you go.',
+    live: 'https://e320ja.vercel.app/',
+    img: e320Img,
+    gallery: [],
+    video: '/work/e320.mp4',
+    weight: 1.1,
   },
 ];

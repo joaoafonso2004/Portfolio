@@ -7,7 +7,7 @@ body{overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a,button{color:inherit;font:inherit;background:none;border:0;text-decoration:none;cursor:pointer}
 :focus-visible{outline:2px solid var(--ouro);outline-offset:5px;border-radius:2px}
 #tela{position:fixed;inset:0;width:100%;height:100%;display:block}
-#fita{position:relative;height:2910vh}
+#fita{position:relative;height:3311vh}
 .barra{position:fixed;left:0;right:0;height:var(--faixa);background:#000;z-index:2;transition:transform 1.6s var(--e)}
 .cima{top:0}.baixo{bottom:0}
 
@@ -54,7 +54,7 @@ a,button{color:inherit;font:inherit;background:none;border:0;text-decoration:non
 #indice[hidden]{display:none}
 @keyframes abre{from{opacity:0}}
 #indice ol{list-style:none;width:100%}
-#indice button{display:flex;align-items:baseline;gap:.7em;text-align:left;font-size:min(clamp(26px,4.4vw,66px),7.1vh);line-height:1.12;font-weight:640;font-stretch:112%;letter-spacing:-.035em;transition:opacity .3s,transform .5s var(--e);padding:.03em 0}
+#indice button{display:flex;align-items:baseline;gap:.7em;text-align:left;font-size:min(clamp(26px,4.4vw,66px),calc((100vh - 2*var(--faixa))/13.6));line-height:1.12;font-weight:640;font-stretch:112%;letter-spacing:-.035em;transition:opacity .3s,transform .5s var(--e);padding:.03em 0}
 #indice small{font-size:clamp(13px,1vw,16px);font-weight:500;letter-spacing:0;font-stretch:100%;opacity:.75}
 @media(hover:hover){#indice ol:hover button{opacity:.55}#indice ol button:hover{opacity:1;transform:translateX(12px)}}
 

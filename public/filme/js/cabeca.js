@@ -49,14 +49,16 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
  fio([[229,472.5,ze+.0],[250,464,zm],[272,455,zm+.03],[292,447.5,zm+.02],[312,440.5,zd],[326,436.5,zd]].map(p=>zf(...p)),.014,false);
  fio([[268.5,483,ze],[277,478.5,zm+.03],[288,475,zm+.03],[298.5,473.5,zd]].map(p=>zf(...p)),.013,false);
  fio([[415,447,zd-.0],[424,443,zd+.01],[442,437,zd-.02],[470,424,zd-.14],[498,410,zd-.32]].map(p=>zf(...p)),.02,false);
- K.pisca=()=>{if(this.tr===0)this.tr=.001};this.ordem=[['terra',12.2],['terra',31.2],['terra',46],['latas',67.4],['noite',K.t.noite+4]];this.i=0;this.tr=0;this.des=0;this.dil=0;this.lid=1;
+ K.pisca=()=>{if(this.tr===0)this.tr=.001};this.ordem=[['terra',12.2],['terra',31.2],['terra',46],['latas',67.4],['noite',K.t.noite+4],['carro',K.t.casa-1]];this.i=0;this.tr=0;this.des=0;this.dil=0;this.lid=1;
  },
  mede(){const f=document.getElementById('fim');this.livre1=K.alto>.3?f.offsetTop/innerHeight:1;if(!this.ro){this.livre=this.livre1;this.ro=new ResizeObserver(()=>this.mede());this.ro.observe(f)}},
  // o que se ve nas lentes
  antes(t){const z=K.t,U=this.u,d=this.lentes[1].m.material.uniforms,e=this.lentes[0].m.material.uniforms;let n,tt,lado=1;
   if(t<z.dentro){if(t>z.lente-.8&&MUNDOS.terra.feito){n='terra';tt=Math.max(6,t)}else{lado=0;
     // o que se ve so muda com o olho fechado, mesmo que entretanto chegue outra cena
-    const o=this.vista??=this.ordem.find((x,i)=>i>=this.i&&MUNDOS[x[0]].feito)||this.ordem.find(x=>MUNDOS[x[0]].feito);if(!o)return;[n,tt]=o;tt+=Math.sin(K.tempo*.35)*.5}}else{n='noite';tt=Math.min(t,z.volta)}if(!MUNDOS[n].feito)return;
+    const o=this.vista??=this.ordem.find((x,i)=>i>=this.i&&MUNDOS[x[0]].feito)||this.ordem.find(x=>MUNDOS[x[0]].feito);if(!o)return;[n,tt]=o;tt+=Math.sin(K.tempo*.35)*.5}}else{
+   // a volta ve-se o carro. Quem salta logo para o contacto ve Portugal ate ele chegar, e a troca faz-se de olho fechado
+   if(MUNDOS.carro.feito&&(t<z.volta+3||this.lid>.9||!this.lv))this.lv='carro';n=this.lv??='noite';tt=n==='carro'?z.casa:z.noite+4}if(!MUNDOS[n].feito)return;
   this.passa(lado,t);K.desenha(n,tt,.016,K.C);U.tW.value=K.C.texture;d.ex.value=e.ex.value=K.exp(n)},
  // passar de uma vista a outra: guarda-se a ultima imagem da que sai, e so a que entra continua viva
  passa(lado,t){const U=this.u,C=K.C;if(this.dt<.001)return;
@@ -82,7 +84,7 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
   for(const l of this.lentes){const u=l.m.material.uniforms;u.rs.value.set(K.W,K.H);u.mo.value.set(sx,sy);u.k.value=l===L?K.ss(.86,1,p):0;u.on.value=ent;u.lid.value=this.lid;u.dil.value=this.dil;u.ola.value.set(this.ox||0,this.oy||0)}
   // o olhar
   {const pi=!ida&&K.olhar?K.olhar:null,lx=pi?pi[0]:K.m.lx,ly=pi?pi[1]:K.m.ly;let ax_=K.cl((lx-(this.ex||0))*1.5,-1,1),ay_=K.cl((ly-(this.ey||0))*1.5,-1,1);const g=1-Math.exp(-dt*10);this.ox=K.mix(this.ox||0,ax_,g);this.oy=K.mix(this.oy||0,ay_,g);const v=new T.Vector3((this.lentes[0].ce.x+this.lentes[1].ce.x)/2,(this.lentes[0].ce.y+this.lentes[1].ce.y)/2,.6).project(c);this.ex=v.x;this.ey=v.y;const perto=Math.hypot((K.m.lx-v.x)*K.asp,K.m.ly-v.y)<.42&&K.rato;
-   const ol=ida?((K.aberto||0)<2.1||(perto&&p<.08)?0:1):(t>z.fim-3.2?0:1);const ha=ida?this.ordem.some(x=>MUNDOS[x[0]].feito):MUNDOS.noite.feito,al_=!ha?0:p>.12&&ida?1:ol;this.dil+=(al_-this.dil)*(1-Math.exp(-dt*(al_?2.6:6)));if(p>.3)this.dil=Math.max(this.dil,K.ss(.3,.5,p))}
+   const ol=ida?((K.aberto||0)<2.1||(perto&&p<.08)?0:1):(t>z.fim-3.2?0:1);const ha=ida?this.ordem.some(x=>MUNDOS[x[0]].feito):MUNDOS.noite.feito||MUNDOS.carro.feito,al_=!ha?0:p>.12&&ida?1:ol;this.dil+=(al_-this.dil)*(1-Math.exp(-dt*(al_?2.6:6)));if(p>.3)this.dil=Math.max(this.dil,K.ss(.3,.5,p))}
   this.u.tD.value=K.tinta();this.u.rs.value.set(K.W,K.H);this.u.tin.value=(1-K.ss(.05,.25,p))*(K.aberto>2?1:0);this.u.dia.value=dia;this.u.asp.value=K.asp;{const v=new T.Vector3(L.ce.x,L.ce.y,L.z).project(c);this.u.c0.value.set(v.x*.5+.5,v.y*.5+.5)}
   // piscar troca o reflexo
   if((K.aberto||0)<.05)this.lid=1;else if((ida&&t<z.lente-1)||(!ida&&t>z.fim-3)){this.des+=dt;if(this.des>(this.esp||2.6)&&this.tr===0)this.tr=.001;if(this.tr>0){const a=this.tr;this.tr=Math.min(1,this.tr+dt*3.4);if(a<.5&&this.tr>=.5&&this.dil>.5&&ida){this.i=(this.i+1)%this.ordem.length;this.vista=null}if(this.tr>=1){this.tr=0;this.des=0;this.esp=Math.random()<.22?.12:2+Math.random()*1.8}}const l=this.tr>0?Math.pow(Math.sin(this.tr*Math.PI),.6):0;this.lid=Math.max(l,1-K.ss(.05,.5,K.aberto))}else{this.tr=0;this.lid*=Math.exp(-dt*14)}
@@ -91,5 +93,5 @@ MUNDOS.cabeca={async cria(){const T=K.T,s=this.cena=new T.Scene(),D=DADOS.v;this
    const zz=al>.3?2.6:-.25,vh=2*f*(dist-zz),vw=vh*K.asp,larg=al>.3?vw*.88:vw*(innerHeight<520?(i?.40:.46):i?Math.min(.47,innerHeight*.72/innerWidth):.565);m.scale.set(larg,larg/m.raz,1);m.renderOrder=al>.3?5:1;
    if(al>.3&&i){const z2=-.25,v2=2*f*(dist-z2),l2=Math.min(v2*K.asp*.86,v2*.165*m.raz);m.scale.set(l2,l2/m.raz,1);m.renderOrder=1;m.position.set(rx-v2*K.asp/2+l2/2+v2*K.asp*.038,ry+v2*(.5-64/innerHeight)-l2/m.raz/2-.12,z2)}
    else if(al>.3)m.position.set(rx-vw/2+larg/2+vw*.036,ry-vh/2+vh*((innerWidth<821?64:K.cl(innerHeight*.09,56,84))+128)/innerHeight+larg/m.raz*.5,zz);else m.position.set(rx-vw/2+larg/2+vw*.019,i?ry+vh*(.5-(K.cl(innerHeight*.09,56,84)+innerHeight*.012)/innerHeight)-larg/m.raz/2:ry+vh*(innerHeight<520?.17:.065),zz)});
-  this.exp=1.0;this.di=1.1;this.vg=.35*(1-dia);this.ca=1;this.br=.10*(1-dia*.8);this.lim=2.6+dia*8;this.gr=.06-dia*.025;
+  this.exp=1.0;this.di=1.1*(t<100?1:K.ss(z.casa+.4,z.volta+2.5,t));this.vg=.35*(1-dia);this.ca=1;this.br=.10*(1-dia*.8);this.lim=2.6+dia*8;this.gr=.06-dia*.025;
  }};

@@ -30,7 +30,7 @@ $$('a[href="#get"]',el).forEach(a=>a.onclick=e=>{e.preventDefault();$('#get').sc
 $('[data-seguinte]').addEventListener('click',()=>{planos[0].p.style.viewTransitionName='none';planos[1].p.style.viewTransitionName='plano'});
 addEventListener('pageshow',()=>planos.forEach(c=>c.p.style.viewTransitionName=''));
 
-const TOM={'quiet-hours':'casa','siroco-tours':'deserto',duotone:'seda','red-bull-editions':'latas',liminal:'quartos','google-maps-scraper':'noite'};SOM.botao($('#b-som'));
+const TOM={'quiet-hours':'casa','siroco-tours':'deserto',duotone:'seda','red-bull-editions':'latas',liminal:'quartos','google-maps-scraper':'noite','mercedes-e320':'carro'};SOM.botao($('#b-som'));
 let ul=0;const passo=a=>{requestAnimationFrame(passo);const dt=Math.min(.05,(a-ul)/1000||.016);ul=a;if(document.hidden)return;
  if(!calm)for(const {p} of planos){const r=p.parentNode.getBoundingClientRect(),h=innerHeight;if(r.bottom<0||r.top>h)continue;const y=F()-r.top;p.firstElementChild.style.transform=p.lastElementChild.style.transform=`translateY(${(y*.45).toFixed(1)}px)`}
  {const c=planos[+(planos[1].p.getBoundingClientRect().top<innerHeight*.5)].p.dataset.cena;SOM.mundo(TOM[c]||'fita')}

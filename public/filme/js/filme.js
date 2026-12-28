@@ -11,7 +11,8 @@
   ['MOG','Face report from one photo. Python, MediaPipe, Next.js',[['Try it','https://mog-lab.vercel.app/'],['Code',GH+'MOG']]],
   ['Neapolitan Space','Pizzeria site. HTML, CSS, JavaScript',[['Open the site','https://pizzaja.vercel.app/'],['Code',GH+'Pizzaria-']]],
   ['3D Asset Website','Scroll-driven 3D. Astro, GSAP, Blender',[['Open the site','https://3dassetwebsiteja.vercel.app/'],['Code',GH+'3DAssetWebsite']]],
-  ['Google Maps Scraper','Finds local businesses worth calling. Next.js, TypeScript',[['Code',GH+'Google-Maps-Scraper']]]].map((p,i)=>[p[0],p[1],[z.peli+.7+i*2.6,i===4?z.noite+6.4:z.peli+3.1+i*2.6],p[2],i===4?z.noite+2.6:z.peli+2.2+i*2.6])];
+  ['Google Maps Scraper','Finds local businesses worth calling. Next.js, TypeScript',[['Code',GH+'Google-Maps-Scraper']]]].map((p,i)=>[p[0],p[1],[z.peli+.7+i*2.6,i===4?z.noite+6.4:z.peli+3.1+i*2.6],p[2],i===4?z.noite+2.6:z.peli+2.2+i*2.6]),
+  ['Mercedes E 320 CDI','A site about my own car. Blender, WebGL2',[z.carro+4.4,z.casa+.4],[['Open the site','https://e320ja.vercel.app/']],z.casa-.4]];
  const f0=z.peli+.8,N=z.noite,L=[[2.2,4.4,"Everything I've made is on the other side of these lenses."],
   [9.8,12.1,"The horror game I'm building."],[12.3,14.5,"You're Tomás, 22, and you rented the cheap room."],[15.1,16.5,K.rato?'The power does that. Use your cursor.':'The power does that. Use your finger.'],[18.8,20.2,'That was Rui.'],
   [26,29.6,'Next stop, Morocco.'],[30.4,34.4,'The siroco is the wind that comes off the Sahara.'],[34.9,38,'So I built the page out of it.'],
@@ -19,8 +20,9 @@
   [61.2,63.6,'A concept for Red Bull Editions.'],[64.4,68.4,'One page, six flavours.'],[69,72.8,'The page takes the colour of the can in front of you.'],
   [z.lim+5.4,z.lim+7.7,'Yellow rooms that go on for too long.'],[z.lim+8.1,z.lim+10.4,'Somewhere in here there are five cans.'],[z.lim+11.6,z.lim+13.2,'Find them, press the button, get out.'],
   [f0,f0+2.3,'JARVIS lives on my PC. It answers out loud.'],[f0+2.6,f0+4.9,'MOG reads your face. 478 points, one photo.'],[f0+5.2,f0+7.5,'A pizzeria site that behaves like the oven.'],[f0+7.8,f0+10.1,'A skull that turns as you scroll.'],[f0+10.4,f0+13.2,'And a tool that works out who to call.'],
-  [N+.6,N+4,'It finds local businesses all over Portugal, and picks the ones worth calling.'],[N+5.4,N+9,"This is Viana do Castelo, where I'm from."]];
- const CAP=[['Start',0,.1],['Quiet Hours',10,11],['Siroco Tours',25,27.4],['Duotone',40,45.6],['Red Bull',60,64.2],['Liminal',z.lim,z.lim+2],['On paper',z.folha-.6,z.folha+.8],['Five more',z.peli,f0+1.3],['Portugal',N-.6,N+2.4],['Contact',z.volta,FIM]];
+  [N+.6,N+4,'It finds local businesses all over Portugal, and picks the ones worth calling.'],[N+5.4,N+9,"This is Viana do Castelo, where I'm from."],
+  [z.carro+.5,z.carro+2.7,'And this is my car.'],[z.carro+4.9,z.carro+8,'I rebuilt it in Blender, part by part, from my own photos.'],[z.carro+13.6,z.carro+17,'Then I made it a site of its own.']];
+ const CAP=[['Start',0,.1],['Quiet Hours',10,11],['Siroco Tours',25,27.4],['Duotone',40,45.6],['Red Bull',60,64.2],['Liminal',z.lim,z.lim+2],['On paper',z.folha-.6,z.folha+.8],['Five more',z.peli,f0+1.3],['Portugal',N-.6,N+2.4],['My car',z.carro-.2,z.carro+6.4],['Contact',z.volta,FIM]];
 
  // interface
  const tp=$('#tempo'),bar=$('#tempo i'),leg=$('#legenda span'),cre=$('#credito'),ind=$('#indice'),fim=$('#fim'),pede=$('#pede');
@@ -53,7 +55,7 @@
  addEventListener('hashchange',()=>{const s=location.hash.slice(1);if(daqui){daqui=false;return}rota(s)});K.abre=abre;
  document.addEventListener('click',e=>{const a=e.target.closest('a[data-ir]');if(!a)return;const s=a.getAttribute('href').slice(1);if(FICHA.P[s]){e.preventDefault();abre(s,2)}});
  // pegar: arrasta-se o que esta na cena; um toque curto abre o projeto
- let pg=null;const obj=()=>{if(FICHA.aberta)return 3;if(!vivo||!ind.hidden)return 0;const i=P.findIndex(p=>t>=p[2][0]&&t<p[2][1]),s=P[i]?.[5];if(!s||s==='quiet-hours'||s==='liminal'||s==='google-maps-scraper'&&t>z.radar)return 0;return t<z.boca&&s!=='siroco-tours'||i>4?2:1};
+ let pg=null;const obj=()=>{if(FICHA.aberta)return 3;if(!vivo||!ind.hidden)return 0;const i=P.findIndex(p=>t>=p[2][0]&&t<p[2][1]),s=P[i]?.[5];if(!s||s==='quiet-hours'||s==='liminal'||s==='mercedes-e320'||s==='google-maps-scraper'&&t>z.radar)return 0;return t<z.boca&&s!=='siroco-tours'||i>4?2:1};
  const solta=()=>{K.g.on=false;K.g.solto=0;document.body.classList.remove('agarra')};
  addEventListener('pointerdown',e=>{pg=null;if(e.button||e.target.closest('a,button,input,form,label,#topo,#tempo,#indice'))return;if(!e.target.closest('#fita,.cena'))return;const o=obj();if(!o)return;pg={x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,h:performance.now(),o,m:0};K.g.on=true;K.g.vx=K.g.vy=0;if(e.pointerType==='mouse')document.body.classList.add('agarra')});
  addEventListener('pointermove',e=>{if(!pg)return;const n=performance.now(),dt=Math.max(.004,(n-pg.h)/1000),k=5.2/Math.min(innerWidth,1100),dx=(e.clientX-pg.x)*k,dy=e.pointerType==='mouse'?(e.clientY-pg.y)*k:0;K.g.x+=dx;K.g.y=K.cl(K.g.y+dy,-1.2,1.2);K.g.vx=K.mix(K.g.vx,dx/dt,.35);K.g.vy=K.mix(K.g.vy,dy/dt,.35);pg.m=Math.max(pg.m,Math.hypot(e.clientX-pg.x0,e.clientY-pg.y0));pg.x=e.clientX;pg.y=e.clientY;pg.h=n});
@@ -65,13 +67,15 @@
   const f=t>FIM-3.6&&!idx;if(f!==fim.classList.contains('on')){fim.classList.toggle('on',f);fim.inert=!f;if(!f&&fim.contains(document.activeElement))document.activeElement.blur()}
   const g=t<1.1&&!idx&&vivo&&(K.aberto||0)>2.4&&!play;if(g!==pede.classList.contains('on')){pede.classList.toggle('on',g);pede.inert=!g;document.body.classList.toggle('capa',g)}
   const di=!idx&&((t>z.folha-.5&&t<z.peli-.9)||t>z.volta+3);if(di!==dia){dia=di;document.body.classList.toggle('dia',di)}
-  const ts=t;{const t=K.fi??ts;SOM.mundo(t<z.dentro||t>z.casa?'cabeca':t<z.fora?'casa':t<z.o+1?'deserto':t<z.botao?'seda':t<z.lim?'latas':t<z.sai?'quartos':t<z.peli?'folha':t<z.radar+1?'fita':'noite')}
-  if(K._ap&&!(t>z.apaga&&t<18.6))K._ap=0;if(!K._ap&&t>z.apaga&&t<18.6){K._ap=1;SOM.toque(46,.8,1.1)}};
+  const ts=t;{const t=K.fi??ts;SOM.mundo(t<z.dentro||t>z.casa?'cabeca':t<z.fora?'casa':t<z.o+1?'deserto':t<z.botao?'seda':t<z.lim?'latas':t<z.sai?'quartos':t<z.peli?'folha':t<z.radar+1?'fita':t<z.carro?'noite':'carro')}
+  if(K._ap&&!(t>z.apaga&&t<18.6))K._ap=0;if(!K._ap&&t>z.apaga&&t<18.6){K._ap=1;SOM.toque(46,.8,1.1)}
+  // o carro toca no chao
+  {const q=z.carro+(MUNDOS.carro.c?.toque??99),d=t>=q&&t<q+2;if(d&&K._qu<q&&vivo&&K.fi==null)SOM.toque(38,.9,.9);K._qu=t}};
 
  // o que cada cena traz, e os instantes com que se prepara. O filme abre so com o retrato; o resto chega por tras
- const CENAS={cabeca:[['retrato','relevo','lentes'],[2]],terra:[['corredor','deserto','areia0','rui',...['player','home','library','discover','eq'].map(k=>'d-'+k)],[11,15,24],[33,43,50,59]],noite:[[],[z.noite+4]],latas:[['blue','red','yellow','green','lime','orange'].map(k=>'lata-'+k),[59.5,66]],quartos:[['quartos','clark'],[z.lim+2,z.lim+8,z.lim+13,z.lim+15]],fita:[['jarvis','mog','pizza','3d','radar'].map(k=>'p-'+k),[z.sai+.6,z.folha+5,z.peli+3,z.radar+.8]]};
+ const CENAS={cabeca:[['retrato','relevo','lentes'],[2]],terra:[['corredor','deserto','areia0','rui',...['player','home','library','discover','eq'].map(k=>'d-'+k)],[11,15,24],[33,43,50,59]],noite:[[],[z.noite+4]],latas:[['blue','red','yellow','green','lime','orange'].map(k=>'lata-'+k),[59.5,66]],carro:[[],[z.carro+.6,z.carro+7]],quartos:[['quartos','clark'],[z.lim+2,z.lim+8,z.lim+13,z.lim+15]],fita:[['jarvis','mog','pizza','3d','radar'].map(k=>'p-'+k),[z.sai+.6,z.folha+5,z.peli+3,z.radar+.8]]};
  // que cenas tem de estar prontas para se ver o instante v: a que se ve, a que vem a seguir e as que aparecem dentro dela
- const usa=v=>{const s=K.plano(v).slice(0,2).filter(Boolean);if(v<z.dentro&&v>2.3)s.push('terra');if(v>=z.casa)s.push('noite');if(s.includes('fita'))s.push('terra','noite','latas','quartos');return s};
+ const usa=v=>{const s=K.plano(v).slice(0,2).filter(Boolean);if(v<z.dentro&&v>2.3)s.push('terra');if(v>=z.casa)s.push(MUNDOS.carro.feito||v<z.volta+3?'carro':'noite');if(s.includes('fita'))s.push('terra','noite','latas','quartos');return s};
  const ha=v=>K.tudo||usa(v).every(n=>MUNDOS[n].feito);let quero=null,falta=0,esperou=0,preso=false,falhou=false,acabou=false,nota=0;
  // ate onde se pode ir sem entrar numa cena por acabar
  const ate=(a,b)=>{const s=b>a?.1:-.1;let v=a;while((b-v)*s>0){const n=Math.abs(b-v)<=.1?b:v+s;if(!ha(n)&&ha(v)){quero=n;return v}v=n}return b};
@@ -115,7 +119,7 @@
   while(F.length){const q=quero===null?[]:usa(quero);K.urgeNoite=!MUNDOS.noite.feito&&usa(quero??0).includes('noite')&&!q.includes('fita');const w=F.find(n=>q.includes(n)&&(n!=='fita'||F.length===1)),n=w??F[0];pede(n);
    if(!ca(n)){if(CENAS[n][0].some(k=>perdido[k])){F.splice(F.indexOf(n),1);falhou=true;continue}K.cede=false;await pausa(30);continue}
    F.splice(F.indexOf(n),1);if(n==='fita'){K.cede=false;await no}else K.cede=true;await corre(n);K.cede=false}
-  await no;acabou=falhou;if(!falhou){await folga(1);await K.aquece('cabeca',z.fim-4);K.tudo=true}};
+  const cr=MUNDOS.carro.feito?null:corre('carro');await no;await cr;acabou=falhou;if(!falhou){await folga(1);await K.aquece('cabeca',z.fim-4);K.tudo=true}};
  (async()=>{try{const ini=performance.now();if('scrollRestoration'in history)history.scrollRestoration='manual';scrollTo(0,0);
   // quem chega por um link a um projeto espera so pela cena dele
   const hx=location.hash.slice(1),vi=FICHA.P[hx==='apps'?'duotone':hx]?.fi,antes=vi?usa(vi):hx==='contact'?['noite']:[],D=[...CENAS.cabeca[0],...antes.flatMap(n=>CENAS[n][0])];let n=0;
@@ -125,7 +129,7 @@
   try{await K.arranca(T)}catch(e){console.error(e);$('#falha').hidden=false;return}
   const cb=MUNDOS.cabeca;await cb.cria();pa=70;K._w=innerWidth;K._h=innerHeight;cb.feito=true;K.mede();K.aberto=0;
   // a placa prepara tudo o que falta ao mesmo tempo; destas cenas so se aquece o instante que se vai ver, e os outros ficam para depois
-  await K.compila();await K.compila('cabeca',[2]);const la=['terra','latas','quartos','noite','fita'].filter(n=>antes.includes(n)).map(n=>[n,vi&&K.plano(vi)[0]===n?vi:CENAS[n][1][0]]);
+  await K.compila();await K.compila('cabeca',[2]);const la=['terra','latas','quartos','noite','fita','carro'].filter(n=>antes.includes(n)).map(n=>[n,vi&&K.plano(vi)[0]===n?vi:CENAS[n][1][0]]);
   for(const[n]of la)await cria(n);for(const[n,v]of la){await K.compila(n,[v]);tarde.push([n,[...CENAS[n][1],...CENAS[n][2]||[]].filter(x=>x!==v)])}
   await K.compilado(k=>{pa=70+k*25});K.pinta(0,.016);
   for(const[n,v]of la){K.aquece(n,v);MUNDOS[n].feito=true}

@@ -1,6 +1,6 @@
 ---
 /**
- * A página inicial: um filme em 3D, de um só plano, que se percorre a rolar. Os dez projetos
+ * A página inicial: um filme em 3D, de um só plano, que se percorre a rolar. Os onze projetos
  * abrem dentro dele. O motor, as cenas e os textos vivem em `public/filme` e correm tal como
  * estão, sem passar pelo bundler. As páginas `/work/*` continuam a existir à parte.
  */
@@ -11,7 +11,7 @@ import users from '../data/duotone-users.json';
 
 const title = 'João Afonso, apps, games and websites';
 const description =
-  'João Afonso builds apps, games and websites in Viana do Castelo, Portugal. Duotone, Quiet Hours, Liminal and seven more projects, in one continuous shot.';
+  'João Afonso builds apps, games and websites in Viana do Castelo, Portugal. Duotone, Quiet Hours, Liminal and eight more projects, in one continuous shot.';
 const capa = `${SITE_URL}/filme/img/og.jpg`;
 
 // O que muda sozinho entra ao compilar: as versões vêm da Action `sync-releases`,
@@ -127,6 +127,7 @@ const SITIO = {
     <script is:inline src="/filme/js/quartos.js"></script>
     <script is:inline src="/filme/js/fita.js"></script>
     <script is:inline src="/filme/js/noite.js"></script>
+    <script is:inline src="/filme/js/carro.js"></script>
     <script is:inline src="/filme/js/som.js"></script>
     <script is:inline src="/filme/js/gl.js"></script>
     <script is:inline src="/filme/js/ficha.js"></script>
