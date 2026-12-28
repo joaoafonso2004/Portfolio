@@ -1,4 +1,4 @@
-// O carro. Uma das luzes de Viana e' o farol dele: entra-se por la, o carro esta em pecas, monta-se e cai no chao.
+// O carro. Vem a atravessar a ponte de Viana (a camara desce do mapa ate la, ver noite.js): entra-se pelo farol, o carro esta em pecas, monta-se e cai no chao.
 // As imagens vem ja feitas (Blender); aqui mostra-se a do instante e fabrica-se o que ha entre cada duas com o movimento delas.
 MUNDOS.carro={async cria(){const T=K.T,s=this.cena=new T.Scene();this.cam=new T.PerspectiveCamera(40,1,.1,10);
  await this.traz();
@@ -8,13 +8,13 @@ MUNDOS.carro={async cria(){const T=K.T,s=this.cena=new T.Scene();this.cam=new T.
  const H=new Uint16Array(L.length);for(let i=0;i<L.length;i++)H[i]=T.DataUtils.toHalfFloat(L[i]);const lut=new T.DataTexture(H,N,1,T.RGBAFormat,T.HalfFloatType);lut.minFilter=lut.magFilter=T.LinearFilter;lut.needsUpdate=true;
  const nada=new T.DataTexture(new Uint8Array([0,0,0,255]),1,1);nada.needsUpdate=true;this.nada=nada;
  this.mv=new T.DataTexture(new Int8Array(64*36*2),64,36,T.RGFormat,T.ByteType);this.mv.internalFormat='RG8_SNORM';this.mv.minFilter=this.mv.magFilter=T.LinearFilter;this.mv.needsUpdate=true;
- this.u={A:{value:nada},B:{value:nada},F:{value:this.mv},L:{value:lut},M1:{value:M1},M2:{value:M2},t:{value:0},s:{value:0},ve:{value:new T.Vector2(1,1)},ce:{value:new T.Vector2(.5,.5)},on:{value:new T.Vector2(.5,.5)},es:{value:1},cor:{value:new T.Color(1,1,1)},preto:{value:0}};
+ this.u={A:{value:nada},B:{value:nada},F:{value:this.mv},L:{value:lut},M1:{value:M1},M2:{value:M2},t:{value:0},s:{value:0},ve:{value:new T.Vector2(1,1)},ce:{value:new T.Vector2(.5,.5)},es:{value:1}};
  const q=new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({depthTest:false,depthWrite:false,uniforms:this.u,vertexShader:'varying vec2 v;void main(){v=position.xy*.5+.5;gl_Position=vec4(position.xy,0.,1.);}',
-  fragmentShader:`uniform sampler2D A,B,F,L;uniform mat3 M1,M2;uniform float t,s,es,preto;uniform vec2 ve,ce,on;uniform vec3 cor;varying vec2 v;
-  void main(){vec2 u=ce+(vec2(v.x,1.-v.y)-on)*ve/es;vec2 f=texture2D(F,u).xy*s,p=u-t*f,q=u+(1.-t)*f;vec3 a=texture2D(A,p).rgb,b=texture2D(B,q).rgb,d=abs(a-b);
-   float k=clamp((max(d.r,max(d.g,d.b))-.10)/.16,0.,1.);vec3 c=mix(a,b,mix(t,smoothstep(.42,.58,t),k));
+  fragmentShader:`uniform sampler2D A,B,F,L;uniform mat3 M1,M2;uniform float t,s,es;uniform vec2 ve,ce;varying vec2 v;
+  void main(){vec2 u=ce+(vec2(v.x,1.-v.y)-.5)*ve/es;vec2 g=texture2D(F,u).xy,f=g*abs(g)*s,p=u-t*f,q=u+(1.-t)*f,fp=max(-p,p-1.),fq=max(-q,q-1.);vec3 a=texture2D(A,p).rgb,b=texture2D(B,q).rgb,d=abs(a-b);
+   float k=clamp((max(d.r,max(d.g,d.b))-.10)/.16,0.,1.);float w=mix(t,smoothstep(.42,.58,t),k),wa=(1.-w)*(1.-smoothstep(-.03,.01,max(fp.x,fp.y)))+1e-4*(1.-t),wb=w*(1.-smoothstep(-.03,.01,max(fq.x,fq.y)))+1e-4*t;vec3 c=(a*wa+b*wb)/(wa+wb);
    c=M2*c;float l=dot(c,vec3(.2126,.7152,.0722));c=pow(max(l+(c-l)/1.36,0.),vec3(1./1.32));c=vec3(texture2D(L,vec2(c.r,.5)).r,texture2D(L,vec2(c.g,.5)).r,texture2D(L,vec2(c.b,.5)).r);c=max(M1*(exp2(c*16.5-12.47393)-1.76e-4),0.);
-   vec2 m=smoothstep(vec2(0.),vec2(.12),u)*smoothstep(vec2(1.),vec2(.88),u);c*=mix(1.,m.x*m.y,preto);gl_FragColor=vec4(c*cor,1.);}`}));q.frustumCulled=false;s.add(q);
+   gl_FragColor=vec4(c,1.);}`}));q.frustumCulled=false;s.add(q);
  // uma imagem na placa por cada uma destas; reaproveitam-se
  this.pl=Array.from({length:7},()=>{const x=new T.Texture();x.colorSpace=T.NoColorSpace;x.generateMipmaps=false;x.minFilter=x.magFilter=T.LinearFilter;x.flipY=false;x.wrapS=x.wrapT=T.MirroredRepeatWrapping;x.i=-1;x.h=0;return x});
  // a ultima fica sempre guardada: e' a que se ve nas lentes, e o topo da pagina do projeto
@@ -36,12 +36,10 @@ MUNDOS.carro={async cria(){const T=K.T,s=this.cena=new T.Scene();this.cam=new T.
  quadro(t,dt){const z=K.t,u=this.u,c=this.c,a=K.asp,ia=c.w/c.h,x=t-z.carro;let p=this.onde(t),i=Math.floor(p),f=p-i;
   if(f>0&&!(this.im[i]&&this.im[i+1])||!this.im[i]){let m=-1;for(let k=0;k<this.n&&m<0;k++)m=this.im[i-k]?i-k:this.im[i+k]?i+k:-1;i=Math.max(0,m);f=0}
   if(this.im[i]){u.A.value=this.placa(i);u.B.value=f?this.placa(i+1):u.A.value;u.t.value=f;u.s.value=f?c.s[i]:0;if(f&&this.mi!==i){this.mv.image.data=this.f(i);this.mv.needsUpdate=true;this.mi=i}}
-  // enche o ecra. No principio o farol desfocado nasce em cima da luz do monte de Santa Luzia e vem para o seu lugar
-  const vx=Math.min(1,a/ia),vy=Math.min(1,ia/a),e=K.ss(-.1,2.4,x),dn=K.ss(3.4,5,x),cx=K.cl(this.foco(x),vx/2,1-vx/2),zo=1+.022*dn;
-  const U=c.lente.length-1,j=K.cl(p,0,U),j0=Math.floor(j),j1=Math.min(U,j0+1),L=[0,1].map(k=>K.mix(c.lente[j0][k],c.lente[j1][k],j-j0)),n=[.5+(L[0]-cx)/vx,.5+(L[1]-.5)/vy];
-  if(x<2.4){const m=MUNDOS.noite,v=m.X?new K.T.Vector3(m.X(-8.836),0,m.Z(41.7125)).project(m.cam):{x:0,y:0},es=Math.exp(K.mix(Math.log(.15),0,K.ss(-.7,2.4,x)));u.ce.value.set(L[0],L[1]);u.on.value.set(K.mix(v.x*.5+.5,n[0],e),K.mix(.5-v.y*.5,n[1],e));u.es.value=es;u.preto.value=1}
-  else{const im=x-c.toque,tr=im>0?Math.exp(-im*2.6)*.006*(K.calmo?0:1):0;u.ce.value.set(cx+(K.m.sx*.006*dn)+Math.sin(im*21)*tr*.5,.5-K.m.sy*.005*dn+Math.sin(im*27)*tr);u.on.value.set(.5,.5);u.es.value=zo;u.preto.value=1-K.ss(2.4,3.2,x)}
-  u.ve.value.set(vx,vy);const q=1-K.ss(-.1,1.7,x);u.cor.value.setRGB(1,1-.40*q,1-.74*q);
+  // enche o ecra
+  const vx=Math.min(1,a/ia),vy=Math.min(1,ia/a),dn=K.ss(3.4,5,x),cx=K.cl(this.foco(x),vx/2,1-vx/2),zo=1+.022*dn;
+  const im=x-c.toque,tr=im>0?Math.exp(-im*2.6)*.006*(K.calmo?0:1):0;u.ce.value.set(cx+(K.m.sx*.006*dn)+Math.sin(im*21)*tr*.5,.5-K.m.sy*.005*dn+Math.sin(im*27)*tr);u.es.value=zo;
+  u.ve.value.set(vx,vy);
   // sem a ondulacao que segue o rato: entorta as linhas direitas do carro
   const fi=K.ss(z.casa-2,z.casa,t);this.exp=1;this.br=.10*fi;this.lim=2.6;this.vg=.35*fi;this.gr=.035+.025*fi;this.ca=.25+.75*fi;this.di=0},
  // para onde olha a camara quando o ecra e' mais estreito do que a imagem

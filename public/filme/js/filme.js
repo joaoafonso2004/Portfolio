@@ -67,7 +67,7 @@
   const f=t>FIM-3.6&&!idx;if(f!==fim.classList.contains('on')){fim.classList.toggle('on',f);fim.inert=!f;if(!f&&fim.contains(document.activeElement))document.activeElement.blur()}
   const g=t<1.1&&!idx&&vivo&&(K.aberto||0)>2.4&&!play;if(g!==pede.classList.contains('on')){pede.classList.toggle('on',g);pede.inert=!g;document.body.classList.toggle('capa',g)}
   const di=!idx&&((t>z.folha-.5&&t<z.peli-.9)||t>z.volta+3);if(di!==dia){dia=di;document.body.classList.toggle('dia',di)}
-  const ts=t;{const t=K.fi??ts;SOM.mundo(t<z.dentro||t>z.casa?'cabeca':t<z.fora?'casa':t<z.o+1?'deserto':t<z.botao?'seda':t<z.lim?'latas':t<z.sai?'quartos':t<z.peli?'folha':t<z.radar+1?'fita':t<z.carro?'noite':'carro')}
+  const ts=t;{const t=K.fi??ts;SOM.mundo(t<z.dentro||t>z.casa?'cabeca':t<z.fora?'casa':t<z.o+1?'deserto':t<z.botao?'seda':t<z.lim?'latas':t<z.sai?'quartos':t<z.peli?'folha':t<z.radar+1?'fita':t<z.carro-2?'noite':'carro')}
   if(K._ap&&!(t>z.apaga&&t<18.6))K._ap=0;if(!K._ap&&t>z.apaga&&t<18.6){K._ap=1;SOM.toque(46,.8,1.1)}
   // o carro toca no chao
   {const q=z.carro+(MUNDOS.carro.c?.toque??99),d=t>=q&&t<q+2;if(d&&K._qu<q&&vivo&&K.fi==null)SOM.toque(38,.9,.9);K._qu=t}};
