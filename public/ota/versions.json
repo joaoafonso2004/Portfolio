@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:45:40.756Z",
+  "generatedAt": "2026-12-29T05:39:37.778Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 29433087,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.4/Duotone.ipa",
-          "downloads": 0
+          "downloads": 4
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.4/Duotone.ipa"
       },
       "windows": {
-        "version": "9.6.4",
-        "tag": "win-v9.6.4",
-        "notes": "Duotone for Windows 9.6.4\n\nImproved\n- Home follows what you play and save now, and suggests songs similar to yours.\n- A song's speed now follows you between iPhone and PC.\n\nFixed\n- Saving a shared playlist now brings all its songs, even above 1000.\n- Adding songs with a bad connection no longer puts them on top of the first ones.\n- Albums in Jump back in open the right page.\n- ListenBrainz no longer misses a play.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.2...win-v9.6.4",
-        "publishedAt": "2026-12-29T03:42:12Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.4",
+        "version": "9.6.5",
+        "tag": "win-v9.6.5",
+        "notes": "Duotone for Windows 9.6.5\n\nImproved\n- Radio starts faster and finds songs closer to the one playing.\n- \"Search everywhere\" now shows up in more lists when a search finds nothing: playlists, Artists, Your files and an artist's songs.\n\nFixed\n- Radio no longer starts empty or with only songs from the same band.\n- The artist photo at the top of Search is sharp again.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.4...win-v9.6.5",
+        "publishedAt": "2026-12-29T05:38:00Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.5",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8425915,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.4/Duotone-Setup.exe",
+          "size": 8431569,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.5/Duotone-Setup.exe",
           "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.4/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.5/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
