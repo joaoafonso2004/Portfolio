@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.6.4",
+          "date": "2026-12-29T03:43:58Z",
+          "localizedDescription": "Duotone for iPhone 9.6.4\n\nNew\n- Keep a playlist downloaded: turn on \"Keep it downloaded\" when you download it, and new songs download by themselves over Wi-Fi.\n- Sleep timer: pick any time from 5 minutes to 2 hours, with an optional fade out at the end.\n- Sort a playlist by Tempo, from slow to fast.\n- \"Search everywhere\" when a search in Liked Songs finds nothing.\n\nImproved\n- Home follows what you play and save now, and suggests songs similar to yours.\n- A song's speed now follows you between iPhone and PC.\n- Downloads look like Liked Songs, and \"Remove all\" takes them all at once.\n- Home and the player do less work: menus and sheets open more smoothly.\n\nFixed\n- Saving a shared playlist now brings all its songs, even above 1000.\n- Adding songs with a bad connection no longer puts them on top of the first ones.\n- Skipping offline with shuffle on no longer freezes on long queues.\n- AutoMix no longer ends a song abruptly when the mix is not ready in time.\n- Albums in Jump back in open the right page.\n- ListenBrainz no longer misses a play.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.2...ios-v9.6.4",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.4/Duotone.ipa",
+          "size": 29433087,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.6.2",
           "date": "2026-12-28T04:58:29Z",
           "localizedDescription": "Duotone for iPhone 9.6.2\n\nImproved\n- The app opens faster: the opening animation is shorter.\n- The first song you play after opening the app opens the player right away.\n- Search ignores punctuation and accents: \"dont\" finds \"Don't\", and \"jayz\" finds \"JAY-Z\".\n- The app does far less work behind the player on every song change, to keep the phone cooler.\n\nFixed\n- Playing a song you searched for inside a playlist, Liked Songs or Your files now continues with the rest of that list. The music used to stop after it.\n- Playing a song from a chat with the keyboard open no longer leaves the keyboard over the player.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.1...ios-v9.6.2",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.0/Duotone.ipa",
           "size": 29544783,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.2.3",
-          "date": "2026-12-23T23:33:10Z",
-          "localizedDescription": "Duotone for iPhone 9.2.3\n\nNew\n- Clean versions already in your playlists and Liked Songs are swapped for the explicit ones, in the same place, with \"Undo\". This is off if you don't allow explicit content.\n\nFixed\n- Home could scroll slowly near the top.\n- AutoMix could cut the sound for a moment between two songs.\n\nMinimum version: 9.2.0\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.2.2...ios-v9.2.3",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.2.3/Duotone.ipa",
-          "size": 29415589,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.6.2",
-      "versionDate": "2026-12-28T04:58:29Z",
-      "versionDescription": "Duotone for iPhone 9.6.2\n\nImproved\n- The app opens faster: the opening animation is shorter.\n- The first song you play after opening the app opens the player right away.\n- Search ignores punctuation and accents: \"dont\" finds \"Don't\", and \"jayz\" finds \"JAY-Z\".\n- The app does far less work behind the player on every song change, to keep the phone cooler.\n\nFixed\n- Playing a song you searched for inside a playlist, Liked Songs or Your files now continues with the rest of that list. The music used to stop after it.\n- Playing a song from a chat with the keyboard open no longer leaves the keyboard over the player.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.1...ios-v9.6.2",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.2/Duotone.ipa",
-      "size": 29396882
+      "version": "9.6.4",
+      "versionDate": "2026-12-29T03:43:58Z",
+      "versionDescription": "Duotone for iPhone 9.6.4\n\nNew\n- Keep a playlist downloaded: turn on \"Keep it downloaded\" when you download it, and new songs download by themselves over Wi-Fi.\n- Sleep timer: pick any time from 5 minutes to 2 hours, with an optional fade out at the end.\n- Sort a playlist by Tempo, from slow to fast.\n- \"Search everywhere\" when a search in Liked Songs finds nothing.\n\nImproved\n- Home follows what you play and save now, and suggests songs similar to yours.\n- A song's speed now follows you between iPhone and PC.\n- Downloads look like Liked Songs, and \"Remove all\" takes them all at once.\n- Home and the player do less work: menus and sheets open more smoothly.\n\nFixed\n- Saving a shared playlist now brings all its songs, even above 1000.\n- Adding songs with a bad connection no longer puts them on top of the first ones.\n- Skipping offline with shuffle on no longer freezes on long queues.\n- AutoMix no longer ends a song abruptly when the mix is not ready in time.\n- Albums in Jump back in open the right page.\n- ListenBrainz no longer misses a play.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.2...ios-v9.6.4",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.4/Duotone.ipa",
+      "size": 29433087
     }
   ],
   "news": []
