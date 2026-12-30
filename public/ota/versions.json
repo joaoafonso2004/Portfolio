@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:29:48.664Z",
+  "generatedAt": "2026-12-30T16:42:00.029Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,26 +13,26 @@
           "name": "Duotone.ipa",
           "size": 29474306,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.7/Duotone.ipa",
-          "downloads": 14,
+          "downloads": 17,
           "sha256": "c150120f51c5160f00f6cd644149f948795bc2d7a28e2ac9edd37b0ed3fb2973"
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.7/Duotone.ipa"
       },
       "windows": {
-        "version": "9.6.7",
-        "tag": "win-v9.6.7",
-        "notes": "Duotone for Windows 9.6.7\n\nImproved\n- Your playlists are now private to you, your collaborators, the friends who can see them on your profile and the people you send them to.\n- Jam transitions now use a private channel, only for the people in the Jam.\n- Updates are checked before they install, so a damaged download never runs.\n\nFixed\n- Undoing a move in a playlist now tells you if it didn't work.\n\nEveryone in the Jam needs this version to hear the transitions.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.6...win-v9.6.7",
-        "publishedAt": "2026-12-30T05:57:46Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.7",
+        "version": "9.6.8",
+        "tag": "win-v9.6.8",
+        "notes": "Duotone for Windows 9.6.8\n\nNew\n- Artist Radio: a new Radio option in the queue. It plays more songs by the artist you're listening to, starting with the ones closest to the current song.\n- Acrylic cover: the artwork inside a block of clear acrylic, printed on silk at the back. It's off by default: turn it on in Settings, with the 3D cover.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.7...win-v9.6.8",
+        "publishedAt": "2026-12-30T16:40:21Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.8",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8533934,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.7/Duotone-Setup.exe",
-          "downloads": 22,
-          "sha256": "34fc1a9f09c7dfff31a4eb3c028bb3ddd86ddbec880cad9e805d94e99f3683f3"
+          "size": 8548644,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.8/Duotone-Setup.exe",
+          "downloads": 0,
+          "sha256": "f7cc2ba7f4adb3b38f41c20af4bb0a9f0cac3bb47c996e50fc6a437014fce2fd"
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.7/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.8/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
