@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:28:52.898Z",
+  "generatedAt": "2026-12-30T05:59:22.558Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -19,20 +19,20 @@
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.6/Duotone.ipa"
       },
       "windows": {
-        "version": "9.6.6",
-        "tag": "win-v9.6.6",
-        "notes": "Duotone for Windows 9.6.6\n\nNew\n- Put your Liked Songs in your own order: pick \"Custom\", then drag a song where you want it. \"Move to top\" is in each song's menu, and the order is the same on all your devices.\n- Change the speed in a Jam and everyone hears it. The host can do it, and guests who have control.\n\nImproved\n- Jams and Listen along now have the AutoMix transitions of the host or the friend you follow.\n- Every play button is now metal.\n\nFixed\n- Radio no longer picks censored versions of songs.\n\nEveryone in the Jam needs this version to hear the new speed and the transitions.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.5...win-v9.6.6",
-        "publishedAt": "2026-12-30T03:51:50Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.6",
+        "version": "9.6.7",
+        "tag": "win-v9.6.7",
+        "notes": "Duotone for Windows 9.6.7\n\nImproved\n- Your playlists are now private to you, your collaborators, the friends who can see them on your profile and the people you send them to.\n- Jam transitions now use a private channel, only for the people in the Jam.\n- Updates are checked before they install, so a damaged download never runs.\n\nFixed\n- Undoing a move in a playlist now tells you if it didn't work.\n\nEveryone in the Jam needs this version to hear the transitions.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.6...win-v9.6.7",
+        "publishedAt": "2026-12-30T05:57:46Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.7",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8437751,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.6/Duotone-Setup.exe",
-          "downloads": 12,
-          "sha256": "a047c30301eee4f400b15d740c4504b2cf1ba94b1887a24d09f7d3ada2011489"
+          "size": 8533934,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.7/Duotone-Setup.exe",
+          "downloads": 0,
+          "sha256": "34fc1a9f09c7dfff31a4eb3c028bb3ddd86ddbec880cad9e805d94e99f3683f3"
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.6/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.7/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
