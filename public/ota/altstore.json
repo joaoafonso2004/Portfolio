@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.6.6",
+          "date": "2026-12-30T03:58:56Z",
+          "localizedDescription": "Duotone for iPhone 9.6.6\n\nNew\n- Put your Liked Songs in your own order: pick \"Custom\", then tap Edit and drag. \"Move to top\" is in each song's menu, and the order is the same on all your devices.\n- Change the speed in a Jam and everyone hears it. The host can do it, and guests who have control.\n\nImproved\n- Jams and Listen along now have the AutoMix transitions of the host or the friend you follow.\n- Every play button is now metal.\n\nFixed\n- Radio no longer picks censored versions of songs.\n\nEveryone in the Jam needs this version to hear the new speed and the transitions.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.5...ios-v9.6.6",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.6/Duotone.ipa",
+          "size": 29467568,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.6.5",
           "date": "2026-12-29T05:42:57Z",
           "localizedDescription": "Duotone for iPhone 9.6.5\n\nImproved\n- Radio starts faster and finds songs closer to the one playing.\n- \"Search everywhere\" now shows up in more lists when a search finds nothing: playlists, Downloads, Artists, Your files and an artist's songs.\n\nFixed\n- Radio no longer starts empty or with only songs from the same band.\n- The artist photo at the top of Search is sharp again.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.4...ios-v9.6.5",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.2/Duotone.ipa",
           "size": 29682046,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.3.1",
-          "date": "2026-12-24T19:21:44Z",
-          "localizedDescription": "Duotone for iPhone 9.3.1\n\nImproved\n- The ring around profile photos is now metal, matching the play button. It follows the metal you pick in Customise.\n- The player opens much sooner after you tap a song.\n- While a song loads, the edge of the 3D cover keeps moving instead of looking stuck.\n\nFixed\n- The cover turned see-through for a moment when you closed the player.\n- The round buttons at the top of the player blinked as it opened.\n- Opening the app showed 99+ new messages for a moment.\n\nMinimum version: 9.3.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.3.0...ios-v9.3.1",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.3.1/Duotone.ipa",
-          "size": 29654305,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.6.5",
-      "versionDate": "2026-12-29T05:42:57Z",
-      "versionDescription": "Duotone for iPhone 9.6.5\n\nImproved\n- Radio starts faster and finds songs closer to the one playing.\n- \"Search everywhere\" now shows up in more lists when a search finds nothing: playlists, Downloads, Artists, Your files and an artist's songs.\n\nFixed\n- Radio no longer starts empty or with only songs from the same band.\n- The artist photo at the top of Search is sharp again.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.4...ios-v9.6.5",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.5/Duotone.ipa",
-      "size": 29435364
+      "version": "9.6.6",
+      "versionDate": "2026-12-30T03:58:56Z",
+      "versionDescription": "Duotone for iPhone 9.6.6\n\nNew\n- Put your Liked Songs in your own order: pick \"Custom\", then tap Edit and drag. \"Move to top\" is in each song's menu, and the order is the same on all your devices.\n- Change the speed in a Jam and everyone hears it. The host can do it, and guests who have control.\n\nImproved\n- Jams and Listen along now have the AutoMix transitions of the host or the friend you follow.\n- Every play button is now metal.\n\nFixed\n- Radio no longer picks censored versions of songs.\n\nEveryone in the Jam needs this version to hear the new speed and the transitions.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.5...ios-v9.6.6",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.6/Duotone.ipa",
+      "size": 29467568
     }
   ],
   "news": []
