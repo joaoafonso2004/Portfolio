@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-30T16:42:00.029Z",
+  "generatedAt": "2026-12-30T16:49:52.320Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.6.7",
-        "tag": "ios-v9.6.7",
-        "notes": "Duotone for iPhone 9.6.7\n\nImproved\n- Your playlists are now private to you, your collaborators, the friends who can see them on your profile and the people you send them to.\n- Jam transitions now use a private channel, only for the people in the Jam.\n- When a song doesn't load, the app tells you more clearly why.\n\nFixed\n- The player no longer freezes for a moment when it opens.\n\nEveryone in the Jam needs this version to hear the transitions.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.6...ios-v9.6.7",
-        "publishedAt": "2026-12-30T06:02:59Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.7",
+        "version": "9.6.8",
+        "tag": "ios-v9.6.8",
+        "notes": "Duotone for iPhone 9.6.8\n\nNew\n- Only this artist: a new Radio option in the queue. It plays more songs by the artist you're listening to, starting with the ones closest to the current song.\n- Acrylic cover: the artwork inside a block of clear acrylic, printed on silk at the back. It's off by default: turn it on in Customise, with the Floating 3D cover.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.7...ios-v9.6.8",
+        "publishedAt": "2026-12-30T16:48:12Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.8",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29474306,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.7/Duotone.ipa",
-          "downloads": 17,
-          "sha256": "c150120f51c5160f00f6cd644149f948795bc2d7a28e2ac9edd37b0ed3fb2973"
+          "size": 29537877,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.8/Duotone.ipa",
+          "downloads": 0,
+          "sha256": "22d95ca8e38292d46d069688677d9b3998c71802c62af79450ff5751165364ac"
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.7/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.8/Duotone.ipa"
       },
       "windows": {
         "version": "9.6.8",
