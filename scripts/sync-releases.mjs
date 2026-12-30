@@ -85,7 +85,11 @@ function buildPlatform(app, platformId, platform, release) {
     releaseUrl: release.html_url,
     prerelease: release.prerelease,
     asset: asset
-      ? { name: asset.name, size: asset.size, url, downloads: asset.download_count }
+      ? {
+          name: asset.name, size: asset.size, url, downloads: asset.download_count,
+          // O hash que o GitHub calcula: a app do Windows recusa um instalador que não bata.
+          sha256: /^sha256:([0-9a-f]{64})$/i.exec(asset.digest ?? '')?.[1]?.toLowerCase() ?? null,
+        }
       : null,
     install: ota
       ? `itms-services://?action=download-manifest&url=${encodeURIComponent(
