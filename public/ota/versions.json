@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:21:42.782Z",
+  "generatedAt": "2026-12-30T03:53:26.806Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,24 +13,24 @@
           "name": "Duotone.ipa",
           "size": 29435364,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.5/Duotone.ipa",
-          "downloads": 12
+          "downloads": 40
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.5/Duotone.ipa"
       },
       "windows": {
-        "version": "9.6.5",
-        "tag": "win-v9.6.5",
-        "notes": "Duotone for Windows 9.6.5\n\nImproved\n- Radio starts faster and finds songs closer to the one playing.\n- \"Search everywhere\" now shows up in more lists when a search finds nothing: playlists, Artists, Your files and an artist's songs.\n\nFixed\n- Radio no longer starts empty or with only songs from the same band.\n- The artist photo at the top of Search is sharp again.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.4...win-v9.6.5",
-        "publishedAt": "2026-12-29T05:38:00Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.5",
+        "version": "9.6.6",
+        "tag": "win-v9.6.6",
+        "notes": "Duotone for Windows 9.6.6\n\nNew\n- Put your Liked Songs in your own order: pick \"Custom\", then drag a song where you want it. \"Move to top\" is in each song's menu, and the order is the same on all your devices.\n- Change the speed in a Jam and everyone hears it. The host can do it, and guests who have control.\n\nImproved\n- Jams and Listen along now have the AutoMix transitions of the host or the friend you follow.\n- Every play button is now metal.\n\nFixed\n- Radio no longer picks censored versions of songs.\n\nEveryone in the Jam needs this version to hear the new speed and the transitions.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.5...win-v9.6.6",
+        "publishedAt": "2026-12-30T03:51:50Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.6",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8431569,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.5/Duotone-Setup.exe",
-          "downloads": 24
+          "size": 8437751,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.6/Duotone-Setup.exe",
+          "downloads": 0
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.5/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.6/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
