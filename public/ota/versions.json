@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:45:12.130Z",
+  "generatedAt": "2026-12-31T17:02:58.826Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -19,20 +19,20 @@
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.8/Duotone.ipa"
       },
       "windows": {
-        "version": "9.6.8",
-        "tag": "win-v9.6.8",
-        "notes": "Duotone for Windows 9.6.8\n\nNew\n- Artist Radio: a new Radio option in the queue. It plays more songs by the artist you're listening to, starting with the ones closest to the current song.\n- Acrylic cover: the artwork inside a block of clear acrylic, printed on silk at the back. It's off by default: turn it on in Settings, with the 3D cover.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.7...win-v9.6.8",
-        "publishedAt": "2026-12-30T16:40:21Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.8",
+        "version": "9.6.9",
+        "tag": "win-v9.6.9",
+        "notes": "Duotone for Windows 9.6.9\n\nNew\n- Go to album, in a song's menu.\n\nImproved\n- The acrylic cover moves at your screen's refresh rate, and still draws nothing when it's at rest.\n- Skipping and going back are lighter, and the next and previous covers are ready before you skip.\n- Search starts sooner after you stop typing.\n\nFixed\n- Artist Radio went back to the start after 12 songs. It now brings 12 new ones.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.8...win-v9.6.9",
+        "publishedAt": "2026-12-31T17:01:17Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.9",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8548644,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.8/Duotone-Setup.exe",
-          "downloads": 33,
-          "sha256": "f7cc2ba7f4adb3b38f41c20af4bb0a9f0cac3bb47c996e50fc6a437014fce2fd"
+          "size": 8546587,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.9/Duotone-Setup.exe",
+          "downloads": 0,
+          "sha256": "cce29db5b324fe2f4dabe2f7821fe10ad6c47eb28198ec0fe37e741a9cf4bc25"
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.8/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.9/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
