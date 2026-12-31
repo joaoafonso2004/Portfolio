@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T17:02:58.826Z",
+  "generatedAt": "2026-12-31T17:05:52.176Z",
   "apps": {
     "duotone": {
       "ios": {
-        "version": "9.6.8",
-        "tag": "ios-v9.6.8",
-        "notes": "Duotone for iPhone 9.6.8\n\nNew\n- Only this artist: a new Radio option in the queue. It plays more songs by the artist you're listening to, starting with the ones closest to the current song.\n- Acrylic cover: the artwork inside a block of clear acrylic, printed on silk at the back. It's off by default: turn it on in Customise, with the Floating 3D cover.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.7...ios-v9.6.8",
-        "publishedAt": "2026-12-30T16:48:12Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.8",
+        "version": "9.6.9",
+        "tag": "ios-v9.6.9",
+        "notes": "Duotone for iPhone 9.6.9\n\nNew\n- Go to album, in a song's menu.\n\nImproved\n- The acrylic cover moves at 120 Hz while you touch it, and still draws nothing when it's at rest.\n- Skipping and going back are lighter, and the next and previous covers are ready before you skip.\n- Search starts sooner after you stop typing.\n\nFixed\n- Radio with \"Only this artist\" went back to the start after 12 songs. It now brings 12 new ones.\n- The storage limit no longer removes songs you downloaded: it only counts the cache.\n- Scrolling through Settings and Customise no longer changes options by accident.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.8...ios-v9.6.9",
+        "publishedAt": "2026-12-31T17:04:04Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/ios-v9.6.9",
         "prerelease": false,
         "asset": {
           "name": "Duotone.ipa",
-          "size": 29537877,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.8/Duotone.ipa",
-          "downloads": 45,
-          "sha256": "22d95ca8e38292d46d069688677d9b3998c71802c62af79450ff5751165364ac"
+          "size": 29557573,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.9/Duotone.ipa",
+          "downloads": 0,
+          "sha256": "576f489213e33e3ef9a622ead0ce999e92b2b0798e1844e1c45c39d54e4a7a5b"
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.8/Duotone.ipa"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.9/Duotone.ipa"
       },
       "windows": {
         "version": "9.6.9",

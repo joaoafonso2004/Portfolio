@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "9.6.9",
+          "date": "2026-12-31T17:04:04Z",
+          "localizedDescription": "Duotone for iPhone 9.6.9\n\nNew\n- Go to album, in a song's menu.\n\nImproved\n- The acrylic cover moves at 120 Hz while you touch it, and still draws nothing when it's at rest.\n- Skipping and going back are lighter, and the next and previous covers are ready before you skip.\n- Search starts sooner after you stop typing.\n\nFixed\n- Radio with \"Only this artist\" went back to the start after 12 songs. It now brings 12 new ones.\n- The storage limit no longer removes songs you downloaded: it only counts the cache.\n- Scrolling through Settings and Customise no longer changes options by accident.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.8...ios-v9.6.9",
+          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.9/Duotone.ipa",
+          "size": 29557573,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "9.6.8",
           "date": "2026-12-30T16:48:12Z",
           "localizedDescription": "Duotone for iPhone 9.6.8\n\nNew\n- Only this artist: a new Radio option in the queue. It plays more songs by the artist you're listening to, starting with the ones closest to the current song.\n- Acrylic cover: the artwork inside a block of clear acrylic, printed on silk at the back. It's off by default: turn it on in Customise, with the Floating 3D cover.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.7...ios-v9.6.8",
@@ -88,21 +96,13 @@
           "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.5.0/Duotone.ipa",
           "size": 29747496,
           "minOSVersion": "16.4"
-        },
-        {
-          "version": "9.4.2",
-          "date": "2026-12-25T14:11:17Z",
-          "localizedDescription": "Required update: versions before 9.4.1 stop working 5 hours after it's out.\n\nDuotone for iPhone 9.4.2\n\nImproved\n- Friends listening now have a new card on Home, in the colours of the song's cover, with their name and a Join button. Swipe it sideways to switch friends.\n\nFixed\n- Switching tabs in Discover took you back to the first song. Each tab now stays where you left it.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.4.1...ios-v9.4.2",
-          "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.4.2/Duotone.ipa",
-          "size": 29697054,
-          "minOSVersion": "16.4"
         }
       ],
-      "version": "9.6.8",
-      "versionDate": "2026-12-30T16:48:12Z",
-      "versionDescription": "Duotone for iPhone 9.6.8\n\nNew\n- Only this artist: a new Radio option in the queue. It plays more songs by the artist you're listening to, starting with the ones closest to the current song.\n- Acrylic cover: the artwork inside a block of clear acrylic, printed on silk at the back. It's off by default: turn it on in Customise, with the Floating 3D cover.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.7...ios-v9.6.8",
-      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.8/Duotone.ipa",
-      "size": 29537877
+      "version": "9.6.9",
+      "versionDate": "2026-12-31T17:04:04Z",
+      "versionDescription": "Duotone for iPhone 9.6.9\n\nNew\n- Go to album, in a song's menu.\n\nImproved\n- The acrylic cover moves at 120 Hz while you touch it, and still draws nothing when it's at rest.\n- Skipping and going back are lighter, and the next and previous covers are ready before you skip.\n- Search starts sooner after you stop typing.\n\nFixed\n- Radio with \"Only this artist\" went back to the start after 12 songs. It now brings 12 new ones.\n- The storage limit no longer removes songs you downloaded: it only counts the cache.\n- Scrolling through Settings and Customise no longer changes options by accident.\n\nMinimum version: 9.4.1\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/ios-v9.6.8...ios-v9.6.9",
+      "downloadURL": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.9/Duotone.ipa",
+      "size": 29557573
     }
   ],
   "news": []
