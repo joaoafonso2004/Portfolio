@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:19:15.399Z",
+  "generatedAt": "2027-01-01T22:13:26.812Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,26 +13,26 @@
           "name": "Duotone.ipa",
           "size": 29557573,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.9/Duotone.ipa",
-          "downloads": 40,
+          "downloads": 53,
           "sha256": "576f489213e33e3ef9a622ead0ce999e92b2b0798e1844e1c45c39d54e4a7a5b"
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.6.9/Duotone.ipa"
       },
       "windows": {
-        "version": "9.6.9",
-        "tag": "win-v9.6.9",
-        "notes": "Duotone for Windows 9.6.9\n\nNew\n- Go to album, in a song's menu.\n\nImproved\n- The acrylic cover moves at your screen's refresh rate, and still draws nothing when it's at rest.\n- Skipping and going back are lighter, and the next and previous covers are ready before you skip.\n- Search starts sooner after you stop typing.\n\nFixed\n- Artist Radio went back to the start after 12 songs. It now brings 12 new ones.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.8...win-v9.6.9",
-        "publishedAt": "2026-12-31T17:01:17Z",
-        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.6.9",
+        "version": "9.7.0",
+        "tag": "win-v9.7.0",
+        "notes": "Duotone for Windows 9.7.0\n\nNew\n- Your month, redesigned in silk, with your covers, your top artist's photo and an image to share.\n\nImproved\n- Spring cleaning: over 2,000 lines of unused code are gone.\n\nFixed\n- A playlist you delete or rename updates in the Library right away.\n- Podcast episodes no longer offer a heart or Add to playlist, which only gave an error.\n- The arrow keys no longer change the song while you review a Spotify import.\n- Sharing while offline says what went wrong, with Try again, instead of \"Add a friend\".\n- The Radio mix no longer carries over the taste of the previous account.\n\nMinimum version: 9.4.2\n\nFull changelog: https://github.com/joaoafonso2004/duotone/compare/win-v9.6.9...win-v9.7.0",
+        "publishedAt": "2027-01-01T22:11:55Z",
+        "releaseUrl": "https://github.com/joaoafonso2004/duotone/releases/tag/win-v9.7.0",
         "prerelease": false,
         "asset": {
           "name": "Duotone-Setup.exe",
-          "size": 8546587,
-          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.9/Duotone-Setup.exe",
-          "downloads": 24,
-          "sha256": "cce29db5b324fe2f4dabe2f7821fe10ad6c47eb28198ec0fe37e741a9cf4bc25"
+          "size": 8556201,
+          "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.7.0/Duotone-Setup.exe",
+          "downloads": 0,
+          "sha256": "12bccd663b6d59c52df68da599b50ffaff3bb5e1c526326ac7cb2f8548b3a8d2"
         },
-        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.6.9/Duotone-Setup.exe"
+        "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.7.0/Duotone-Setup.exe"
       },
       "windowsPreview": null
     }
