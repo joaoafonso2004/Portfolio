@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T22:18:30.760Z",
+  "generatedAt": "2027-01-02T12:52:45.357Z",
   "apps": {
     "duotone": {
       "ios": {
@@ -13,7 +13,7 @@
           "name": "Duotone.ipa",
           "size": 29711071,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.7.0/Duotone.ipa",
-          "downloads": 0,
+          "downloads": 28,
           "sha256": "b5daffc4e6bf6f1b4d7937b89bcbf0609f9e2e8e14adf7e2bf48ca1774bb04fe"
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/ios-v9.7.0/Duotone.ipa"
@@ -29,7 +29,7 @@
           "name": "Duotone-Setup.exe",
           "size": 8556201,
           "url": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.7.0/Duotone-Setup.exe",
-          "downloads": 0,
+          "downloads": 22,
           "sha256": "12bccd663b6d59c52df68da599b50ffaff3bb5e1c526326ac7cb2f8548b3a8d2"
         },
         "install": "https://github.com/joaoafonso2004/duotone/releases/download/win-v9.7.0/Duotone-Setup.exe"
